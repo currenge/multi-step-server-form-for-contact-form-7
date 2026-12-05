@@ -1,0 +1,1287 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ziegel
+# This file is distributed under the GPL-2.0-or-later license.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Multi Step Server Form for Contact Form 7 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 22:15+0000\n"
+"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"Last-Translator: ziegel\n"
+"Language-Team: en_US\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: multi-step-server-form-for-contact-form-7\n"
+
+#: includes/class-admin-notice.php:41
+msgid "Multi Step Forms: the saved chain settings are damaged. Open Multi Step Forms and save each chain again."
+msgstr "Multi Step Forms: the saved chain settings are damaged. Open Multi Step Forms and save each chain again."
+
+#. translators: 1: chain id, 2: list of problems.
+#: includes/class-admin-notice.php:46
+#, php-format
+msgid "Multi Step Forms: the chain \"%1$s\" is locked until it is fixed: %2$s"
+msgstr "Multi Step Forms: the chain \"%1$s\" is locked until it is fixed: %2$s"
+
+#: includes/class-admin-notice.php:58
+msgid "Open Multi Step Forms"
+msgstr "Open Multi Step Forms"
+
+#: includes/class-admin.php:54 includes/class-admin.php:272
+msgid "Multi Step Server Form for Contact Form 7"
+msgstr "Multi Step Server Form for Contact Form 7"
+
+#: includes/class-admin.php:55
+msgid "Multi Step Forms"
+msgstr "Multi Step Forms"
+
+#: includes/class-admin.php:62 includes/class-admin.php:74 includes/class-admin.php:277
+msgid "Chains"
+msgstr "Chains"
+
+#: includes/class-admin.php:63 includes/class-admin.php:624
+msgid "Settings & Help"
+msgstr "Settings & Help"
+
+#. translators: 1: form title, 2: step number, 3: number of steps.
+#: includes/class-admin.php:98
+#, php-format
+msgid "%1$s is now step %2$d of %3$d."
+msgstr "%1$s is now step %2$d of %3$d."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:100
+#, php-format
+msgid "%s was removed from the chain."
+msgstr "%s was removed from the chain."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:102
+#, php-format
+msgid "%s was added to the chain."
+msgstr "%s was added to the chain."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:104 includes/class-admin.php:472
+#, php-format
+msgid "Move %s up"
+msgstr "Move %s up"
+
+#. translators: %s: form title.
+#: includes/class-admin.php:106 includes/class-admin.php:474
+#, php-format
+msgid "Move %s down"
+msgstr "Move %s down"
+
+#. translators: %s: form title.
+#: includes/class-admin.php:108 includes/class-admin.php:476
+#, php-format
+msgid "Remove %s"
+msgstr "Remove %s"
+
+#: includes/class-admin.php:109 includes/class-admin.php:472
+msgid "Up"
+msgstr "Up"
+
+#: includes/class-admin.php:110 includes/class-admin.php:474
+msgid "Down"
+msgstr "Down"
+
+#: includes/class-admin.php:111 includes/class-admin.php:476
+msgid "Remove"
+msgstr "Remove"
+
+#: includes/class-admin.php:112
+msgid "Final step: sends the email"
+msgstr "Final step: sends the email"
+
+#: includes/class-admin.php:113
+msgid "Sends no email (answers are saved)"
+msgstr "Sends no email (answers are saved)"
+
+#: includes/class-admin.php:114
+msgid "New blank form"
+msgstr "New blank form"
+
+#: includes/class-admin.php:115
+msgid "Copied."
+msgstr "Copied."
+
+#: includes/class-admin.php:116
+msgid "Delete this chain? The forms and the page are kept, and every form sends its own email again."
+msgstr "Delete this chain? The forms and the page are kept, and every form sends its own email again."
+
+#: includes/class-admin.php:117
+msgid "Add a line for each missing field to the email of the last form? You can edit the lines later in the Mail tab of Contact Form 7."
+msgstr "Add a line for each missing field to the email of the last form? You can edit the lines later in the Mail tab of Contact Form 7."
+
+#: includes/class-admin.php:118
+msgid "Put the previous version back into the Form tab of this form? The current text of the Form tab is replaced."
+msgstr "Put the previous version back into the Form tab of this form? The current text of the Form tab is replaced."
+
+#: includes/class-admin.php:119
+msgid "The steps or the page were changed and not saved. Click \"Save changes\" first, or the change is lost."
+msgstr "The steps or the page were changed and not saved. Click \"Save changes\" first, or the change is lost."
+
+#: includes/class-admin.php:120 includes/class-admin.php:263 includes/class-admin.php:651
+msgid "Copy"
+msgstr "Copy"
+
+#: includes/class-admin.php:121 includes/class-admin.php:406
+msgid "A chain needs at least two forms. Add another step, then save again."
+msgstr "A chain needs at least two forms. Add another step, then save again."
+
+#: includes/class-admin.php:171 includes/class-language.php:196
+msgid "You are not allowed to do this."
+msgstr "You are not allowed to do this."
+
+#: includes/class-admin.php:201
+msgid "Contact Form 7 is required. Install and activate it to use Multi Step Server Form for Contact Form 7."
+msgstr "Contact Form 7 is required. Install and activate it to use Multi Step Server Form for Contact Form 7."
+
+#: includes/class-admin.php:242
+msgid "Create a new page for this chain"
+msgstr "Create a new page for this chain"
+
+#: includes/class-admin.php:243
+msgid "No page for now"
+msgstr "No page for now"
+
+#: includes/class-admin.php:262 includes/class-admin.php:286 includes/class-admin.php:323
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-admin.php:274
+msgid "A chain shows several Contact Form 7 forms as steps on one page. Each step is saved on the server, and the last step sends one email with the answers of every step."
+msgstr "A chain shows several Contact Form 7 forms as steps on one page. Each step is saved on the server, and the last step sends one email with the answers of every step."
+
+#: includes/class-admin.php:279
+msgid "No chains yet."
+msgstr "No chains yet."
+
+#: includes/class-admin.php:282 includes/class-admin.php:303
+msgid "Name"
+msgstr "Name"
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:283 includes/class-admin.php:307 includes/class-admin.php:397
+msgid "Steps"
+msgstr "Steps"
+
+#: includes/class-admin.php:284 includes/class-admin.php:309 includes/class-admin.php:338 includes/class-admin.php:430
+msgid "Page"
+msgstr "Page"
+
+#: includes/class-admin.php:285 includes/class-admin.php:315
+msgid "Status"
+msgstr "Status"
+
+#. translators: %s: chain id, as used in the shortcode and in WP-CLI commands.
+#: includes/class-admin.php:305
+#, php-format
+msgid "ID: %s"
+msgstr "ID: %s"
+
+#: includes/class-admin.php:307
+#, php-format
+msgid "%d form"
+msgid_plural "%d forms"
+msgstr[0] "%d form"
+msgstr[1] "%d forms"
+
+#: includes/class-admin.php:313
+msgid "None"
+msgstr "None"
+
+#: includes/class-admin.php:317
+msgid "Locked: needs fixing"
+msgstr "Locked: needs fixing"
+
+#: includes/class-admin.php:319
+msgid "Needs attention"
+msgstr "Needs attention"
+
+#: includes/class-admin.php:321
+msgid "Active"
+msgstr "Active"
+
+#: includes/class-admin.php:331
+msgid "Create a new chain"
+msgstr "Create a new chain"
+
+#: includes/class-admin.php:332
+msgid "Creates one blank Contact Form 7 form per step and a page with the shortcode, in one click. The email is turned off on every step except the last one."
+msgstr "Creates one blank Contact Form 7 form per step and a page with the shortcode, in one click. The email is turned off on every step except the last one."
+
+#: includes/class-admin.php:336 includes/class-admin.php:395
+msgid "Chain name"
+msgstr "Chain name"
+
+#: includes/class-admin.php:337
+msgid "Number of steps"
+msgstr "Number of steps"
+
+#: includes/class-admin.php:341 includes/class-admin.php:440
+msgid "Create chain"
+msgstr "Create chain"
+
+#: includes/class-admin.php:351
+msgid "Build from existing forms"
+msgstr "Build from existing forms"
+
+#: includes/class-admin.php:352
+msgid "Choose forms that already exist in Contact Form 7, put them in order, and choose the page."
+msgstr "Choose forms that already exist in Contact Form 7, put them in order, and choose the page."
+
+#: includes/class-admin.php:353
+msgid "Choose forms"
+msgstr "Choose forms"
+
+#. translators: %s: chain name.
+#: includes/class-admin.php:377
+#, php-format
+msgid "Edit chain: %s"
+msgstr "Edit chain: %s"
+
+#: includes/class-admin.php:377
+msgid "New chain from existing forms"
+msgstr "New chain from existing forms"
+
+#: includes/class-admin.php:378
+msgid "Back to all chains"
+msgstr "Back to all chains"
+
+#: includes/class-admin.php:398
+msgid "Put the forms in the order the visitor fills them in. The last form is the final step: it sends the email with the answers of every step. Every other form sends no email: the plugin adds one skip_mail line to its Additional Settings and does not change its Mail tab. The line is removed when the form leaves the chain."
+msgstr "Put the forms in the order the visitor fills them in. The last form is the final step: it sends the email with the answers of every step. Every other form sends no email: the plugin adds one skip_mail line to its Additional Settings and does not change its Mail tab. The line is removed when the form leaves the chain."
+
+#: includes/class-admin.php:405
+msgid "Add at least two forms."
+msgstr "Add at least two forms."
+
+#: includes/class-admin.php:409
+msgid "Add a step"
+msgstr "Add a step"
+
+#: includes/class-admin.php:411
+msgid "+ New blank form"
+msgstr "+ New blank form"
+
+#. translators: %s: chain id.
+#: includes/class-admin.php:424
+#, php-format
+msgid "(used in chain %s)"
+msgstr "(used in chain %s)"
+
+#: includes/class-admin.php:428
+msgid "Add"
+msgstr "Add"
+
+#: includes/class-admin.php:431
+msgid "The page shows the chain. It needs only the shortcode; the plugin adds it to the page you choose."
+msgstr "The page shows the chain. It needs only the shortcode; the plugin adds it to the page you choose."
+
+#: includes/class-admin.php:432
+msgid "Page of this chain"
+msgstr "Page of this chain"
+
+#: includes/class-admin.php:436
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+#: includes/class-admin.php:440
+msgid "Save changes"
+msgstr "Save changes"
+
+#: includes/class-admin.php:490
+msgid "Health check"
+msgstr "Health check"
+
+#: includes/class-admin.php:492
+msgid "All checks passed. The chain is active."
+msgstr "All checks passed. The chain is active."
+
+#: includes/class-admin.php:501
+msgid "Error:"
+msgstr "Error:"
+
+#: includes/class-admin.php:501
+msgid "Warning:"
+msgstr "Warning:"
+
+#: includes/class-admin.php:506
+msgid "Add the shortcode to the page"
+msgstr "Add the shortcode to the page"
+
+#: includes/class-admin.php:513
+msgid "Add the missing fields to the email"
+msgstr "Add the missing fields to the email"
+
+#: includes/class-admin.php:519
+msgid "While there is an error, every form of this chain refuses submissions and sends no email."
+msgstr "While there is an error, every form of this chain refuses submissions and sends no email."
+
+#: includes/class-admin.php:533
+msgid "Same as the source"
+msgstr "Same as the source"
+
+#: includes/class-admin.php:535
+msgid "Differs from the source"
+msgstr "Differs from the source"
+
+#: includes/class-admin.php:537
+msgid "No source yet"
+msgstr "No source yet"
+
+#: includes/class-admin.php:539
+msgid "Form missing"
+msgstr "Form missing"
+
+#: includes/class-admin.php:552
+msgid "Form content"
+msgstr "Form content"
+
+#: includes/class-admin.php:553
+msgid "Paste the text of the Form tab of each step, or upload it as a .txt or .html file. The plugin writes it into the Form tab of Contact Form 7 only; Mail, Messages and Additional Settings are not changed. The previous text is backed up and can be restored."
+msgstr "Paste the text of the Form tab of each step, or upload it as a .txt or .html file. The plugin writes it into the Form tab of Contact Form 7 only; Mail, Messages and Additional Settings are not changed. The previous text is backed up and can be restored."
+
+#: includes/class-admin.php:554
+msgid "The source is the last text you pasted or uploaded here; the plugin keeps it. \"State\" compares it with the current Form tab, so you can see when someone changed the form in Contact Form 7 after that."
+msgstr "The source is the last text you pasted or uploaded here; the plugin keeps it. \"State\" compares it with the current Form tab, so you can see when someone changed the form in Contact Form 7 after that."
+
+#: includes/class-admin.php:556 includes/class-admin.php:560
+msgid "Step"
+msgstr "Step"
+
+#: includes/class-admin.php:556 includes/class-admin.php:560
+msgid "Form"
+msgstr "Form"
+
+#: includes/class-admin.php:556 includes/class-admin.php:561
+msgid "State"
+msgstr "State"
+
+#: includes/class-admin.php:556 includes/class-admin.php:561
+msgid "Update"
+msgstr "Update"
+
+#: includes/class-admin.php:567
+msgid "Paste or upload content"
+msgstr "Paste or upload content"
+
+#: includes/class-admin.php:568
+msgid "Form tab text"
+msgstr "Form tab text"
+
+#: includes/class-admin.php:569
+msgid "Or upload a .txt or .html file"
+msgstr "Or upload a .txt or .html file"
+
+#: includes/class-admin.php:570
+msgid "Save and update the form"
+msgstr "Save and update the form"
+
+#: includes/class-admin.php:571
+msgid "Current text of the Form tab"
+msgstr "Current text of the Form tab"
+
+#: includes/class-admin.php:574
+msgid "Update from the saved source"
+msgstr "Update from the saved source"
+
+#: includes/class-admin.php:577
+msgid "Restore the previous version"
+msgstr "Restore the previous version"
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:589
+#, php-format
+msgid "Update all forms that differ (%d)"
+msgstr "Update all forms that differ (%d)"
+
+#: includes/class-admin.php:600
+msgid "Delete chain"
+msgstr "Delete chain"
+
+#: includes/class-admin.php:601
+msgid "Deletes only the chain. The forms and the page are kept, and every form sends its own email again."
+msgstr "Deletes only the chain. The forms and the page are kept, and every form sends its own email again."
+
+#: includes/class-admin.php:605
+msgid "Delete chain (forms and page are kept)"
+msgstr "Delete chain (forms and page are kept)"
+
+#: includes/class-admin.php:614
+msgid "Use at your own risk."
+msgstr "Use at your own risk."
+
+#: includes/class-admin.php:614
+msgid "This plugin is free software, provided as is, without any warranty. Test every chain on your site before you rely on it, and keep backups. The developer accepts no liability for any loss or damage that may result from using the plugin."
+msgstr "This plugin is free software, provided as is, without any warranty. Test every chain on your site before you rely on it, and keep backups. The developer accepts no liability for any loss or damage that may result from using the plugin."
+
+#: includes/class-admin.php:628 includes/class-admin.php:682
+msgid "How it works"
+msgstr "How it works"
+
+#: includes/class-admin.php:629
+msgid "A chain shows several Contact Form 7 forms as steps on one page. The visitor fills in one step at a time; every step is saved on the server, and the last step sends one email with the answers of all steps. Follow these steps to set one up. The numbers in each picture match the numbered explanations above it."
+msgstr "A chain shows several Contact Form 7 forms as steps on one page. The visitor fills in one step at a time; every step is saved on the server, and the last step sends one email with the answers of all steps. Follow these steps to set one up. The numbers in each picture match the numbered explanations above it."
+
+#: includes/class-admin.php:636 includes/class-admin.php:688
+msgid "Encryption key"
+msgstr "Encryption key"
+
+#: includes/class-admin.php:637
+msgid "The answers of each step wait on the server, encrypted, until the last step is sent."
+msgstr "The answers of each step wait on the server, encrypted, until the last step is sent."
+
+#: includes/class-admin.php:640
+msgid "The key is set in wp-config.php (FCMS_KEY)."
+msgstr "The key is set in wp-config.php (FCMS_KEY)."
+
+#: includes/class-admin.php:642
+msgid "The key in wp-config.php is shorter than 32 characters. Use a long random key, such as the line below."
+msgstr "The key in wp-config.php is shorter than 32 characters. Use a long random key, such as the line below."
+
+#: includes/class-admin.php:647
+msgid "The plugin created a random key and keeps it in the database. Nothing else is needed."
+msgstr "The plugin created a random key and keeps it in the database. Nothing else is needed."
+
+#: includes/class-admin.php:648
+msgid "Optional, for more security: keep the key outside the database. Copy this line into wp-config.php, above the line \"That's all, stop editing\". Steps that visitors started before the change cannot be continued."
+msgstr "Optional, for more security: keep the key outside the database. Copy this line into wp-config.php, above the line \"That's all, stop editing\". Steps that visitors started before the change cannot be continued."
+
+#: includes/class-admin.php:650
+msgid "Line for wp-config.php"
+msgstr "Line for wp-config.php"
+
+#: includes/class-admin.php:652
+msgid "A new random key is suggested each time this screen is loaded. Any of them works; copy one line and keep it."
+msgstr "A new random key is suggested each time this screen is loaded. Any of them works; copy one line and keep it."
+
+#: includes/class-admin.php:657 includes/class-admin.php:690
+msgid "No warranty"
+msgstr "No warranty"
+
+#: includes/class-admin.php:659
+msgid "This plugin is released under the GNU General Public License, version 2 or later. As the license says in sections 11 and 12, the program is provided \"as is\", without warranty of any kind, and the entire risk as to its quality and performance is with you. No copyright holder is liable for damages arising from its use, including loss of data or lost submissions."
+msgstr "This plugin is released under the GNU General Public License, version 2 or later. As the license says in sections 11 and 12, the program is provided \"as is\", without warranty of any kind, and the entire risk as to its quality and performance is with you. No copyright holder is liable for damages arising from its use, including loss of data or lost submissions."
+
+#: includes/class-admin.php:660 includes/class-admin.php:691
+msgid "Deactivating the plugin"
+msgstr "Deactivating the plugin"
+
+#: includes/class-admin.php:661
+msgid "Deactivating the plugin gives every form of every chain its email back, and the chain pages show the shortcode as plain text until you activate the plugin again. Activating it again sets the chains up again. Delete a chain only when you want to remove it for good."
+msgstr "Deactivating the plugin gives every form of every chain its email back, and the chain pages show the shortcode as plain text until you activate the plugin again. Activating it again sets the chains up again. Delete a chain only when you want to remove it for good."
+
+#: includes/class-admin.php:663 includes/class-admin.php:692
+msgid "Command line (optional)"
+msgstr "Command line (optional)"
+
+#: includes/class-admin.php:664
+msgid "With WP-CLI the same actions are available:"
+msgstr "With WP-CLI the same actions are available:"
+
+#: includes/class-admin.php:681
+msgid "On this screen"
+msgstr "On this screen"
+
+#: includes/class-admin.php:689 includes/class-admin.php:973
+msgid "File check"
+msgstr "File check"
+
+#. translators: 1: step number of the guide, 2: title of the step.
+#: includes/class-admin.php:710
+#, php-format
+msgid "Step %1$d: %2$s"
+msgstr "Step %1$d: %2$s"
+
+#. translators: %d: picture number, the same as the step number of the guide.
+#: includes/class-admin.php:764
+#, php-format
+msgid "Picture %d. Click the picture to open it at full size."
+msgstr "Picture %d. Click the picture to open it at full size."
+
+#: includes/class-admin.php:777
+msgid "Create a chain in one click"
+msgstr "Create a chain in one click"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:779
+msgid "The quickest way to start. Open Multi Step Forms > Chains and use the \"Create a new chain\" box."
+msgstr "The quickest way to start. Open Multi Step Forms > Chains and use the \"Create a new chain\" box."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:782
+msgid "Type a name for the chain, for example \"Service request\". The new page gets the same name."
+msgstr "Type a name for the chain, for example \"Service request\". The new page gets the same name."
+
+#: includes/class-admin.php:783
+msgid "Choose how many steps the chain has, from 2 to 20. Each step is one Contact Form 7 form."
+msgstr "Choose how many steps the chain has, from 2 to 20. Each step is one Contact Form 7 form."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:785
+msgid "Choose the page. The default, \"Create a new page for this chain\", makes a new page with the shortcode already in it."
+msgstr "Choose the page. The default, \"Create a new page for this chain\", makes a new page with the shortcode already in it."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:787
+msgid "Click \"Create chain\". The plugin creates one blank form per step and the page, turns off the email of every step except the last one, and opens the chain editor."
+msgstr "Click \"Create chain\". The plugin creates one blank form per step and the page, turns off the email of every step except the last one, and opens the chain editor."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:792
+msgid "The \"Create a new chain\" box on the Chains screen, with the chain name, the number of steps, the page and the \"Create chain\" button."
+msgstr "The \"Create a new chain\" box on the Chains screen, with the chain name, the number of steps, the page and the \"Create chain\" button."
+
+#: includes/class-admin.php:795
+msgid "Or build a chain from forms you already have"
+msgstr "Or build a chain from forms you already have"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:797
+msgid "If your forms already exist in Contact Form 7, click \"Choose forms\" in the \"Build from existing forms\" box."
+msgstr "If your forms already exist in Contact Form 7, click \"Choose forms\" in the \"Build from existing forms\" box."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:800
+msgid "In \"Add a step\", choose a form. A form that is already used in another chain cannot be chosen."
+msgstr "In \"Add a step\", choose a form. A form that is already used in another chain cannot be chosen."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:802
+msgid "Click \"Add\". Repeat for every step, in the order the visitor fills them in."
+msgstr "Click \"Add\". Repeat for every step, in the order the visitor fills them in."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:804
+msgid "Change the order by dragging a step, or with Up and Down. \"Remove\" takes a form out of the list; the form itself is not deleted."
+msgstr "Change the order by dragging a step, or with Up and Down. \"Remove\" takes a form out of the list; the form itself is not deleted."
+
+#: includes/class-admin.php:805
+msgid "Choose the page that shows the chain: a new page, an existing page, or no page for now."
+msgstr "Choose the page that shows the chain: a new page, an existing page, or no page for now."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:807
+msgid "Click \"Create chain\"."
+msgstr "Click \"Create chain\"."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:812
+msgid "The screen for a new chain from existing forms, with two forms added as steps, the page choice and the \"Create chain\" button."
+msgstr "The screen for a new chain from existing forms, with two forms added as steps, the page choice and the \"Create chain\" button."
+
+#: includes/class-admin.php:815
+msgid "The chain editor: steps, order, page, shortcode and health check"
+msgstr "The chain editor: steps, order, page, shortcode and health check"
+
+#: includes/class-admin.php:816
+msgid "Click the name of a chain on the Chains screen to open its editor."
+msgstr "Click the name of a chain on the Chains screen to open its editor."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:819
+msgid "Health check: tells whether the chain is ready. \"All checks passed\" means the chain is active. Step 8 explains the warnings."
+msgstr "Health check: tells whether the chain is ready. \"All checks passed\" means the chain is active. Step 8 explains the warnings."
+
+#: includes/class-admin.php:820
+msgid "Steps: the forms in the order the visitor fills them in. Drag a step, or use Up and Down, to change the order. Click the name of a form to open it in Contact Form 7."
+msgstr "Steps: the forms in the order the visitor fills them in. Drag a step, or use Up and Down, to change the order. Click the name of a form to open it in Contact Form 7."
+
+#: includes/class-admin.php:821
+msgid "The label shows what each step does. The last step sends the email; every other step saves the answers and sends no email."
+msgstr "The label shows what each step does. The last step sends the email; every other step saves the answers and sends no email."
+
+#: includes/class-admin.php:822
+msgid "Add a step: adds another existing form, or a new blank form, at the end of the list."
+msgstr "Add a step: adds another existing form, or a new blank form, at the end of the list."
+
+#: includes/class-admin.php:823
+msgid "Page: the page that shows the chain. The plugin adds the shortcode to the page you choose."
+msgstr "Page: the page that shows the chain. The plugin adds the shortcode to the page you choose."
+
+#: includes/class-admin.php:824
+msgid "Shortcode: copy it if you want to show the chain on another page yourself."
+msgstr "Shortcode: copy it if you want to show the chain on another page yourself."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:826
+msgid "Click \"Save changes\". Nothing is changed before you save."
+msgstr "Click \"Save changes\". Nothing is changed before you save."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:831
+msgid "The chain editor with the health check, the list of steps and their labels, \"Add a step\", the page, the shortcode and the \"Save changes\" button."
+msgstr "The chain editor with the health check, the list of steps and their labels, \"Add a step\", the page, the shortcode and the \"Save changes\" button."
+
+#: includes/class-admin.php:834
+msgid "Edit the fields of each step in Contact Form 7"
+msgstr "Edit the fields of each step in Contact Form 7"
+
+#: includes/class-admin.php:835
+msgid "Each step is a normal Contact Form 7 form. In the chain editor, click the name of a step to open it."
+msgstr "Each step is a normal Contact Form 7 form. In the chain editor, click the name of a step to open it."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:838
+msgid "In the Form tab, add the fields of this step. Give each field a name that no other step uses, for example fc-name in step 1 and fc-email in step 2. Two fields with the same name would overwrite each other in the email."
+msgstr "In the Form tab, add the fields of this step. Give each field a name that no other step uses, for example fc-name in step 1 and fc-email in step 2. Two fields with the same name would overwrite each other in the email."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:840
+msgid "You do not need to change the email settings of the first steps. The plugin turns their email off for you with a skip_mail line in the Additional Settings tab, and removes the line when the form leaves the chain."
+msgstr "You do not need to change the email settings of the first steps. The plugin turns their email off for you with a skip_mail line in the Additional Settings tab, and removes the line when the form leaves the chain."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:844
+msgid "Click \"Save\" in Contact Form 7."
+msgstr "Click \"Save\" in Contact Form 7."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:846
+msgid "You can also paste the text of each form in \"Form content\" at the bottom of the chain editor."
+msgstr "You can also paste the text of each form in \"Form content\" at the bottom of the chain editor."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:850
+msgid "The Form tab of step 2 in Contact Form 7, with a field named fc-email."
+msgstr "The Form tab of step 2 in Contact Form 7, with a field named fc-email."
+
+#: includes/class-admin.php:853
+msgid "Write the email in the Mail tab of the last form"
+msgstr "Write the email in the Mail tab of the last form"
+
+#: includes/class-admin.php:854
+msgid "Only the last form of the chain sends an email. Open it in Contact Form 7, then open its Mail tab."
+msgstr "Only the last form of the chain sends an email. Open it in Contact Form 7, then open its Mail tab."
+
+#: includes/class-admin.php:856
+msgid "The list of mail-tags includes the fields of every step of the chain, not only the fields of this form."
+msgstr "The list of mail-tags includes the fields of every step of the chain, not only the fields of this form."
+
+#: includes/class-admin.php:857
+msgid "Fill in To, From and Subject as for any Contact Form 7 form."
+msgstr "Fill in To, From and Subject as for any Contact Form 7 form."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:859
+msgid "In Message body, use the fields of every step, for example [fc-name] from step 1, [fc-email] from step 2 and [fc-message] from step 3. Then save the form."
+msgstr "In Message body, use the fields of every step, for example [fc-name] from step 1, [fc-email] from step 2 and [fc-message] from step 3. Then save the form."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:863
+msgid "Shortcut: put [fcms_all_steps] in Message body. It prints every answer of every step, one \"Label: answer\" line each. The label is the text of the label around the field in the Form tab, or the field name."
+msgstr "Shortcut: put [fcms_all_steps] in Message body. It prints every answer of every step, one \"Label: answer\" line each. The label is the text of the label around the field in the Form tab, or the field name."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:865
+msgid "If the email leaves out a field of an earlier step, the health check of the chain warns you, and the button \"Add the missing fields to the email\" adds one line for each missing field."
+msgstr "If the email leaves out a field of an earlier step, the health check of the chain warns you, and the button \"Add the missing fields to the email\" adds one line for each missing field."
+
+#: includes/class-admin.php:868
+msgid "The Mail tab of the last form in Contact Form 7. The message body uses fields from all three steps."
+msgstr "The Mail tab of the last form in Contact Form 7. The message body uses fields from all three steps."
+
+#: includes/class-admin.php:871
+msgid "The page as the visitor sees it"
+msgstr "The page as the visitor sees it"
+
+#: includes/class-admin.php:872
+msgid "Open the page of the chain to test it. The visitor sees one step at a time, in the language of the site."
+msgstr "Open the page of the chain to test it. The visitor sees one step at a time, in the language of the site."
+
+#: includes/class-admin.php:874
+msgid "The numbers show the progress. A step that is already done can be clicked to go back to it."
+msgstr "The numbers show the progress. A step that is already done can be clicked to go back to it."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:876
+msgid "\"Back\" returns to the previous step. The answers given there are filled in again."
+msgstr "\"Back\" returns to the previous step. The answers given there are filled in again."
+
+#: includes/class-admin.php:877
+msgid "Each step is checked when the visitor clicks the button, so a mistake, such as an email address that is not valid, is shown on the same step."
+msgstr "Each step is checked when the visitor clicks the button, so a mistake, such as an email address that is not valid, is shown on the same step."
+
+#: includes/class-admin.php:878
+msgid "The button saves the step on the server and opens the next step."
+msgstr "The button saves the step on the server and opens the next step."
+
+#: includes/class-admin.php:882
+msgid "Step 2 of 3 on the page: the progress numbers, the Back link, an email field with an error message, and the button."
+msgstr "Step 2 of 3 on the page: the progress numbers, the Back link, an email field with an error message, and the button."
+
+#: includes/class-admin.php:885
+msgid "The finished screen and the one email"
+msgstr "The finished screen and the one email"
+
+#: includes/class-admin.php:888
+msgid "After the last step, the visitor sees the usual thank-you message of Contact Form 7."
+msgstr "After the last step, the visitor sees the usual thank-you message of Contact Form 7."
+
+#: includes/class-admin.php:889
+msgid "You receive one email, written by the Mail tab of the last form, with the answers of every step. The saved steps are then removed from the server."
+msgstr "You receive one email, written by the Mail tab of the last form, with the answers of every step. The saved steps are then removed from the server."
+
+#: includes/class-admin.php:893
+msgid "The thank-you message after the last step, and the one email with the answers of all three steps."
+msgstr "The thank-you message after the last step, and the one email with the answers of all three steps."
+
+#: includes/class-admin.php:896
+msgid "Health check warnings and how to fix them"
+msgstr "Health check warnings and how to fix them"
+
+#: includes/class-admin.php:897
+msgid "The health check at the top of the chain editor lists what needs attention. A warning means the chain works, but something should be fixed. An error locks the chain: its forms refuse submissions and send no email until it is fixed."
+msgstr "The health check at the top of the chain editor lists what needs attention. A warning means the chain works, but something should be fixed. An error locks the chain: its forms refuse submissions and send no email until it is fixed."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:900
+msgid "\"The page does not contain the shortcode of this chain\": click \"Add the shortcode to the page\", or paste the shortcode into the page yourself."
+msgstr "\"The page does not contain the shortcode of this chain\": click \"Add the shortcode to the page\", or paste the shortcode into the page yourself."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:902
+msgid "\"The Mail tab of the last form does not show these answers of earlier steps\": click \"Add the missing fields to the email\" and confirm. One line \"Label: [field]\" is added for each missing field, above the signature line of the email. Or put [fcms_all_steps] in Message body."
+msgstr "\"The Mail tab of the last form does not show these answers of earlier steps\": click \"Add the missing fields to the email\" and confirm. One line \"Label: [field]\" is added for each missing field, above the signature line of the email. Or put [fcms_all_steps] in Message body."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:904
+msgid "\"The field ... appears in steps ...\": rename the field in one of the forms, so that each step uses its own names."
+msgstr "\"The field ... appears in steps ...\": rename the field in one of the forms, so that each step uses its own names."
+
+#: includes/class-admin.php:907
+msgid "Other messages you may see:"
+msgstr "Other messages you may see:"
+
+#: includes/class-admin.php:909
+msgid "No page is linked to this chain."
+msgstr "No page is linked to this chain."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:911
+msgid "Choose a page in \"Page of this chain\" and save."
+msgstr "Choose a page in \"Page of this chain\" and save."
+
+#: includes/class-admin.php:914 includes/class-chains.php:1048
+msgid "The page of this chain is not published."
+msgstr "The page of this chain is not published."
+
+#: includes/class-admin.php:915
+msgid "Publish the page in WordPress."
+msgstr "Publish the page in WordPress."
+
+#: includes/class-admin.php:918
+msgid "The email of a step is not turned off."
+msgstr "The email of a step is not turned off."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:920
+msgid "Click \"Save changes\" in the chain editor."
+msgstr "Click \"Save changes\" in the chain editor."
+
+#: includes/class-admin.php:923
+msgid "A step has a file field."
+msgstr "A step has a file field."
+
+#: includes/class-admin.php:924
+msgid "Move the file field to the last step."
+msgstr "Move the file field to the last step."
+
+#: includes/class-admin.php:927
+msgid "A form does not exist or is in the trash (error)."
+msgstr "A form does not exist or is in the trash (error)."
+
+#: includes/class-admin.php:928
+msgid "Restore the form in Contact Form 7, or remove the step and choose another form."
+msgstr "Restore the form in Contact Form 7, or remove the step and choose another form."
+
+#: includes/class-admin.php:932
+msgid "A health check with three warnings: the page has no shortcode, the email leaves out a field of an earlier step, and one field name is used in two steps."
+msgstr "A health check with three warnings: the page has no shortcode, the email leaves out a field of an earlier step, and one field name is used in two steps."
+
+#: includes/class-admin.php:935
+msgid "Troubleshooting"
+msgstr "Troubleshooting"
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:939
+msgid "The Additional Settings tab of every step except the last one holds the lines of the plugin, between \"# multi-step-server-form:begin\" and \"# multi-step-server-form:end\". They turn the email of that step off. Do not edit or remove them; the plugin manages them."
+msgstr "The Additional Settings tab of every step except the last one holds the lines of the plugin, between \"# multi-step-server-form:begin\" and \"# multi-step-server-form:end\". They turn the email of that step off. Do not edit or remove them; the plugin manages them."
+
+#: includes/class-admin.php:943
+msgid "Caching or a CDN:"
+msgstr "Caching or a CDN:"
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:945
+msgid "the chain page must not be cached. The plugin asks browsers and caches not to store it, but some caching plugins and CDNs ignore this. Exclude the chain page from the cache, and bypass the cache for visitors who have a cookie whose name starts with fcms_."
+msgstr "the chain page must not be cached. The plugin asks browsers and caches not to store it, but some caching plugins and CDNs ignore this. Exclude the chain page from the cache, and bypass the cache for visitors who have a cookie whose name starts with fcms_."
+
+#: includes/class-admin.php:948
+msgid "No email received:"
+msgstr "No email received:"
+
+#: includes/class-admin.php:949
+msgid "first send a normal Contact Form 7 form on your site. If that email does not arrive either, the mail settings of the site need fixing, for example with an SMTP plugin. Then check the Mail tab of the last form, and check that the health check shows no error."
+msgstr "first send a normal Contact Form 7 form on your site. If that email does not arrive either, the mail settings of the site need fixing, for example with an SMTP plugin. Then check the Mail tab of the last form, and check that the health check shows no error."
+
+#: includes/class-admin.php:952
+msgid "File fields:"
+msgstr "File fields:"
+
+#: includes/class-admin.php:953
+msgid "put them in the last step only. Files are not kept between steps."
+msgstr "put them in the last step only. Files are not kept between steps."
+
+#: includes/class-admin.php:956
+msgid "Deactivation:"
+msgstr "Deactivation:"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:958
+msgid "deactivating the plugin gives every form its email back, and the page shows the shortcode as plain text. See \"Deactivating the plugin\" below."
+msgstr "deactivating the plugin gives every form its email back, and the page shows the shortcode as plain text. See \"Deactivating the plugin\" below."
+
+#: includes/class-admin.php:962
+msgid "The Additional Settings tab of step 1 in Contact Form 7, with the lines that the plugin added to turn the email of the step off."
+msgstr "The Additional Settings tab of step 1 in Contact Form 7, with the lines that the plugin added to turn the email of the step off."
+
+#: includes/class-admin.php:974
+msgid "Compares the files of the plugin with the list of files and checksums written when this version was built. A changed file can mean an edit, a failed update or an attack. A PHP, JS or CSS file that is not in the list is usually left over from an older version after the plugin was uploaded by hand."
+msgstr "Compares the files of the plugin with the list of files and checksums written when this version was built. A changed file can mean an edit, a failed update or an attack. A PHP, JS or CSS file that is not in the list is usually left over from an older version after the plugin was uploaded by hand."
+
+#. translators: checksums.json is a file name; keep it unchanged.
+#: includes/class-admin.php:981
+msgid "File check is not available: checksums.json is missing."
+msgstr "File check is not available: checksums.json is missing."
+
+#. translators: checksums.json is a file name; keep it unchanged.
+#: includes/class-admin.php:986
+msgid "File check is not available: checksums.json is not valid."
+msgstr "File check is not available: checksums.json is not valid."
+
+#. translators: 1: version written in checksums.json, 2: version of the plugin.
+#: includes/class-admin.php:991
+#, php-format
+msgid "checksums.json belongs to version %1$s, but the plugin is version %2$s."
+msgstr "checksums.json belongs to version %1$s, but the plugin is version %2$s."
+
+#. translators: 1: number of files, 2: plugin version.
+#: includes/class-admin.php:995
+#, php-format
+msgid "All %1$d plugin file matches version %2$s."
+msgid_plural "All %1$d plugin files match version %2$s."
+msgstr[0] "All %1$d plugin file matches version %2$s."
+msgstr[1] "All %1$d plugin files match version %2$s."
+
+#: includes/class-admin.php:1000
+msgid "Changed files (the content differs from the release):"
+msgstr "Changed files (the content differs from the release):"
+
+#: includes/class-admin.php:1001
+msgid "Missing files:"
+msgstr "Missing files:"
+
+#: includes/class-admin.php:1002
+msgid "Extra PHP, JS or CSS files that are not part of this version (often left over from an older version; delete them):"
+msgstr "Extra PHP, JS or CSS files that are not part of this version (often left over from an older version; delete them):"
+
+#. translators: Text in double quotes is a label of WordPress; use the same translation as that label.
+#: includes/class-admin.php:1015
+msgid "To repair the plugin, upload the release zip of this version again in Plugins > Add New Plugin > Upload Plugin, and choose \"Replace current with uploaded\"."
+msgstr "To repair the plugin, upload the release zip of this version again in Plugins > Add New Plugin > Upload Plugin, and choose \"Replace current with uploaded\"."
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:1036
+#, php-format
+msgid "Chain created with %d forms. Next: add the fields of each form, and write the email in the last form."
+msgstr "Chain created with %d forms. Next: add the fields of each form, and write the email in the last form."
+
+#: includes/class-admin.php:1067 includes/class-chains.php:605 includes/class-chains.php:655 includes/class-chains.php:1146
+msgid "A chain needs at least two forms."
+msgstr "A chain needs at least two forms."
+
+#: includes/class-admin.php:1070 includes/class-chains.php:540
+msgid "Multi-step form"
+msgstr "Multi-step form"
+
+#. translators: 1: chain title, 2: step number.
+#: includes/class-admin.php:1079 includes/class-chains.php:544
+#, php-format
+msgid "%1$s – Step %2$d"
+msgstr "%1$s – Step %2$d"
+
+#: includes/class-admin.php:1083
+msgid "A form could not be created."
+msgstr "A form could not be created."
+
+#: includes/class-admin.php:1106
+msgid "The chain was saved. The email is off on every step except the last one."
+msgstr "The chain was saved. The email is off on every step except the last one."
+
+#: includes/class-admin.php:1126
+msgid "The chain was deleted. The forms and the page are kept, and every form sends its own email again."
+msgstr "The chain was deleted. The forms and the page are kept, and every form sends its own email again."
+
+#: includes/class-admin.php:1128 includes/class-admin.php:1227 includes/class-chains.php:651 includes/class-cli.php:174 includes/class-cli.php:202 includes/class-cli.php:234
+msgid "This chain does not exist."
+msgstr "This chain does not exist."
+
+#. translators: %d: number of lines.
+#: includes/class-admin.php:1145
+#, php-format
+msgid "%d line was added to the email of the last form."
+msgid_plural "%d lines were added to the email of the last form."
+msgstr[0] "%d line was added to the email of the last form."
+msgstr[1] "%d lines were added to the email of the last form."
+
+#: includes/class-admin.php:1147
+msgid "The email of the last form could not be updated."
+msgstr "The email of the last form could not be updated."
+
+#: includes/class-admin.php:1169
+msgid "The shortcode was added to the page."
+msgstr "The shortcode was added to the page."
+
+#: includes/class-admin.php:1171
+msgid "The page could not be updated."
+msgstr "The page could not be updated."
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:1237
+#, php-format
+msgid "%d forms updated. The previous versions were backed up."
+msgstr "%d forms updated. The previous versions were backed up."
+
+#: includes/class-admin.php:1241
+msgid "This form is not part of the chain."
+msgstr "This form is not part of the chain."
+
+#: includes/class-admin.php:1246
+msgid "The previous version was restored."
+msgstr "The previous version was restored."
+
+#: includes/class-admin.php:1246
+msgid "There is no previous version."
+msgstr "There is no previous version."
+
+#: includes/class-admin.php:1252
+msgid "The file was refused. Upload a .txt or .html file of up to 256 KB."
+msgstr "The file was refused. Upload a .txt or .html file of up to 256 KB."
+
+#: includes/class-admin.php:1260
+msgid "Paste the text or choose a file first."
+msgstr "Paste the text or choose a file first."
+
+#: includes/class-admin.php:1264 includes/class-cli.php:257
+msgid "The text is too large."
+msgstr "The text is too large."
+
+#: includes/class-admin.php:1269 includes/class-cli.php:261
+msgid "The form already has this content."
+msgstr "The form already has this content."
+
+#: includes/class-admin.php:1271
+msgid "The form was updated. The previous version was backed up."
+msgstr "The form was updated. The previous version was backed up."
+
+#: includes/class-admin.php:1273 includes/class-cli.php:265
+msgid "The form could not be updated."
+msgstr "The form could not be updated."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:271 includes/class-chains.php:581
+#, php-format
+msgid "Step %d answer"
+msgstr "Step %d answer"
+
+#: includes/class-chains.php:273
+msgid "Next"
+msgstr "Next"
+
+#: includes/class-chains.php:535
+msgid "Contact Form 7 is not active."
+msgstr "Contact Form 7 is not active."
+
+#: includes/class-chains.php:558
+msgid "A form could not be created. Nothing was changed."
+msgstr "A form could not be created. Nothing was changed."
+
+#: includes/class-chains.php:608 includes/class-chains.php:658
+msgid "The chosen page does not exist."
+msgstr "The chosen page does not exist."
+
+#. translators: %d: form id.
+#: includes/class-chains.php:614 includes/class-chains.php:664
+#, php-format
+msgid "Form %d does not exist."
+msgstr "Form %d does not exist."
+
+#. translators: 1: form id, 2: chain id.
+#: includes/class-chains.php:619 includes/class-chains.php:669
+#, php-format
+msgid "Form %1$d is already used in the chain \"%2$s\"."
+msgstr "Form %1$d is already used in the chain \"%2$s\"."
+
+#: includes/class-chains.php:1041
+msgid "No page is linked to this chain. Choose a page or create one."
+msgstr "No page is linked to this chain. Choose a page or create one."
+
+#: includes/class-chains.php:1055
+msgid "The page does not contain the shortcode of this chain."
+msgstr "The page does not contain the shortcode of this chain."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:1067
+#, php-format
+msgid "The email of step %d is not turned off in Contact Form 7. The plugin still stops it while it is active. Click \"Save changes\" to turn it off again."
+msgstr "The email of step %d is not turned off in Contact Form 7. The plugin still stops it while it is active. Click \"Save changes\" to turn it off again."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:1077
+#, php-format
+msgid "Step %d has a file field. Files are not kept between steps, so the email would not include the file. Put file fields in the last step only."
+msgstr "Step %d has a file field. Files are not kept between steps, so the email would not include the file. Put file fields in the last step only."
+
+#. translators: 1: "Mail" or "Mail (2)", 2: list of mail-tags.
+#: includes/class-chains.php:1092
+#, php-format
+msgid "The %1$s tab of the last form does not show these answers of earlier steps: %2$s. Click \"Add the missing fields to the email\", or put [fcms_all_steps] in the message body."
+msgstr "The %1$s tab of the last form does not show these answers of earlier steps: %2$s. Click \"Add the missing fields to the email\", or put [fcms_all_steps] in the message body."
+
+#: includes/class-chains.php:1093
+msgid "Mail (2)"
+msgstr "Mail (2)"
+
+#: includes/class-chains.php:1093
+msgid "Mail"
+msgstr "Mail"
+
+#. translators: 1: field name, 2: list of step numbers.
+#: includes/class-chains.php:1112
+#, php-format
+msgid "The field \"%1$s\" appears in steps %2$s. The final email can keep only one value for this field. Use a different name in each step."
+msgstr "The field \"%1$s\" appears in steps %2$s. The final email can keep only one value for this field. Use a different name in each step."
+
+#: includes/class-chains.php:1130
+msgid "The chain id is not valid."
+msgstr "The chain id is not valid."
+
+#: includes/class-chains.php:1132
+msgid "The cookie name of the chain is not valid. Use only letters, digits and underscores, up to 64 characters."
+msgstr "The cookie name of the chain is not valid. Use only letters, digits and underscores, up to 64 characters."
+
+#. translators: %s: step key.
+#: includes/class-chains.php:1135
+#, php-format
+msgid "The step key \"%s\" is not valid."
+msgstr "The step key \"%s\" is not valid."
+
+#. translators: %s: step key.
+#: includes/class-chains.php:1138
+#, php-format
+msgid "The step key \"%s\" is used twice."
+msgstr "The step key \"%s\" is used twice."
+
+#. translators: %s: step number.
+#: includes/class-chains.php:1141
+#, php-format
+msgid "The step number %s is used twice."
+msgstr "The step number %s is used twice."
+
+#. translators: %s: form id.
+#: includes/class-chains.php:1144
+#, php-format
+msgid "Form %s does not exist or is in the trash. Restore the form, or choose another form for this step."
+msgstr "Form %s does not exist or is in the trash. Restore the form, or choose another form for this step."
+
+#: includes/class-chains.php:1149
+msgid "Only the last step can be the final step."
+msgstr "Only the last step can be the final step."
+
+#. translators: %s: form id.
+#: includes/class-chains.php:1152
+#, php-format
+msgid "Form %s is used in more than one chain."
+msgstr "Form %s is used in more than one chain."
+
+#: includes/class-chains.php:1154
+msgid "Two chains have the same id."
+msgstr "Two chains have the same id."
+
+#: includes/class-cli.php:87
+msgid "The page must be \"new\", \"none\" or the id of an existing page."
+msgstr "The page must be \"new\", \"none\" or the id of an existing page."
+
+#: includes/class-cli.php:98
+msgid "--steps is ignored when --forms is given: the chain has one step for each form in --forms."
+msgstr "--steps is ignored when --forms is given: the chain has one step for each form in --forms."
+
+#. translators: %s: the value given on the command line.
+#: includes/class-cli.php:107
+#, php-format
+msgid "--forms must be form ids (whole numbers above 0) separated by commas. \"%s\" is not a form id."
+msgstr "--forms must be form ids (whole numbers above 0) separated by commas. \"%s\" is not a form id."
+
+#. translators: %s: the value given on the command line.
+#: includes/class-cli.php:122
+#, php-format
+msgid "--steps must be a whole number from 2 to 20. \"%s\" is not."
+msgstr "--steps must be a whole number from 2 to 20. \"%s\" is not."
+
+#. translators: 1: chain name, 2: id of the new chain.
+#: includes/class-cli.php:141
+#, php-format
+msgid "A chain named like \"%1$s\" already exists, so the new chain got the id \"%2$s\". Use this id in the shortcode and in other commands."
+msgstr "A chain named like \"%1$s\" already exists, so the new chain got the id \"%2$s\". Use this id in the shortcode and in other commands."
+
+#. translators: 1: chain id, 2: form ids, 3: page id, 4: shortcode.
+#: includes/class-cli.php:150
+#, php-format
+msgid "Chain \"%1$s\" created with forms %2$s, page %3$d. Shortcode: %4$s"
+msgstr "Chain \"%1$s\" created with forms %2$s, page %3$d. Shortcode: %4$s"
+
+#. translators: %d: number of forms.
+#: includes/class-cli.php:181
+#, php-format
+msgid "%d form changed."
+msgid_plural "%d forms changed."
+msgstr[0] "%d form changed."
+msgstr[1] "%d forms changed."
+
+#: includes/class-cli.php:205
+msgid "The chain was disconnected."
+msgstr "The chain was disconnected."
+
+#. translators: %d: number of steps.
+#: includes/class-cli.php:242
+#, php-format
+msgid "The step must be between 1 and %d."
+msgstr "The step must be between 1 and %d."
+
+#: includes/class-cli.php:250
+msgid "The file must be a readable .txt or .html file of up to 256 KB."
+msgstr "The file must be a readable .txt or .html file of up to 256 KB."
+
+#. translators: %d: form id.
+#: includes/class-cli.php:271
+#, php-format
+msgid "Form %d updated. The previous version was backed up."
+msgstr "Form %d updated. The previous version was backed up."
+
+#: includes/class-errors.php:49
+msgid "This step was saved."
+msgstr "This step was saved."
+
+#: includes/class-errors.php:50
+msgid "This form is not set up correctly. Please contact the site administrator."
+msgstr "This form is not set up correctly. Please contact the site administrator."
+
+#: includes/class-errors.php:51
+msgid "Your answers were changed in another browser tab. Please reload the page."
+msgstr "Your answers were changed in another browser tab. Please reload the page."
+
+#: includes/class-errors.php:52
+msgid "A step cannot be skipped. Please complete the previous step first."
+msgstr "A step cannot be skipped. Please complete the previous step first."
+
+#: includes/class-errors.php:53
+msgid "This step is too large to be saved."
+msgstr "This step is too large to be saved."
+
+#: includes/class-errors.php:54
+msgid "A previous step is missing. Please go back and complete it."
+msgstr "A previous step is missing. Please go back and complete it."
+
+#: includes/class-errors.php:55
+msgid "Your saved answers were not found or have expired. Please start again from the first step."
+msgstr "Your saved answers were not found or have expired. Please start again from the first step."
+
+#: includes/class-errors.php:56
+msgid "This step is not valid."
+msgstr "This step is not valid."
+
+#: includes/class-errors.php:57
+msgid "Your answers were already sent. Thank you."
+msgstr "Your answers were already sent. Thank you."
+
+#: includes/class-errors.php:58
+msgid "This form is already being sent. Please wait a moment."
+msgstr "This form is already being sent. Please wait a moment."
+
+#: includes/class-errors.php:59
+msgid "Too many forms were started from your connection. Please try again in a few minutes."
+msgstr "Too many forms were started from your connection. Please try again in a few minutes."
+
+#: includes/class-frontend.php:109
+msgid "Your changes on this step are not saved yet. Go back anyway?"
+msgstr "Your changes on this step are not saved yet. Go back anyway?"
+
+#: includes/class-language.php:172
+msgid "Switch the plugin interface to English (left to right)"
+msgstr "Switch the plugin interface to English (left to right)"
+
+#: includes/class-language.php:174
+msgid "Hebrew"
+msgstr "Hebrew"
+
+#: includes/class-language.php:177
+msgid "Switch the plugin interface to Hebrew (right to left)"
+msgstr "Switch the plugin interface to Hebrew (right to left)"
+
+#. translators: %s: chain id.
+#: includes/class-shortcode.php:256
+#, php-format
+msgid "Multi Step Forms: the chain \"%s\" does not exist or is not valid. Open Multi Step Forms in the dashboard to fix it. Only administrators see this message."
+msgstr "Multi Step Forms: the chain \"%s\" does not exist or is not valid. Open Multi Step Forms in the dashboard to fix it. Only administrators see this message."
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:282
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Step %1$d of %2$d"
+
+#: includes/class-shortcode.php:290
+msgid "Back"
+msgstr "Back"
+
+#. translators: %d: step number.
+#: includes/class-shortcode.php:298
+#, php-format
+msgid "Continue to step %d"
+msgstr "Continue to step %d"
+
+#: includes/class-shortcode.php:317
+msgid "Progress"
+msgstr "Progress"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:328
+#, php-format
+msgid "Step %1$d of %2$d, completed"
+msgstr "Step %1$d of %2$d, completed"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:331
+#, php-format
+msgid "Step %1$d of %2$d, not started yet"
+msgstr "Step %1$d of %2$d, not started yet"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:334
+#, php-format
+msgid "Step %1$d of %2$d, current step"
+msgstr "Step %1$d of %2$d, current step"
+
+#. Description of the plugin
+msgid "Chains several Contact Form 7 forms into one multi-step flow on a single page. Steps are saved on the server, and the last form sends one email with the data of every step. Provided as is, without any warranty: use it at your own risk."
+msgstr "Chains several Contact Form 7 forms into one multi-step flow on a single page. Steps are saved on the server, and the last form sends one email with the data of every step. Provided as is, without any warranty: use it at your own risk."

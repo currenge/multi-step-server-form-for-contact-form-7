@@ -1,0 +1,1287 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ziegel
+# This file is distributed under the GPL-2.0-or-later license.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Multi Step Server Form for Contact Form 7 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 22:15+0000\n"
+"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"Last-Translator: ziegel\n"
+"Language-Team: he_IL\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: multi-step-server-form-for-contact-form-7\n"
+
+#: includes/class-admin-notice.php:41
+msgid "Multi Step Forms: the saved chain settings are damaged. Open Multi Step Forms and save each chain again."
+msgstr "טפסים רב-שלביים: הגדרות השרשראות השמורות פגומות. יש לפתוח את טפסים רב-שלביים ולשמור מחדש כל שרשרת."
+
+#. translators: 1: chain id, 2: list of problems.
+#: includes/class-admin-notice.php:46
+#, php-format
+msgid "Multi Step Forms: the chain \"%1$s\" is locked until it is fixed: %2$s"
+msgstr "טפסים רב-שלביים: השרשרת \"%1$s\" נעולה עד שתתוקן: %2$s"
+
+#: includes/class-admin-notice.php:58
+msgid "Open Multi Step Forms"
+msgstr "פתיחת טפסים רב-שלביים"
+
+#: includes/class-admin.php:54 includes/class-admin.php:272
+msgid "Multi Step Server Form for Contact Form 7"
+msgstr "Multi Step Server Form for Contact Form 7"
+
+#: includes/class-admin.php:55
+msgid "Multi Step Forms"
+msgstr "טפסים רב-שלביים"
+
+#: includes/class-admin.php:62 includes/class-admin.php:74 includes/class-admin.php:277
+msgid "Chains"
+msgstr "שרשראות"
+
+#: includes/class-admin.php:63 includes/class-admin.php:624
+msgid "Settings & Help"
+msgstr "הגדרות ועזרה"
+
+#. translators: 1: form title, 2: step number, 3: number of steps.
+#: includes/class-admin.php:98
+#, php-format
+msgid "%1$s is now step %2$d of %3$d."
+msgstr "%1$s הוא עכשיו שלב %2$d מתוך %3$d."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:100
+#, php-format
+msgid "%s was removed from the chain."
+msgstr "%s הוסר מהשרשרת."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:102
+#, php-format
+msgid "%s was added to the chain."
+msgstr "%s נוסף לשרשרת."
+
+#. translators: %s: form title.
+#: includes/class-admin.php:104 includes/class-admin.php:472
+#, php-format
+msgid "Move %s up"
+msgstr "הזזת %s למעלה"
+
+#. translators: %s: form title.
+#: includes/class-admin.php:106 includes/class-admin.php:474
+#, php-format
+msgid "Move %s down"
+msgstr "הזזת %s למטה"
+
+#. translators: %s: form title.
+#: includes/class-admin.php:108 includes/class-admin.php:476
+#, php-format
+msgid "Remove %s"
+msgstr "הסרת %s"
+
+#: includes/class-admin.php:109 includes/class-admin.php:472
+msgid "Up"
+msgstr "למעלה"
+
+#: includes/class-admin.php:110 includes/class-admin.php:474
+msgid "Down"
+msgstr "למטה"
+
+#: includes/class-admin.php:111 includes/class-admin.php:476
+msgid "Remove"
+msgstr "הסרה"
+
+#: includes/class-admin.php:112
+msgid "Final step: sends the email"
+msgstr "שלב אחרון: שולח את המייל"
+
+#: includes/class-admin.php:113
+msgid "Sends no email (answers are saved)"
+msgstr "לא שולח מייל (התשובות נשמרות)"
+
+#: includes/class-admin.php:114
+msgid "New blank form"
+msgstr "טופס ריק חדש"
+
+#: includes/class-admin.php:115
+msgid "Copied."
+msgstr "הועתק."
+
+#: includes/class-admin.php:116
+msgid "Delete this chain? The forms and the page are kept, and every form sends its own email again."
+msgstr "למחוק את השרשרת? הטפסים והעמוד נשמרים, וכל טופס שולח שוב את המייל שלו."
+
+#: includes/class-admin.php:117
+msgid "Add a line for each missing field to the email of the last form? You can edit the lines later in the Mail tab of Contact Form 7."
+msgstr "להוסיף שורה לכל שדה חסר למייל של הטופס האחרון? אפשר לערוך את השורות אחר כך בלשונית האימייל של Contact Form 7."
+
+#: includes/class-admin.php:118
+msgid "Put the previous version back into the Form tab of this form? The current text of the Form tab is replaced."
+msgstr "להחזיר את הגרסה הקודמת ללשונית Form של הטופס הזה? הטקסט הנוכחי בלשונית Form יוחלף."
+
+#: includes/class-admin.php:119
+msgid "The steps or the page were changed and not saved. Click \"Save changes\" first, or the change is lost."
+msgstr "השלבים או העמוד שונו ולא נשמרו. יש ללחוץ קודם על \"שמירת השינויים\", אחרת השינוי יאבד."
+
+#: includes/class-admin.php:120 includes/class-admin.php:263 includes/class-admin.php:651
+msgid "Copy"
+msgstr "העתקה"
+
+#: includes/class-admin.php:121 includes/class-admin.php:406
+msgid "A chain needs at least two forms. Add another step, then save again."
+msgstr "שרשרת צריכה לפחות שני טפסים. יש להוסיף עוד שלב ולשמור שוב."
+
+#: includes/class-admin.php:171 includes/class-language.php:196
+msgid "You are not allowed to do this."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#: includes/class-admin.php:201
+msgid "Contact Form 7 is required. Install and activate it to use Multi Step Server Form for Contact Form 7."
+msgstr "נדרש Contact Form 7. יש להתקין ולהפעיל אותו כדי להשתמש בתוסף Multi Step Server Form for Contact Form 7."
+
+#: includes/class-admin.php:242
+msgid "Create a new page for this chain"
+msgstr "יצירת עמוד חדש לשרשרת"
+
+#: includes/class-admin.php:243
+msgid "No page for now"
+msgstr "בלי עמוד בינתיים"
+
+#: includes/class-admin.php:262 includes/class-admin.php:286 includes/class-admin.php:323
+msgid "Shortcode"
+msgstr "שורטקוד"
+
+#: includes/class-admin.php:274
+msgid "A chain shows several Contact Form 7 forms as steps on one page. Each step is saved on the server, and the last step sends one email with the answers of every step."
+msgstr "שרשרת מציגה כמה טפסים של Contact Form 7 כשלבים בעמוד אחד. כל שלב נשמר בשרת, והשלב האחרון שולח מייל אחד עם התשובות של כל השלבים."
+
+#: includes/class-admin.php:279
+msgid "No chains yet."
+msgstr "עדיין אין שרשראות."
+
+#: includes/class-admin.php:282 includes/class-admin.php:303
+msgid "Name"
+msgstr "שם"
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:283 includes/class-admin.php:307 includes/class-admin.php:397
+msgid "Steps"
+msgstr "שלבים"
+
+#: includes/class-admin.php:284 includes/class-admin.php:309 includes/class-admin.php:338 includes/class-admin.php:430
+msgid "Page"
+msgstr "עמוד"
+
+#: includes/class-admin.php:285 includes/class-admin.php:315
+msgid "Status"
+msgstr "מצב"
+
+#. translators: %s: chain id, as used in the shortcode and in WP-CLI commands.
+#: includes/class-admin.php:305
+#, php-format
+msgid "ID: %s"
+msgstr "מזהה: %s"
+
+#: includes/class-admin.php:307
+#, php-format
+msgid "%d form"
+msgid_plural "%d forms"
+msgstr[0] "טופס %d"
+msgstr[1] "%d טפסים"
+
+#: includes/class-admin.php:313
+msgid "None"
+msgstr "אין"
+
+#: includes/class-admin.php:317
+msgid "Locked: needs fixing"
+msgstr "נעולה: דורשת תיקון"
+
+#: includes/class-admin.php:319
+msgid "Needs attention"
+msgstr "דורשת תשומת לב"
+
+#: includes/class-admin.php:321
+msgid "Active"
+msgstr "פעילה"
+
+#: includes/class-admin.php:331
+msgid "Create a new chain"
+msgstr "יצירת שרשרת חדשה"
+
+#: includes/class-admin.php:332
+msgid "Creates one blank Contact Form 7 form per step and a page with the shortcode, in one click. The email is turned off on every step except the last one."
+msgstr "יוצר בלחיצה אחת טופס Contact Form 7 ריק לכל שלב ועמוד עם השורטקוד. המייל כבוי בכל שלב חוץ מהאחרון."
+
+#: includes/class-admin.php:336 includes/class-admin.php:395
+msgid "Chain name"
+msgstr "שם השרשרת"
+
+#: includes/class-admin.php:337
+msgid "Number of steps"
+msgstr "מספר שלבים"
+
+#: includes/class-admin.php:341 includes/class-admin.php:440
+msgid "Create chain"
+msgstr "יצירת שרשרת"
+
+#: includes/class-admin.php:351
+msgid "Build from existing forms"
+msgstr "בנייה מטפסים קיימים"
+
+#: includes/class-admin.php:352
+msgid "Choose forms that already exist in Contact Form 7, put them in order, and choose the page."
+msgstr "בוחרים טפסים שכבר קיימים ב-Contact Form 7, מסדרים אותם ובוחרים את העמוד."
+
+#: includes/class-admin.php:353
+msgid "Choose forms"
+msgstr "בחירת טפסים"
+
+#. translators: %s: chain name.
+#: includes/class-admin.php:377
+#, php-format
+msgid "Edit chain: %s"
+msgstr "עריכת שרשרת: %s"
+
+#: includes/class-admin.php:377
+msgid "New chain from existing forms"
+msgstr "שרשרת חדשה מטפסים קיימים"
+
+#: includes/class-admin.php:378
+msgid "Back to all chains"
+msgstr "חזרה לכל השרשראות"
+
+#: includes/class-admin.php:398
+msgid "Put the forms in the order the visitor fills them in. The last form is the final step: it sends the email with the answers of every step. Every other form sends no email: the plugin adds one skip_mail line to its Additional Settings and does not change its Mail tab. The line is removed when the form leaves the chain."
+msgstr "יש לסדר את הטפסים לפי הסדר שבו המבקר ממלא אותם. הטופס האחרון הוא השלב הסופי: הוא שולח את המייל עם התשובות של כל השלבים. שאר הטפסים לא שולחים מייל: התוסף מוסיף שורת skip_mail אחת ל-Additional Settings שלהם ולא משנה את לשונית Mail. השורה מוסרת כשהטופס יוצא מהשרשרת."
+
+#: includes/class-admin.php:405
+msgid "Add at least two forms."
+msgstr "יש להוסיף לפחות שני טפסים."
+
+#: includes/class-admin.php:409
+msgid "Add a step"
+msgstr "הוספת שלב"
+
+#: includes/class-admin.php:411
+msgid "+ New blank form"
+msgstr "+ טופס ריק חדש"
+
+#. translators: %s: chain id.
+#: includes/class-admin.php:424
+#, php-format
+msgid "(used in chain %s)"
+msgstr "(בשימוש בשרשרת %s)"
+
+#: includes/class-admin.php:428
+msgid "Add"
+msgstr "הוספה"
+
+#: includes/class-admin.php:431
+msgid "The page shows the chain. It needs only the shortcode; the plugin adds it to the page you choose."
+msgstr "העמוד מציג את השרשרת. הוא צריך רק את השורטקוד; התוסף מוסיף אותו לעמוד שבוחרים."
+
+#: includes/class-admin.php:432
+msgid "Page of this chain"
+msgstr "העמוד של השרשרת"
+
+#: includes/class-admin.php:436
+msgid "Shortcode:"
+msgstr "שורטקוד:"
+
+#: includes/class-admin.php:440
+msgid "Save changes"
+msgstr "שמירת השינויים"
+
+#: includes/class-admin.php:490
+msgid "Health check"
+msgstr "בדיקת תקינות"
+
+#: includes/class-admin.php:492
+msgid "All checks passed. The chain is active."
+msgstr "כל הבדיקות עברו. השרשרת פעילה."
+
+#: includes/class-admin.php:501
+msgid "Error:"
+msgstr "שגיאה:"
+
+#: includes/class-admin.php:501
+msgid "Warning:"
+msgstr "אזהרה:"
+
+#: includes/class-admin.php:506
+msgid "Add the shortcode to the page"
+msgstr "הוספת השורטקוד לעמוד"
+
+#: includes/class-admin.php:513
+msgid "Add the missing fields to the email"
+msgstr "הוספת השדות החסרים למייל"
+
+#: includes/class-admin.php:519
+msgid "While there is an error, every form of this chain refuses submissions and sends no email."
+msgstr "כל עוד יש שגיאה, כל הטפסים של השרשרת דוחים שליחות ולא שולחים מייל."
+
+#: includes/class-admin.php:533
+msgid "Same as the source"
+msgstr "זהה למקור"
+
+#: includes/class-admin.php:535
+msgid "Differs from the source"
+msgstr "שונה מהמקור"
+
+#: includes/class-admin.php:537
+msgid "No source yet"
+msgstr "עדיין אין מקור"
+
+#: includes/class-admin.php:539
+msgid "Form missing"
+msgstr "הטופס חסר"
+
+#: includes/class-admin.php:552
+msgid "Form content"
+msgstr "תוכן הטפסים"
+
+#: includes/class-admin.php:553
+msgid "Paste the text of the Form tab of each step, or upload it as a .txt or .html file. The plugin writes it into the Form tab of Contact Form 7 only; Mail, Messages and Additional Settings are not changed. The previous text is backed up and can be restored."
+msgstr "מדביקים את הטקסט של לשונית Form של כל שלב, או מעלים אותו כקובץ .txt או .html. התוסף כותב אותו רק ללשונית Form של Contact Form 7; הלשוניות Mail, Messages ו-Additional Settings לא משתנות. הטקסט הקודם מגובה ואפשר לשחזר אותו."
+
+#: includes/class-admin.php:554
+msgid "The source is the last text you pasted or uploaded here; the plugin keeps it. \"State\" compares it with the current Form tab, so you can see when someone changed the form in Contact Form 7 after that."
+msgstr "המקור הוא הטקסט האחרון שהודבק או הועלה כאן; התוסף שומר אותו. \"מצב\" משווה אותו ללשונית Form הנוכחית, כך שאפשר לראות אם מישהו שינה את הטופס ב-Contact Form 7 אחר כך."
+
+#: includes/class-admin.php:556 includes/class-admin.php:560
+msgid "Step"
+msgstr "שלב"
+
+#: includes/class-admin.php:556 includes/class-admin.php:560
+msgid "Form"
+msgstr "טופס"
+
+#: includes/class-admin.php:556 includes/class-admin.php:561
+msgid "State"
+msgstr "מצב"
+
+#: includes/class-admin.php:556 includes/class-admin.php:561
+msgid "Update"
+msgstr "עדכון"
+
+#: includes/class-admin.php:567
+msgid "Paste or upload content"
+msgstr "הדבקה או העלאה של תוכן"
+
+#: includes/class-admin.php:568
+msgid "Form tab text"
+msgstr "הטקסט של לשונית Form"
+
+#: includes/class-admin.php:569
+msgid "Or upload a .txt or .html file"
+msgstr "או העלאת קובץ .txt או .html"
+
+#: includes/class-admin.php:570
+msgid "Save and update the form"
+msgstr "שמירה ועדכון הטופס"
+
+#: includes/class-admin.php:571
+msgid "Current text of the Form tab"
+msgstr "הטקסט הנוכחי של לשונית Form"
+
+#: includes/class-admin.php:574
+msgid "Update from the saved source"
+msgstr "עדכון מהמקור השמור"
+
+#: includes/class-admin.php:577
+msgid "Restore the previous version"
+msgstr "שחזור הגרסה הקודמת"
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:589
+#, php-format
+msgid "Update all forms that differ (%d)"
+msgstr "עדכון כל הטפסים השונים (%d)"
+
+#: includes/class-admin.php:600
+msgid "Delete chain"
+msgstr "מחיקת השרשרת"
+
+#: includes/class-admin.php:601
+msgid "Deletes only the chain. The forms and the page are kept, and every form sends its own email again."
+msgstr "מוחק רק את השרשרת. הטפסים והעמוד נשמרים, וכל טופס שולח שוב את המייל שלו."
+
+#: includes/class-admin.php:605
+msgid "Delete chain (forms and page are kept)"
+msgstr "מחיקת השרשרת (הטפסים והעמוד נשמרים)"
+
+#: includes/class-admin.php:614
+msgid "Use at your own risk."
+msgstr "השימוש על אחריותך בלבד."
+
+#: includes/class-admin.php:614
+msgid "This plugin is free software, provided as is, without any warranty. Test every chain on your site before you rely on it, and keep backups. The developer accepts no liability for any loss or damage that may result from using the plugin."
+msgstr "התוסף הזה הוא תוכנה חופשית, שמסופקת כמות שהיא (as is), בלי אחריות מכל סוג. יש לבדוק כל שרשרת באתר לפני שסומכים עליה, ולשמור גיבויים. מפתח התוסף אינו נושא באחריות לכל אובדן או נזק שעלולים לנבוע מהשימוש בתוסף."
+
+#: includes/class-admin.php:628 includes/class-admin.php:682
+msgid "How it works"
+msgstr "איך זה עובד"
+
+#: includes/class-admin.php:629
+msgid "A chain shows several Contact Form 7 forms as steps on one page. The visitor fills in one step at a time; every step is saved on the server, and the last step sends one email with the answers of all steps. Follow these steps to set one up. The numbers in each picture match the numbered explanations above it."
+msgstr "שרשרת מציגה כמה טפסים של Contact Form 7 כשלבים בעמוד אחד. המבקר ממלא שלב אחד בכל פעם; כל שלב נשמר בשרת, והשלב האחרון שולח מייל אחד עם התשובות של כל השלבים. כדי להקים שרשרת, יש לעקוב אחרי השלבים הבאים. המספרים בכל תמונה מתאימים להסברים הממוספרים שמעליה."
+
+#: includes/class-admin.php:636 includes/class-admin.php:688
+msgid "Encryption key"
+msgstr "מפתח הצפנה"
+
+#: includes/class-admin.php:637
+msgid "The answers of each step wait on the server, encrypted, until the last step is sent."
+msgstr "התשובות של כל שלב ממתינות בשרת, מוצפנות, עד שהשלב האחרון נשלח."
+
+#: includes/class-admin.php:640
+msgid "The key is set in wp-config.php (FCMS_KEY)."
+msgstr "המפתח מוגדר בקובץ wp-config.php (FCMS_KEY)."
+
+#: includes/class-admin.php:642
+msgid "The key in wp-config.php is shorter than 32 characters. Use a long random key, such as the line below."
+msgstr "המפתח בקובץ wp-config.php קצר מ-32 תווים. מומלץ להשתמש במפתח אקראי וארוך, כמו בשורה שלמטה."
+
+#: includes/class-admin.php:647
+msgid "The plugin created a random key and keeps it in the database. Nothing else is needed."
+msgstr "התוסף יצר מפתח אקראי ושומר אותו במסד הנתונים. לא נדרש דבר נוסף."
+
+#: includes/class-admin.php:648
+msgid "Optional, for more security: keep the key outside the database. Copy this line into wp-config.php, above the line \"That's all, stop editing\". Steps that visitors started before the change cannot be continued."
+msgstr "רשות, לאבטחה נוספת: לשמור את המפתח מחוץ למסד הנתונים. מעתיקים את השורה הזו לקובץ wp-config.php, מעל השורה \"That's all, stop editing\". שלבים שמבקרים התחילו לפני השינוי לא יוכלו להמשיך."
+
+#: includes/class-admin.php:650
+msgid "Line for wp-config.php"
+msgstr "שורה לקובץ wp-config.php"
+
+#: includes/class-admin.php:652
+msgid "A new random key is suggested each time this screen is loaded. Any of them works; copy one line and keep it."
+msgstr "בכל טעינה של המסך מוצע מפתח אקראי חדש. כל אחד מהם מתאים; יש להעתיק שורה אחת ולשמור אותה."
+
+#: includes/class-admin.php:657 includes/class-admin.php:690
+msgid "No warranty"
+msgstr "אין אחריות"
+
+#: includes/class-admin.php:659
+msgid "This plugin is released under the GNU General Public License, version 2 or later. As the license says in sections 11 and 12, the program is provided \"as is\", without warranty of any kind, and the entire risk as to its quality and performance is with you. No copyright holder is liable for damages arising from its use, including loss of data or lost submissions."
+msgstr "התוסף הזה מופץ לפי רישיון GNU General Public License, גרסה 2 או מאוחרת יותר. כפי שכתוב ברישיון בסעיפים 11 ו-12, התוכנה מסופקת \"כמות שהיא\", בלי אחריות מכל סוג, וכל הסיכון לגבי איכותה וביצועיה הוא עליך. אף בעל זכויות יוצרים אינו אחראי לנזקים שנובעים מהשימוש בה, כולל אובדן נתונים או פניות שלא נשלחו."
+
+#: includes/class-admin.php:660 includes/class-admin.php:691
+msgid "Deactivating the plugin"
+msgstr "השבתת התוסף"
+
+#: includes/class-admin.php:661
+msgid "Deactivating the plugin gives every form of every chain its email back, and the chain pages show the shortcode as plain text until you activate the plugin again. Activating it again sets the chains up again. Delete a chain only when you want to remove it for good."
+msgstr "השבתת התוסף מחזירה לכל טופס בכל שרשרת את המייל שלו, ועמודי השרשראות מציגים את השורטקוד כטקסט רגיל עד שמפעילים את התוסף שוב. הפעלה מחדש מגדירה את השרשראות שוב. יש למחוק שרשרת רק כשרוצים להסיר אותה לצמיתות."
+
+#: includes/class-admin.php:663 includes/class-admin.php:692
+msgid "Command line (optional)"
+msgstr "שורת פקודה (רשות)"
+
+#: includes/class-admin.php:664
+msgid "With WP-CLI the same actions are available:"
+msgstr "עם WP-CLI זמינות אותן פעולות:"
+
+#: includes/class-admin.php:681
+msgid "On this screen"
+msgstr "במסך הזה"
+
+#: includes/class-admin.php:689 includes/class-admin.php:973
+msgid "File check"
+msgstr "בדיקת קבצים"
+
+#. translators: 1: step number of the guide, 2: title of the step.
+#: includes/class-admin.php:710
+#, php-format
+msgid "Step %1$d: %2$s"
+msgstr "שלב %1$d: %2$s"
+
+#. translators: %d: picture number, the same as the step number of the guide.
+#: includes/class-admin.php:764
+#, php-format
+msgid "Picture %d. Click the picture to open it at full size."
+msgstr "תמונה %d. לחיצה על התמונה פותחת אותה בגודל מלא."
+
+#: includes/class-admin.php:777
+msgid "Create a chain in one click"
+msgstr "יצירת שרשרת בלחיצה אחת"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:779
+msgid "The quickest way to start. Open Multi Step Forms > Chains and use the \"Create a new chain\" box."
+msgstr "הדרך המהירה ביותר להתחיל. יש לפתוח את טפסים רב-שלביים > שרשראות ולהשתמש בתיבה \"יצירת שרשרת חדשה\"."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:782
+msgid "Type a name for the chain, for example \"Service request\". The new page gets the same name."
+msgstr "יש להקליד שם לשרשרת, למשל \"בקשת שירות\". העמוד החדש יקבל את אותו השם."
+
+#: includes/class-admin.php:783
+msgid "Choose how many steps the chain has, from 2 to 20. Each step is one Contact Form 7 form."
+msgstr "יש לבחור כמה שלבים יש בשרשרת, בין 2 ל-20. כל שלב הוא טופס אחד של Contact Form 7."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:785
+msgid "Choose the page. The default, \"Create a new page for this chain\", makes a new page with the shortcode already in it."
+msgstr "יש לבחור את העמוד. ברירת המחדל, \"יצירת עמוד חדש לשרשרת\", יוצרת עמוד חדש שהשורטקוד כבר נמצא בו."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:787
+msgid "Click \"Create chain\". The plugin creates one blank form per step and the page, turns off the email of every step except the last one, and opens the chain editor."
+msgstr "יש ללחוץ על \"יצירת שרשרת\". התוסף יוצר טופס ריק אחד לכל שלב ואת העמוד, מכבה את המייל של כל שלב מלבד האחרון, ופותח את עורך השרשרת."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:792
+msgid "The \"Create a new chain\" box on the Chains screen, with the chain name, the number of steps, the page and the \"Create chain\" button."
+msgstr "התיבה \"יצירת שרשרת חדשה\" במסך השרשראות, עם שם השרשרת, מספר השלבים, העמוד והכפתור \"יצירת שרשרת\"."
+
+#: includes/class-admin.php:795
+msgid "Or build a chain from forms you already have"
+msgstr "או בניית שרשרת מטפסים שכבר קיימים"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:797
+msgid "If your forms already exist in Contact Form 7, click \"Choose forms\" in the \"Build from existing forms\" box."
+msgstr "אם הטפסים כבר קיימים ב-Contact Form 7, יש ללחוץ על \"בחירת טפסים\" בתיבה \"בנייה מטפסים קיימים\"."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:800
+msgid "In \"Add a step\", choose a form. A form that is already used in another chain cannot be chosen."
+msgstr "ב\"הוספת שלב\" יש לבחור טופס. אי אפשר לבחור טופס שכבר משמש בשרשרת אחרת."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:802
+msgid "Click \"Add\". Repeat for every step, in the order the visitor fills them in."
+msgstr "יש ללחוץ על \"הוספה\". חוזרים על כך לכל שלב, לפי הסדר שבו המבקר ממלא אותם."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:804
+msgid "Change the order by dragging a step, or with Up and Down. \"Remove\" takes a form out of the list; the form itself is not deleted."
+msgstr "אפשר לשנות את הסדר בגרירת שלב, או בכפתורים למעלה ולמטה. \"הסרה\" מוציאה טופס מהרשימה; הטופס עצמו לא נמחק."
+
+#: includes/class-admin.php:805
+msgid "Choose the page that shows the chain: a new page, an existing page, or no page for now."
+msgstr "יש לבחור את העמוד שמציג את השרשרת: עמוד חדש, עמוד קיים, או בלי עמוד בינתיים."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:807
+msgid "Click \"Create chain\"."
+msgstr "יש ללחוץ על \"יצירת שרשרת\"."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:812
+msgid "The screen for a new chain from existing forms, with two forms added as steps, the page choice and the \"Create chain\" button."
+msgstr "המסך של שרשרת חדשה מטפסים קיימים, עם שני טפסים שנוספו כשלבים, בחירת העמוד והכפתור \"יצירת שרשרת\"."
+
+#: includes/class-admin.php:815
+msgid "The chain editor: steps, order, page, shortcode and health check"
+msgstr "עורך השרשרת: שלבים, סדר, עמוד, שורטקוד ובדיקת תקינות"
+
+#: includes/class-admin.php:816
+msgid "Click the name of a chain on the Chains screen to open its editor."
+msgstr "לחיצה על שם של שרשרת במסך השרשראות פותחת את העורך שלה."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:819
+msgid "Health check: tells whether the chain is ready. \"All checks passed\" means the chain is active. Step 8 explains the warnings."
+msgstr "בדיקת תקינות: מראה אם השרשרת מוכנה. \"כל הבדיקות עברו\" אומר שהשרשרת פעילה. שלב 8 מסביר את האזהרות."
+
+#: includes/class-admin.php:820
+msgid "Steps: the forms in the order the visitor fills them in. Drag a step, or use Up and Down, to change the order. Click the name of a form to open it in Contact Form 7."
+msgstr "שלבים: הטפסים לפי הסדר שבו המבקר ממלא אותם. כדי לשנות את הסדר יש לגרור שלב, או להשתמש בלמעלה ולמטה. לחיצה על שם של טופס פותחת אותו ב-Contact Form 7."
+
+#: includes/class-admin.php:821
+msgid "The label shows what each step does. The last step sends the email; every other step saves the answers and sends no email."
+msgstr "התווית מראה מה כל שלב עושה. השלב האחרון שולח את המייל; כל שלב אחר שומר את התשובות ולא שולח מייל."
+
+#: includes/class-admin.php:822
+msgid "Add a step: adds another existing form, or a new blank form, at the end of the list."
+msgstr "הוספת שלב: מוסיפה טופס קיים נוסף, או טופס ריק חדש, בסוף הרשימה."
+
+#: includes/class-admin.php:823
+msgid "Page: the page that shows the chain. The plugin adds the shortcode to the page you choose."
+msgstr "עמוד: העמוד שמציג את השרשרת. התוסף מוסיף את השורטקוד לעמוד שנבחר."
+
+#: includes/class-admin.php:824
+msgid "Shortcode: copy it if you want to show the chain on another page yourself."
+msgstr "שורטקוד: אפשר להעתיק אותו כדי להציג את השרשרת בעצמך בעמוד אחר."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:826
+msgid "Click \"Save changes\". Nothing is changed before you save."
+msgstr "יש ללחוץ על \"שמירת השינויים\". שום דבר לא משתנה לפני השמירה."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:831
+msgid "The chain editor with the health check, the list of steps and their labels, \"Add a step\", the page, the shortcode and the \"Save changes\" button."
+msgstr "עורך השרשרת עם בדיקת התקינות, רשימת השלבים והתוויות שלהם, \"הוספת שלב\", העמוד, השורטקוד והכפתור \"שמירת השינויים\"."
+
+#: includes/class-admin.php:834
+msgid "Edit the fields of each step in Contact Form 7"
+msgstr "עריכת השדות של כל שלב ב-Contact Form 7"
+
+#: includes/class-admin.php:835
+msgid "Each step is a normal Contact Form 7 form. In the chain editor, click the name of a step to open it."
+msgstr "כל שלב הוא טופס רגיל של Contact Form 7. בעורך השרשרת, לחיצה על שם של שלב פותחת אותו."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:838
+msgid "In the Form tab, add the fields of this step. Give each field a name that no other step uses, for example fc-name in step 1 and fc-email in step 2. Two fields with the same name would overwrite each other in the email."
+msgstr "בלשונית טופס (Form) יש להוסיף את השדות של השלב הזה. יש לתת לכל שדה שם ששום שלב אחר לא משתמש בו, למשל fc-name בשלב 1 ו-fc-email בשלב 2. שני שדות עם אותו שם ידרסו זה את זה במייל."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:840
+msgid "You do not need to change the email settings of the first steps. The plugin turns their email off for you with a skip_mail line in the Additional Settings tab, and removes the line when the form leaves the chain."
+msgstr "אין צורך לשנות את הגדרות המייל של השלבים הראשונים. התוסף מכבה את המייל שלהם בשבילך בעזרת שורת skip_mail בלשונית הגדרות נוספות (Additional Settings), ומסיר את השורה כשהטופס יוצא מהשרשרת."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:844
+msgid "Click \"Save\" in Contact Form 7."
+msgstr "יש ללחוץ על \"שמירה\" ב-Contact Form 7."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:846
+msgid "You can also paste the text of each form in \"Form content\" at the bottom of the chain editor."
+msgstr "אפשר גם להדביק את הטקסט של כל טופס ב\"תוכן הטפסים\" בתחתית עורך השרשרת."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:850
+msgid "The Form tab of step 2 in Contact Form 7, with a field named fc-email."
+msgstr "לשונית הטופס של שלב 2 ב-Contact Form 7, עם שדה בשם fc-email."
+
+#: includes/class-admin.php:853
+msgid "Write the email in the Mail tab of the last form"
+msgstr "כתיבת המייל בלשונית האימייל (Mail) של הטופס האחרון"
+
+#: includes/class-admin.php:854
+msgid "Only the last form of the chain sends an email. Open it in Contact Form 7, then open its Mail tab."
+msgstr "רק הטופס האחרון בשרשרת שולח מייל. יש לפתוח אותו ב-Contact Form 7, ואז את לשונית האימייל (Mail) שלו."
+
+#: includes/class-admin.php:856
+msgid "The list of mail-tags includes the fields of every step of the chain, not only the fields of this form."
+msgstr "רשימת תגיות האימייל כוללת את השדות של כל שלבי השרשרת, לא רק את השדות של הטופס הזה."
+
+#: includes/class-admin.php:857
+msgid "Fill in To, From and Subject as for any Contact Form 7 form."
+msgstr "את השדות אל, מאת ונושא ממלאים כמו בכל טופס של Contact Form 7."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:859
+msgid "In Message body, use the fields of every step, for example [fc-name] from step 1, [fc-email] from step 2 and [fc-message] from step 3. Then save the form."
+msgstr "בגוף ההודעה אפשר להשתמש בשדות של כל השלבים, למשל [fc-name] משלב 1, [fc-email] משלב 2 ו-[fc-message] משלב 3. אחר כך יש לשמור את הטופס."
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:863
+msgid "Shortcut: put [fcms_all_steps] in Message body. It prints every answer of every step, one \"Label: answer\" line each. The label is the text of the label around the field in the Form tab, or the field name."
+msgstr "קיצור דרך: אפשר להוסיף את [fcms_all_steps] לגוף ההודעה. התגית מדפיסה את כל התשובות של כל השלבים, שורה אחת \"תווית: תשובה\" לכל שדה. התווית היא הטקסט של ה-label שסביב השדה בלשונית הטופס, או שם השדה."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:865
+msgid "If the email leaves out a field of an earlier step, the health check of the chain warns you, and the button \"Add the missing fields to the email\" adds one line for each missing field."
+msgstr "אם המייל משמיט שדה של שלב קודם, בדיקת התקינות של השרשרת מתריעה על כך, והכפתור \"הוספת השדות החסרים למייל\" מוסיף שורה אחת לכל שדה חסר."
+
+#: includes/class-admin.php:868
+msgid "The Mail tab of the last form in Contact Form 7. The message body uses fields from all three steps."
+msgstr "לשונית האימייל של הטופס האחרון ב-Contact Form 7. גוף ההודעה משתמש בשדות משלושת השלבים."
+
+#: includes/class-admin.php:871
+msgid "The page as the visitor sees it"
+msgstr "העמוד כפי שהמבקר רואה אותו"
+
+#: includes/class-admin.php:872
+msgid "Open the page of the chain to test it. The visitor sees one step at a time, in the language of the site."
+msgstr "כדי לבדוק את השרשרת יש לפתוח את העמוד שלה. המבקר רואה שלב אחד בכל פעם, בשפת האתר."
+
+#: includes/class-admin.php:874
+msgid "The numbers show the progress. A step that is already done can be clicked to go back to it."
+msgstr "המספרים מראים את ההתקדמות. אפשר ללחוץ על שלב שכבר הושלם כדי לחזור אליו."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:876
+msgid "\"Back\" returns to the previous step. The answers given there are filled in again."
+msgstr "\"חזרה\" מחזירה לשלב הקודם. התשובות שניתנו בו ממולאות שוב."
+
+#: includes/class-admin.php:877
+msgid "Each step is checked when the visitor clicks the button, so a mistake, such as an email address that is not valid, is shown on the same step."
+msgstr "כל שלב נבדק כשהמבקר לוחץ על הכפתור, כך שטעות, למשל כתובת מייל לא תקינה, מוצגת באותו שלב."
+
+#: includes/class-admin.php:878
+msgid "The button saves the step on the server and opens the next step."
+msgstr "הכפתור שומר את השלב בשרת ופותח את השלב הבא."
+
+#: includes/class-admin.php:882
+msgid "Step 2 of 3 on the page: the progress numbers, the Back link, an email field with an error message, and the button."
+msgstr "שלב 2 מתוך 3 בעמוד: מספרי ההתקדמות, הקישור חזרה, שדה מייל עם הודעת שגיאה, והכפתור."
+
+#: includes/class-admin.php:885
+msgid "The finished screen and the one email"
+msgstr "מסך הסיום והמייל האחד"
+
+#: includes/class-admin.php:888
+msgid "After the last step, the visitor sees the usual thank-you message of Contact Form 7."
+msgstr "אחרי השלב האחרון המבקר רואה את הודעת התודה הרגילה של Contact Form 7."
+
+#: includes/class-admin.php:889
+msgid "You receive one email, written by the Mail tab of the last form, with the answers of every step. The saved steps are then removed from the server."
+msgstr "מגיע אליך מייל אחד, לפי לשונית האימייל של הטופס האחרון, עם התשובות של כל השלבים. אחר כך השלבים השמורים נמחקים מהשרת."
+
+#: includes/class-admin.php:893
+msgid "The thank-you message after the last step, and the one email with the answers of all three steps."
+msgstr "הודעת התודה אחרי השלב האחרון, והמייל האחד עם התשובות של שלושת השלבים."
+
+#: includes/class-admin.php:896
+msgid "Health check warnings and how to fix them"
+msgstr "אזהרות בבדיקת התקינות ואיך לתקן אותן"
+
+#: includes/class-admin.php:897
+msgid "The health check at the top of the chain editor lists what needs attention. A warning means the chain works, but something should be fixed. An error locks the chain: its forms refuse submissions and send no email until it is fixed."
+msgstr "בדיקת התקינות בראש עורך השרשרת מציגה מה דורש תשומת לב. אזהרה אומרת שהשרשרת עובדת, אבל כדאי לתקן משהו. שגיאה נועלת את השרשרת: הטפסים שלה דוחים שליחות ולא שולחים מייל עד שהיא מתוקנת."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:900
+msgid "\"The page does not contain the shortcode of this chain\": click \"Add the shortcode to the page\", or paste the shortcode into the page yourself."
+msgstr "\"העמוד אינו מכיל את השורטקוד של השרשרת\": יש ללחוץ על \"הוספת השורטקוד לעמוד\", או להדביק את השורטקוד בעמוד בעצמך."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:902
+msgid "\"The Mail tab of the last form does not show these answers of earlier steps\": click \"Add the missing fields to the email\" and confirm. One line \"Label: [field]\" is added for each missing field, above the signature line of the email. Or put [fcms_all_steps] in Message body."
+msgstr "\"לשונית האימייל של הטופס האחרון אינה מציגה את התשובות האלה משלבים קודמים\": יש ללחוץ על \"הוספת השדות החסרים למייל\" ולאשר. לכל שדה חסר נוספת שורה אחת \"תווית: [שדה]\", מעל שורת החתימה של המייל. אפשר גם להוסיף את [fcms_all_steps] לגוף ההודעה."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:904
+msgid "\"The field ... appears in steps ...\": rename the field in one of the forms, so that each step uses its own names."
+msgstr "\"השדה ... מופיע בשלבים ...\": יש לשנות את שם השדה באחד הטפסים, כך שכל שלב ישתמש בשמות משלו."
+
+#: includes/class-admin.php:907
+msgid "Other messages you may see:"
+msgstr "הודעות נוספות שעשויות להופיע:"
+
+#: includes/class-admin.php:909
+msgid "No page is linked to this chain."
+msgstr "אין עמוד מקושר לשרשרת."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:911
+msgid "Choose a page in \"Page of this chain\" and save."
+msgstr "יש לבחור עמוד ב\"העמוד של השרשרת\" ולשמור."
+
+#: includes/class-admin.php:914 includes/class-chains.php:1048
+msgid "The page of this chain is not published."
+msgstr "העמוד של השרשרת אינו מפורסם."
+
+#: includes/class-admin.php:915
+msgid "Publish the page in WordPress."
+msgstr "יש לפרסם את העמוד בוורדפרס."
+
+#: includes/class-admin.php:918
+msgid "The email of a step is not turned off."
+msgstr "המייל של שלב אינו כבוי."
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:920
+msgid "Click \"Save changes\" in the chain editor."
+msgstr "יש ללחוץ על \"שמירת השינויים\" בעורך השרשרת."
+
+#: includes/class-admin.php:923
+msgid "A step has a file field."
+msgstr "בשלב יש שדה קובץ."
+
+#: includes/class-admin.php:924
+msgid "Move the file field to the last step."
+msgstr "יש להעביר את שדה הקובץ לשלב האחרון."
+
+#: includes/class-admin.php:927
+msgid "A form does not exist or is in the trash (error)."
+msgstr "טופס אינו קיים או נמצא בפח (שגיאה)."
+
+#: includes/class-admin.php:928
+msgid "Restore the form in Contact Form 7, or remove the step and choose another form."
+msgstr "יש לשחזר את הטופס ב-Contact Form 7, או להסיר את השלב ולבחור טופס אחר."
+
+#: includes/class-admin.php:932
+msgid "A health check with three warnings: the page has no shortcode, the email leaves out a field of an earlier step, and one field name is used in two steps."
+msgstr "בדיקת תקינות עם שלוש אזהרות: בעמוד אין שורטקוד, המייל משמיט שדה של שלב קודם, ושם שדה אחד משמש בשני שלבים."
+
+#: includes/class-admin.php:935
+msgid "Troubleshooting"
+msgstr "פתרון בעיות"
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:939
+msgid "The Additional Settings tab of every step except the last one holds the lines of the plugin, between \"# multi-step-server-form:begin\" and \"# multi-step-server-form:end\". They turn the email of that step off. Do not edit or remove them; the plugin manages them."
+msgstr "לשונית הגדרות נוספות (Additional Settings) של כל שלב מלבד האחרון מכילה את השורות של התוסף, בין \"# multi-step-server-form:begin\" ל-\"# multi-step-server-form:end\". הן מכבות את המייל של אותו שלב. אין לערוך או למחוק אותן; התוסף מנהל אותן."
+
+#: includes/class-admin.php:943
+msgid "Caching or a CDN:"
+msgstr "מטמון או CDN:"
+
+#. translators: Keep field names, mail-tags, file names and code (such as fc-name, [fc-email], skip_mail, fcms_) unchanged.
+#: includes/class-admin.php:945
+msgid "the chain page must not be cached. The plugin asks browsers and caches not to store it, but some caching plugins and CDNs ignore this. Exclude the chain page from the cache, and bypass the cache for visitors who have a cookie whose name starts with fcms_."
+msgstr "אסור לשמור את עמוד השרשרת במטמון. התוסף מבקש מדפדפנים וממטמונים לא לשמור אותו, אבל חלק מתוספי המטמון ומשירותי ה-CDN מתעלמים מכך. יש להחריג את עמוד השרשרת מהמטמון, ולעקוף את המטמון למבקרים שיש להם עוגייה ששמה מתחיל ב-fcms_."
+
+#: includes/class-admin.php:948
+msgid "No email received:"
+msgstr "לא התקבל מייל:"
+
+#: includes/class-admin.php:949
+msgid "first send a normal Contact Form 7 form on your site. If that email does not arrive either, the mail settings of the site need fixing, for example with an SMTP plugin. Then check the Mail tab of the last form, and check that the health check shows no error."
+msgstr "קודם יש לשלוח טופס רגיל של Contact Form 7 באתר. אם גם המייל הזה לא מגיע, צריך לתקן את הגדרות המייל של האתר, למשל בעזרת תוסף SMTP. אחר כך יש לבדוק את לשונית האימייל של הטופס האחרון, ולוודא שבדיקת התקינות לא מציגה שגיאה."
+
+#: includes/class-admin.php:952
+msgid "File fields:"
+msgstr "שדות קובץ:"
+
+#: includes/class-admin.php:953
+msgid "put them in the last step only. Files are not kept between steps."
+msgstr "יש לשים אותם בשלב האחרון בלבד. קבצים אינם נשמרים בין שלבים."
+
+#: includes/class-admin.php:956
+msgid "Deactivation:"
+msgstr "השבתה:"
+
+#. translators: Text in double quotes is a label of the plugin or of Contact Form 7; use the same translation as that label.
+#: includes/class-admin.php:958
+msgid "deactivating the plugin gives every form its email back, and the page shows the shortcode as plain text. See \"Deactivating the plugin\" below."
+msgstr "השבתת התוסף מחזירה לכל טופס את המייל שלו, והעמוד מציג את השורטקוד כטקסט רגיל. פרטים ב\"השבתת התוסף\" בהמשך."
+
+#: includes/class-admin.php:962
+msgid "The Additional Settings tab of step 1 in Contact Form 7, with the lines that the plugin added to turn the email of the step off."
+msgstr "לשונית ההגדרות הנוספות של שלב 1 ב-Contact Form 7, עם השורות שהתוסף הוסיף כדי לכבות את המייל של השלב."
+
+#: includes/class-admin.php:974
+msgid "Compares the files of the plugin with the list of files and checksums written when this version was built. A changed file can mean an edit, a failed update or an attack. A PHP, JS or CSS file that is not in the list is usually left over from an older version after the plugin was uploaded by hand."
+msgstr "משווה את קבצי התוסף לרשימת הקבצים וסכומי הביקורת שנכתבה כשהגרסה הזאת נבנתה. קובץ ששונה יכול להעיד על עריכה, על עדכון שנכשל או על פריצה. קובץ PHP,‏ JS או CSS שאינו ברשימה הוא בדרך כלל שארית מגרסה ישנה, אחרי שהתוסף הועלה ידנית."
+
+#. translators: checksums.json is a file name; keep it unchanged.
+#: includes/class-admin.php:981
+msgid "File check is not available: checksums.json is missing."
+msgstr "בדיקת הקבצים אינה זמינה: הקובץ checksums.json חסר."
+
+#. translators: checksums.json is a file name; keep it unchanged.
+#: includes/class-admin.php:986
+msgid "File check is not available: checksums.json is not valid."
+msgstr "בדיקת הקבצים אינה זמינה: הקובץ checksums.json אינו תקין."
+
+#. translators: 1: version written in checksums.json, 2: version of the plugin.
+#: includes/class-admin.php:991
+#, php-format
+msgid "checksums.json belongs to version %1$s, but the plugin is version %2$s."
+msgstr "הקובץ checksums.json שייך לגרסה %1$s, אבל גרסת התוסף היא %2$s."
+
+#. translators: 1: number of files, 2: plugin version.
+#: includes/class-admin.php:995
+#, php-format
+msgid "All %1$d plugin file matches version %2$s."
+msgid_plural "All %1$d plugin files match version %2$s."
+msgstr[0] "קובץ התוסף היחיד (%1$d) תואם לגרסה %2$s."
+msgstr[1] "כל %1$d קבצי התוסף תואמים לגרסה %2$s."
+
+#: includes/class-admin.php:1000
+msgid "Changed files (the content differs from the release):"
+msgstr "קבצים ששונו (התוכן שונה מהגרסה שפורסמה):"
+
+#: includes/class-admin.php:1001
+msgid "Missing files:"
+msgstr "קבצים חסרים:"
+
+#: includes/class-admin.php:1002
+msgid "Extra PHP, JS or CSS files that are not part of this version (often left over from an older version; delete them):"
+msgstr "קבצי PHP,‏ JS או CSS נוספים שאינם חלק מהגרסה הזאת (לרוב שאריות מגרסה ישנה; יש למחוק אותם):"
+
+#. translators: Text in double quotes is a label of WordPress; use the same translation as that label.
+#: includes/class-admin.php:1015
+msgid "To repair the plugin, upload the release zip of this version again in Plugins > Add New Plugin > Upload Plugin, and choose \"Replace current with uploaded\"."
+msgstr "כדי לתקן את התוסף, יש להעלות שוב את קובץ ה-zip של הגרסה הזאת בתוספים > הוספת תוסף > העלאת תוסף, ולבחור \"החלפת הנוכחי בגרסה שהועלתה\"."
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:1036
+#, php-format
+msgid "Chain created with %d forms. Next: add the fields of each form, and write the email in the last form."
+msgstr "השרשרת נוצרה עם %d טפסים. הצעד הבא: להוסיף את השדות של כל טופס ולכתוב את המייל בטופס האחרון."
+
+#: includes/class-admin.php:1067 includes/class-chains.php:605 includes/class-chains.php:655 includes/class-chains.php:1146
+msgid "A chain needs at least two forms."
+msgstr "שרשרת צריכה לפחות שני טפסים."
+
+#: includes/class-admin.php:1070 includes/class-chains.php:540
+msgid "Multi-step form"
+msgstr "טופס רב-שלבי"
+
+#. translators: 1: chain title, 2: step number.
+#: includes/class-admin.php:1079 includes/class-chains.php:544
+#, php-format
+msgid "%1$s – Step %2$d"
+msgstr "%1$s – שלב %2$d"
+
+#: includes/class-admin.php:1083
+msgid "A form could not be created."
+msgstr "לא ניתן היה ליצור טופס."
+
+#: includes/class-admin.php:1106
+msgid "The chain was saved. The email is off on every step except the last one."
+msgstr "השרשרת נשמרה. המייל כבוי בכל שלב חוץ מהאחרון."
+
+#: includes/class-admin.php:1126
+msgid "The chain was deleted. The forms and the page are kept, and every form sends its own email again."
+msgstr "השרשרת נמחקה. הטפסים והעמוד נשמרו, וכל טופס שולח שוב את המייל שלו."
+
+#: includes/class-admin.php:1128 includes/class-admin.php:1227 includes/class-chains.php:651 includes/class-cli.php:174 includes/class-cli.php:202 includes/class-cli.php:234
+msgid "This chain does not exist."
+msgstr "השרשרת לא קיימת."
+
+#. translators: %d: number of lines.
+#: includes/class-admin.php:1145
+#, php-format
+msgid "%d line was added to the email of the last form."
+msgid_plural "%d lines were added to the email of the last form."
+msgstr[0] "שורה אחת (%d) נוספה למייל של הטופס האחרון."
+msgstr[1] "%d שורות נוספו למייל של הטופס האחרון."
+
+#: includes/class-admin.php:1147
+msgid "The email of the last form could not be updated."
+msgstr "לא ניתן היה לעדכן את המייל של הטופס האחרון."
+
+#: includes/class-admin.php:1169
+msgid "The shortcode was added to the page."
+msgstr "השורטקוד נוסף לעמוד."
+
+#: includes/class-admin.php:1171
+msgid "The page could not be updated."
+msgstr "לא ניתן היה לעדכן את העמוד."
+
+#. translators: %d: number of forms.
+#: includes/class-admin.php:1237
+#, php-format
+msgid "%d forms updated. The previous versions were backed up."
+msgstr "עודכנו %d טפסים. הגרסאות הקודמות גובו."
+
+#: includes/class-admin.php:1241
+msgid "This form is not part of the chain."
+msgstr "הטופס הזה אינו חלק מהשרשרת."
+
+#: includes/class-admin.php:1246
+msgid "The previous version was restored."
+msgstr "הגרסה הקודמת שוחזרה."
+
+#: includes/class-admin.php:1246
+msgid "There is no previous version."
+msgstr "אין גרסה קודמת."
+
+#: includes/class-admin.php:1252
+msgid "The file was refused. Upload a .txt or .html file of up to 256 KB."
+msgstr "הקובץ נדחה. יש להעלות קובץ .txt או .html בגודל של עד 256 KB."
+
+#: includes/class-admin.php:1260
+msgid "Paste the text or choose a file first."
+msgstr "יש להדביק את הטקסט או לבחור קובץ קודם."
+
+#: includes/class-admin.php:1264 includes/class-cli.php:257
+msgid "The text is too large."
+msgstr "הטקסט גדול מדי."
+
+#: includes/class-admin.php:1269 includes/class-cli.php:261
+msgid "The form already has this content."
+msgstr "לטופס כבר יש את התוכן הזה."
+
+#: includes/class-admin.php:1271
+msgid "The form was updated. The previous version was backed up."
+msgstr "הטופס עודכן. הגרסה הקודמת גובתה."
+
+#: includes/class-admin.php:1273 includes/class-cli.php:265
+msgid "The form could not be updated."
+msgstr "לא ניתן היה לעדכן את הטופס."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:271 includes/class-chains.php:581
+#, php-format
+msgid "Step %d answer"
+msgstr "תשובה לשלב %d"
+
+#: includes/class-chains.php:273
+msgid "Next"
+msgstr "הבא"
+
+#: includes/class-chains.php:535
+msgid "Contact Form 7 is not active."
+msgstr "Contact Form 7 אינו פעיל."
+
+#: includes/class-chains.php:558
+msgid "A form could not be created. Nothing was changed."
+msgstr "לא ניתן היה ליצור טופס. שום דבר לא שונה."
+
+#: includes/class-chains.php:608 includes/class-chains.php:658
+msgid "The chosen page does not exist."
+msgstr "העמוד שנבחר אינו קיים."
+
+#. translators: %d: form id.
+#: includes/class-chains.php:614 includes/class-chains.php:664
+#, php-format
+msgid "Form %d does not exist."
+msgstr "טופס %d לא קיים."
+
+#. translators: 1: form id, 2: chain id.
+#: includes/class-chains.php:619 includes/class-chains.php:669
+#, php-format
+msgid "Form %1$d is already used in the chain \"%2$s\"."
+msgstr "טופס %1$d כבר בשימוש בשרשרת \"%2$s\"."
+
+#: includes/class-chains.php:1041
+msgid "No page is linked to this chain. Choose a page or create one."
+msgstr "אין עמוד מקושר לשרשרת. יש לבחור עמוד או ליצור אחד."
+
+#: includes/class-chains.php:1055
+msgid "The page does not contain the shortcode of this chain."
+msgstr "העמוד אינו מכיל את השורטקוד של השרשרת."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:1067
+#, php-format
+msgid "The email of step %d is not turned off in Contact Form 7. The plugin still stops it while it is active. Click \"Save changes\" to turn it off again."
+msgstr "המייל של שלב %d אינו כבוי ב-Contact Form 7. כל עוד התוסף פעיל, הוא עדיין עוצר אותו. יש ללחוץ על \"שמירת השינויים\" כדי לכבות אותו שוב."
+
+#. translators: %d: step number.
+#: includes/class-chains.php:1077
+#, php-format
+msgid "Step %d has a file field. Files are not kept between steps, so the email would not include the file. Put file fields in the last step only."
+msgstr "בשלב %d יש שדה קובץ. קבצים אינם נשמרים בין שלבים, ולכן המייל לא יכלול את הקובץ. יש לשים שדות קובץ בשלב האחרון בלבד."
+
+#. translators: 1: "Mail" or "Mail (2)", 2: list of mail-tags.
+#: includes/class-chains.php:1092
+#, php-format
+msgid "The %1$s tab of the last form does not show these answers of earlier steps: %2$s. Click \"Add the missing fields to the email\", or put [fcms_all_steps] in the message body."
+msgstr "לשונית %1$s של הטופס האחרון אינה מציגה את התשובות האלה משלבים קודמים: %2$s. יש ללחוץ על \"הוספת השדות החסרים למייל\", או להוסיף את [fcms_all_steps] לגוף ההודעה."
+
+#: includes/class-chains.php:1093
+msgid "Mail (2)"
+msgstr "מייל (2)"
+
+#: includes/class-chains.php:1093
+msgid "Mail"
+msgstr "אימייל"
+
+#. translators: 1: field name, 2: list of step numbers.
+#: includes/class-chains.php:1112
+#, php-format
+msgid "The field \"%1$s\" appears in steps %2$s. The final email can keep only one value for this field. Use a different name in each step."
+msgstr "השדה \"%1$s\" מופיע בשלבים %2$s. המייל הסופי יכול לשמור רק ערך אחד לשדה הזה. יש לתת שם שונה בכל שלב."
+
+#: includes/class-chains.php:1130
+msgid "The chain id is not valid."
+msgstr "מזהה השרשרת אינו תקין."
+
+#: includes/class-chains.php:1132
+msgid "The cookie name of the chain is not valid. Use only letters, digits and underscores, up to 64 characters."
+msgstr "שם העוגייה של השרשרת אינו תקין. יש להשתמש רק באותיות, ספרות וקווים תחתונים, עד 64 תווים."
+
+#. translators: %s: step key.
+#: includes/class-chains.php:1135
+#, php-format
+msgid "The step key \"%s\" is not valid."
+msgstr "מפתח השלב \"%s\" אינו תקין."
+
+#. translators: %s: step key.
+#: includes/class-chains.php:1138
+#, php-format
+msgid "The step key \"%s\" is used twice."
+msgstr "מפתח השלב \"%s\" מופיע פעמיים."
+
+#. translators: %s: step number.
+#: includes/class-chains.php:1141
+#, php-format
+msgid "The step number %s is used twice."
+msgstr "מספר השלב %s מופיע פעמיים."
+
+#. translators: %s: form id.
+#: includes/class-chains.php:1144
+#, php-format
+msgid "Form %s does not exist or is in the trash. Restore the form, or choose another form for this step."
+msgstr "טופס %s לא קיים או נמצא בפח. יש לשחזר את הטופס, או לבחור טופס אחר לשלב הזה."
+
+#: includes/class-chains.php:1149
+msgid "Only the last step can be the final step."
+msgstr "רק השלב האחרון יכול להיות השלב הסופי."
+
+#. translators: %s: form id.
+#: includes/class-chains.php:1152
+#, php-format
+msgid "Form %s is used in more than one chain."
+msgstr "טופס %s בשימוש ביותר משרשרת אחת."
+
+#: includes/class-chains.php:1154
+msgid "Two chains have the same id."
+msgstr "לשתי שרשראות יש אותו מזהה."
+
+#: includes/class-cli.php:87
+msgid "The page must be \"new\", \"none\" or the id of an existing page."
+msgstr "העמוד חייב להיות \"new\", \"none\" או מזהה של עמוד קיים."
+
+#: includes/class-cli.php:98
+msgid "--steps is ignored when --forms is given: the chain has one step for each form in --forms."
+msgstr "--steps לא נלקח בחשבון כאשר ניתן --forms: לשרשרת יש שלב אחד לכל טופס שברשימת --forms."
+
+#. translators: %s: the value given on the command line.
+#: includes/class-cli.php:107
+#, php-format
+msgid "--forms must be form ids (whole numbers above 0) separated by commas. \"%s\" is not a form id."
+msgstr "--forms חייב להיות מזהי טפסים (מספרים שלמים גדולים מ-0) מופרדים בפסיקים. \"%s\" אינו מזהה טופס."
+
+#. translators: %s: the value given on the command line.
+#: includes/class-cli.php:122
+#, php-format
+msgid "--steps must be a whole number from 2 to 20. \"%s\" is not."
+msgstr "--steps חייב להיות מספר שלם בין 2 ל-20. \"%s\" אינו כזה."
+
+#. translators: 1: chain name, 2: id of the new chain.
+#: includes/class-cli.php:141
+#, php-format
+msgid "A chain named like \"%1$s\" already exists, so the new chain got the id \"%2$s\". Use this id in the shortcode and in other commands."
+msgstr "כבר קיימת שרשרת בשם דומה ל-\"%1$s\", ולכן השרשרת החדשה קיבלה את המזהה \"%2$s\". יש להשתמש במזהה הזה בשורטקוד ובפקודות אחרות."
+
+#. translators: 1: chain id, 2: form ids, 3: page id, 4: shortcode.
+#: includes/class-cli.php:150
+#, php-format
+msgid "Chain \"%1$s\" created with forms %2$s, page %3$d. Shortcode: %4$s"
+msgstr "השרשרת \"%1$s\" נוצרה עם הטפסים %2$s, עמוד %3$d. שורטקוד: %4$s"
+
+#. translators: %d: number of forms.
+#: includes/class-cli.php:181
+#, php-format
+msgid "%d form changed."
+msgid_plural "%d forms changed."
+msgstr[0] "טופס %d שונה."
+msgstr[1] "%d טפסים שונו."
+
+#: includes/class-cli.php:205
+msgid "The chain was disconnected."
+msgstr "השרשרת נותקה."
+
+#. translators: %d: number of steps.
+#: includes/class-cli.php:242
+#, php-format
+msgid "The step must be between 1 and %d."
+msgstr "מספר השלב חייב להיות בין 1 ל-%d."
+
+#: includes/class-cli.php:250
+msgid "The file must be a readable .txt or .html file of up to 256 KB."
+msgstr "הקובץ חייב להיות קובץ .txt או .html קריא בגודל של עד 256 KB."
+
+#. translators: %d: form id.
+#: includes/class-cli.php:271
+#, php-format
+msgid "Form %d updated. The previous version was backed up."
+msgstr "טופס %d עודכן. הגרסה הקודמת גובתה."
+
+#: includes/class-errors.php:49
+msgid "This step was saved."
+msgstr "השלב נשמר."
+
+#: includes/class-errors.php:50
+msgid "This form is not set up correctly. Please contact the site administrator."
+msgstr "הטופס אינו מוגדר כראוי. נא לפנות למנהל האתר."
+
+#: includes/class-errors.php:51
+msgid "Your answers were changed in another browser tab. Please reload the page."
+msgstr "התשובות שלך שונו בלשונית אחרת בדפדפן. נא לטעון את העמוד מחדש."
+
+#: includes/class-errors.php:52
+msgid "A step cannot be skipped. Please complete the previous step first."
+msgstr "אי אפשר לדלג על שלב. נא להשלים קודם את השלב הקודם."
+
+#: includes/class-errors.php:53
+msgid "This step is too large to be saved."
+msgstr "השלב גדול מכדי להישמר."
+
+#: includes/class-errors.php:54
+msgid "A previous step is missing. Please go back and complete it."
+msgstr "חסר שלב קודם. נא לחזור ולהשלים אותו."
+
+#: includes/class-errors.php:55
+msgid "Your saved answers were not found or have expired. Please start again from the first step."
+msgstr "התשובות השמורות שלך לא נמצאו או שפג תוקפן. נא להתחיל שוב מהשלב הראשון."
+
+#: includes/class-errors.php:56
+msgid "This step is not valid."
+msgstr "השלב אינו תקין."
+
+#: includes/class-errors.php:57
+msgid "Your answers were already sent. Thank you."
+msgstr "התשובות שלך כבר נשלחו. תודה."
+
+#: includes/class-errors.php:58
+msgid "This form is already being sent. Please wait a moment."
+msgstr "הטופס הזה כבר נשלח כעת. יש להמתין רגע."
+
+#: includes/class-errors.php:59
+msgid "Too many forms were started from your connection. Please try again in a few minutes."
+msgstr "יותר מדי טפסים התחילו מהחיבור שלך. יש לנסות שוב בעוד כמה דקות."
+
+#: includes/class-frontend.php:109
+msgid "Your changes on this step are not saved yet. Go back anyway?"
+msgstr "השינויים בשלב הזה עדיין לא נשמרו. לחזור בכל זאת?"
+
+#: includes/class-language.php:172
+msgid "Switch the plugin interface to English (left to right)"
+msgstr "החלפת ממשק התוסף לאנגלית (משמאל לימין)"
+
+#: includes/class-language.php:174
+msgid "Hebrew"
+msgstr "עברית"
+
+#: includes/class-language.php:177
+msgid "Switch the plugin interface to Hebrew (right to left)"
+msgstr "החלפת ממשק התוסף לעברית (מימין לשמאל)"
+
+#. translators: %s: chain id.
+#: includes/class-shortcode.php:256
+#, php-format
+msgid "Multi Step Forms: the chain \"%s\" does not exist or is not valid. Open Multi Step Forms in the dashboard to fix it. Only administrators see this message."
+msgstr "טפסים רב-שלביים: השרשרת \"%s\" לא קיימת או אינה תקינה. יש לפתוח את טפסים רב-שלביים בלוח הבקרה כדי לתקן. רק מנהלים רואים הודעה זו."
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:282
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "שלב %1$d מתוך %2$d"
+
+#: includes/class-shortcode.php:290
+msgid "Back"
+msgstr "חזרה"
+
+#. translators: %d: step number.
+#: includes/class-shortcode.php:298
+#, php-format
+msgid "Continue to step %d"
+msgstr "המשך לשלב %d"
+
+#: includes/class-shortcode.php:317
+msgid "Progress"
+msgstr "התקדמות"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:328
+#, php-format
+msgid "Step %1$d of %2$d, completed"
+msgstr "שלב %1$d מתוך %2$d, הושלם"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:331
+#, php-format
+msgid "Step %1$d of %2$d, not started yet"
+msgstr "שלב %1$d מתוך %2$d, עדיין לא התחיל"
+
+#. translators: 1: step number, 2: number of steps.
+#: includes/class-shortcode.php:334
+#, php-format
+msgid "Step %1$d of %2$d, current step"
+msgstr "שלב %1$d מתוך %2$d, השלב הנוכחי"
+
+#. Description of the plugin
+msgid "Chains several Contact Form 7 forms into one multi-step flow on a single page. Steps are saved on the server, and the last form sends one email with the data of every step. Provided as is, without any warranty: use it at your own risk."
+msgstr "משרשר כמה טפסים של Contact Form 7 לתהליך אחד בכמה שלבים בעמוד אחד. השלבים נשמרים בשרת, והטופס האחרון שולח מייל אחד עם הנתונים של כל השלבים. מסופק כמות שהוא, בלי אחריות: השימוש על אחריותך בלבד."

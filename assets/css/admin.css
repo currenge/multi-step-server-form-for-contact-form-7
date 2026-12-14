@@ -1,0 +1,104 @@
+/* Multi Step Server Form for Contact Form 7: admin screens. */
+.fcms-header { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; justify-content: space-between; }
+.fcms-header h1 { margin-right: auto; }
+.fcms-intro { max-width: 60em; font-size: 14px; }
+.fcms-table { margin-top: .5em; }
+.fcms-cards { display: flex; flex-wrap: wrap; gap: 1.5em; margin-top: 2em; }
+.fcms-card { flex: 1 1 22em; max-width: 34em; background: #fff; border: 1px solid #c3c4c7; padding: 0 1.25em 1em; }
+.fcms-empty { background: #fff; border: 1px dashed #c3c4c7; padding: .25em 1em; max-width: 40em; }
+.fcms-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; background: #f0f0f1; color: #1d2327; font-size: 12px; line-height: 1.6; }
+.fcms-badge-ok, .fcms-state-same { background: #edfaef; color: #00450c; }
+.fcms-badge-warning, .fcms-state-differs, .fcms-state-no_source { background: #fcf9e8; color: #614200; }
+.fcms-badge-error, .fcms-state-no_form { background: #fcf0f1; color: #8a2424; }
+.fcms-steps { margin: 1em 0; padding: 0; list-style: none; counter-reset: fcms; max-width: 60em; }
+.fcms-step { display: flex; flex-wrap: wrap; align-items: center; gap: .6em; background: #fff; border: 1px solid #c3c4c7; margin: 0 0 6px; padding: 8px 10px; counter-increment: fcms; }
+.fcms-step::before { content: counter(fcms) "."; font-weight: 600; min-width: 1.5em; }
+.fcms-handle { cursor: move; color: #787c82; }
+.fcms-step-title { flex: 1 1 auto; }
+.fcms-id, .fcms-chain-id { color: #646970; }
+.fcms-chain-id { font-size: 12px; margin-top: 2px; }
+.fcms-step-actions { display: inline-flex; gap: 4px; }
+.fcms-step.ui-sortable-helper { box-shadow: 0 2px 6px rgba(0, 0, 0, .15); }
+.fcms-health { background: #fff; border: 1px solid #c3c4c7; padding: 0 1em .5em; margin: 1em 0; max-width: 60em; }
+.fcms-health ul { margin: 0 0 1em; }
+.fcms-ok .dashicons, .fcms-health .dashicons-yes-alt { color: #00a32a; }
+.fcms-issue-error .dashicons { color: #d63638; }
+.fcms-issue-warning .dashicons { color: #dba617; }
+.fcms-inline { display: inline; }
+.fcms-content { max-width: 80em; }
+.fcms-content details { margin-bottom: .5em; }
+.fcms-bulk { margin-top: 1em; }
+.fcms-copy-wrap { display: inline-flex; gap: 4px; align-items: center; }
+.fcms-copy-wrap .large-text { max-width: 44em; }
+.fcms-key { display: flex; width: 100%; max-width: 60em; }
+.fcms-key .large-text { flex: 1 1 auto; width: 100%; max-width: none; font-family: Consolas, Monaco, monospace; }
+.fcms-steps-error { max-width: 60em; }
+.fcms-shortcode { width: 24em; max-width: 100%; }
+.fcms-pre { background: #fff; border: 1px solid #c3c4c7; padding: 1em; overflow: auto; max-width: 60em; }
+.fcms-lang { white-space: nowrap; }
+/* Settings & Help: table of contents, the step-by-step guide with its screenshots, and the file check. */
+.fcms-toc { background: #fff; border: 1px solid #c3c4c7; padding: 0 1.25em .75em; margin: 1em 0 1.5em; max-width: 60em; }
+.fcms-toc ol ol { margin-top: .4em; }
+.fcms-toc li { margin-bottom: .3em; }
+.fcms-wrap[dir] .fcms-guide { list-style: none; margin: 0; padding: 0; }
+.fcms-guide-step { background: #fff; border: 1px solid #c3c4c7; padding: 0 1.25em 1.25em; margin: 0 0 1.5em; max-width: 80em; box-sizing: border-box; }
+.fcms-guide-step h3 { font-size: 1.15em; margin: 1em 0 .6em; }
+.fcms-guide-text { max-width: 60em; }
+.fcms-wrap[dir] .fcms-callouts { list-style: none; counter-reset: fcms-callout; margin: 0 0 1em; padding: 0; }
+.fcms-callouts > li { counter-increment: fcms-callout; position: relative; padding-left: 2.4em; margin-bottom: .6em; min-height: 1.8em; }
+.fcms-callouts > li::before { content: counter(fcms-callout); position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 50%; background: #d63638; color: #fff; font-weight: 600; font-size: 12px; line-height: 22px; text-align: center; }
+.fcms-shot { margin: 1em 0 0; max-width: 100%; }
+.fcms-shot a { display: inline-block; max-width: 100%; }
+.fcms-shot img { display: block; max-width: 100%; height: auto; border: 1px solid #dcdcde; box-sizing: border-box; }
+.fcms-shot figcaption { color: #50575e; font-size: 12px; margin-top: .4em; }
+.fcms-file-check { max-width: 60em; }
+.fcms-file-list code { overflow-wrap: anywhere; }
+/* Actions that remove or overwrite something look different from safe actions. */
+.fcms-wrap .button.button-link-delete { color: #b32d2e; border-color: #b32d2e; }
+.fcms-wrap .button.button-link-delete:hover, .fcms-wrap .button.button-link-delete:focus { color: #8a2424; border-color: #8a2424; background: #fcf0f1; }
+
+/*
+ * The plugin screens can have another direction than the dashboard (English plugin screens in a right-to-left
+ * dashboard, or Hebrew plugin screens in a left-to-right one). The core styles of the dashboard set some sides
+ * explicitly, so the plugin wrapper sets them again for its own direction. These rules are written for one
+ * direction on purpose and must not be mirrored by an RTL tool.
+ */
+/*rtl:begin:ignore*/
+.fcms-wrap[dir="ltr"] { direction: ltr; text-align: left; }
+.fcms-wrap[dir="ltr"] .fcms-header h1 { margin-left: 0; margin-right: auto; }
+.fcms-wrap[dir="ltr"] th, .fcms-wrap[dir="ltr"] .widefat th, .fcms-wrap[dir="ltr"] .widefat thead td { text-align: left; }
+.fcms-wrap[dir="ltr"] select { padding: 0 24px 0 12px; background-position: right 8px top 55%; }
+.fcms-wrap[dir="ltr"] p.submit { text-align: left; }
+.fcms-wrap[dir="ltr"] ol, .fcms-wrap[dir="ltr"] ul { margin-left: 2em; margin-right: 0; }
+.fcms-wrap[dir="ltr"] .fcms-steps { margin-left: 0; }
+/* Notices keep their colored stripe on the left, also in a right-to-left dashboard (colors of the core notices). */
+.fcms-wrap[dir="ltr"] .notice { border-style: none none none solid; border-left-width: 4px; border-left-color: #c3c4c7; border-right: none; }
+.fcms-wrap[dir="ltr"] .notice-success { border-left-color: #4ab866; }
+.fcms-wrap[dir="ltr"] .notice-warning { border-left-color: #f0b849; }
+.fcms-wrap[dir="ltr"] .notice-error { border-left-color: #cc1818; }
+.fcms-wrap[dir="ltr"] .notice-info { border-left-color: #3858e9; }
+.fcms-wrap[dir="ltr"] .notice-dismiss { left: auto; right: 1px; }
+.fcms-wrap[dir="ltr"] .is-dismissible { padding-left: 12px; padding-right: 38px; }
+/*rtl:end:ignore*/
+
+/* Small screens: list tables stack like the list tables of WordPress, and nothing is wider than the screen. */
+@media screen and (max-width: 782px) {
+	.fcms-shortcode { width: 100%; max-width: 24em; }
+	.fcms-copy-wrap { display: flex; flex-wrap: wrap; max-width: 100%; }
+	.fcms-copy-wrap .fcms-shortcode, .fcms-copy-wrap .large-text { flex: 1 1 12em; min-width: 0; }
+	.fcms-add { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+	.fcms-add label { flex: 1 1 100%; }
+	#fcms-add-form { flex: 1 1 12em; min-width: 0; max-width: 100%; }
+	.fcms-wrap select { max-width: 100%; }
+	.fcms-table, .fcms-content { table-layout: fixed; }
+	.fcms-table thead, .fcms-content thead { display: none; }
+	.fcms-table tr, .fcms-table td, .fcms-content tr, .fcms-content td { display: block; width: auto; box-sizing: border-box; }
+	.fcms-table td, .fcms-content td { padding: 6px 10px; overflow-wrap: anywhere; }
+	.fcms-table td[data-colname]:not(:first-child)::before, .fcms-content td[data-colname]::before { content: attr(data-colname); display: block; font-weight: 600; color: #50575e; }
+	.fcms-content textarea, .fcms-content input[type="file"] { max-width: 100%; }
+	.fcms-step-title { flex-basis: 100%; overflow-wrap: anywhere; }
+	.fcms-card { flex-basis: 100%; min-width: 0; box-sizing: border-box; }
+	.fcms-wrap .regular-text, .fcms-wrap .large-text, .fcms-wrap textarea { max-width: 100%; box-sizing: border-box; }
+	.fcms-pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+	.fcms-guide-step { padding: 0 .75em 1em; }
+}

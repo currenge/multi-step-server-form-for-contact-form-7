@@ -1,0 +1,26 @@
+/* Multi Step Server Form for Contact Form 7: chain page (right-to-left). */
+.fcms-chain { margin: 0 0 1.5em; }
+.fcms-progress { display: flex; flex-wrap: wrap; gap: .5em; list-style: none; margin: 0 0 1.25em; padding: 0; }
+.fcms-progress-step { margin: 0; }
+.fcms-progress-step a,
+.fcms-progress-step > span.fcms-progress-wrap { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.fcms-progress-number { display: inline-flex; align-items: center; justify-content: center; min-width: 2em; height: 2em; border-radius: 1em; border: 2px solid currentColor; font-weight: 600; line-height: 1; }
+/* The three states differ by shape, not only by shade: filled (current), solid with a check (done), dashed (not started). */
+.fcms-progress-step.is-current .fcms-progress-number { background: var(--fcms-accent, #1d2327); border-color: var(--fcms-accent, #1d2327); color: var(--fcms-accent-text, #fff); }
+.fcms-progress-step.is-done .fcms-progress-number::after { content: "\2713"; margin-inline-start: .15em; font-size: .8em; }
+.fcms-progress-step.is-done .fcms-progress-number { padding: 0 .45em; }
+.fcms-progress-step.is-todo .fcms-progress-number { border-style: dashed; opacity: .75; }
+.fcms-chain.is-complete .fcms-status,
+.fcms-chain.is-complete .fcms-progress,
+.fcms-chain.is-complete .fcms-back-wrap,
+.fcms-chain.is-complete .fcms-continue-wrap,
+.fcms-chain.is-complete form.wpcf7-form > :not(.wpcf7-response-output) { display: none; }
+.fcms-progress-step a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 1em; }
+.fcms-back-wrap { margin: 0 0 1em; }
+.fcms-continue-wrap { margin: 1em 0 0; }
+.fcms-back::before { content: "\2192\00a0"; }
+.fcms-notice { margin: 0 0 1em; padding: .75em 1em; border-right: 4px solid #d63638; background: #fcf0f1; }
+.fcms-notice p { margin: 0; }
+.fcms-admin-warning { padding: .75em 1em; border-right: 4px solid #d63638; background: #fcf0f1; }
+.fcms-chain .screen-reader-text { border: 0; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; width: 1px; word-wrap: normal !important; }
+.fcms-chain:focus { outline: none; }

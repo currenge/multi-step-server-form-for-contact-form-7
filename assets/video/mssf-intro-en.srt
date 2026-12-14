@@ -1,0 +1,35 @@
+1
+00:00:00,500 --> 00:00:08,960
+To start, open Multi Step Forms, then Chains. Type a name, choose the number of steps, and click Create chain.
+
+2
+00:00:10,060 --> 00:00:17,240
+Or build a chain from the Contact Form 7 forms you already have. Choose the forms in order and pick the page.
+
+3
+00:00:18,340 --> 00:00:24,100
+The chain editor shows the health check, your steps, the page, and the shortcode to place on it.
+
+4
+00:00:25,200 --> 00:00:32,860
+Each step is a normal Contact Form 7 form. Add its fields in the Form tab, with a different field name in every step.
+
+5
+00:00:33,960 --> 00:00:39,240
+Write the email in the Mail tab of the last form. It can use the fields of every step.
+
+6
+00:00:40,340 --> 00:00:47,680
+Visitors see one step at a time, with a progress bar. Each step is checked on the server before the next one opens.
+
+7
+00:00:48,780 --> 00:00:54,120
+After the last step is sent, one email arrives with the answers of every step.
+
+8
+00:00:55,220 --> 00:01:02,080
+The health check warns you about problems, such as a missing field in the email. It also shows how to fix them.
+
+9
+00:01:03,180 --> 00:01:11,640
+The plugin switches off the emails of the earlier steps for you. So only the last step sends a message. It makes no external calls.

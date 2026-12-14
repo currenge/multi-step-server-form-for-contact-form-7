@@ -1,0 +1,605 @@
+# Translation of readme.txt of Multi Step Server Form for Contact Form 7
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multi Step Server Form for Contact Form 7 (readme) 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:12+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Hebrew\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#. Plugin name [title #0]
+msgid "Multi Step Server Form for Contact Form 7"
+msgstr ""
+
+#. Short description [short #1]
+msgid "Multi-step forms built from separate Contact Form 7 forms: each step is its own form, processed and validated on the server before the next step."
+msgstr ""
+
+#. Description [h2 #2]
+msgid "Description"
+msgstr ""
+
+#. Description [p #3]
+msgid "As with any plugin that handles form submissions, test your chains on a staging copy of your site before you rely on them, send a few test submissions, and keep regular backups. **Use at your own risk:** Multi Step Server Form for Contact Form 7 is free software, provided \"as is\", without warranty of any kind, and the developer accepts no responsibility or liability for its use or for anything that may happen as a result of using it, including lost submissions, lost emails or lost data. See the \"Disclaimer\" section below and sections 11 and 12 of the GNU GPL."
+msgstr ""
+
+#. Description [p #4]
+msgid "Multi Step Server Form for Contact Form 7 turns several ordinary Contact Form 7 forms into one multi-step form on a single page. The visitor sees one step at a time, with a progress bar and a Back link. Each step is checked by Contact Form 7 on the server and saved, and only the last step sends an email. That one email can include the answers of every step."
+msgstr ""
+
+#. Description [p #5]
+msgid "You do not need to learn a new form builder. Every step is a normal Contact Form 7 form that you edit in Contact Form 7, with the same fields, the same validation and the same Mail tab. The plugin only connects the forms, keeps the answers in between, and puts them together at the end."
+msgstr ""
+
+#. Description / What makes it different [h3 #6]
+msgid "What makes it different"
+msgstr ""
+
+#. Description [li #7]
+msgid "**Each step is its own Contact Form 7 form.** You edit every step on its own in Contact Form 7: its fields, its validation, its messages. In the chain editor you can reorder the steps, and add or remove a step, without touching the other steps."
+msgstr ""
+
+#. Description [li #8]
+msgid "**Each step is processed on the server.** When the visitor sends a step, the answers go to your server, are saved there encrypted, and only then does the next step open. The answers do not depend on the browser keeping them."
+msgstr ""
+
+#. Description [li #9]
+msgid "**Each step is validated on the server before the next one.** Contact Form 7 checks the step on the server. A step that fails is not saved and the visitor stays on it, and steps cannot be skipped or sent out of order. Developers can add their own server-side rules to any step with the `fcms_step_validate` filter, change the saved answers of a step with the `fcms_step_data` filter, and check the last step against the answers of every step with the `fcms_final_validate` filter."
+msgstr ""
+
+#. Description [p #10]
+msgid "Not built in: filling the fields of a later step automatically from earlier answers or from uploaded files. Uploaded files are not kept between steps; a file field belongs in the last step."
+msgstr ""
+
+#. Description / Features [h3 #11]
+msgid "Features"
+msgstr ""
+
+#. Description [li #12]
+msgid "One page, one shortcode. The page shows one step at a time, with a progress bar and a Back link, and the answers already given are filled in again."
+msgstr ""
+
+#. Description [li #13]
+msgid "Every step is validated by Contact Form 7 on the server before it is saved. Steps cannot be skipped."
+msgstr ""
+
+#. Description [li #14]
+msgid "The answers of each step wait on the server, encrypted, until the last step is sent, and are then deleted."
+msgstr ""
+
+#. Description [li #15]
+msgid "Only the last form sends an email, and that email can use the fields of every step as mail-tags."
+msgstr ""
+
+#. Description [li #16]
+msgid "The plugin turns off the email of the other forms for you with one `skip_mail` line in their Additional Settings. Their Mail tab is not changed, and the line is removed when a form leaves the chain or the plugin is deactivated."
+msgstr ""
+
+#. Description [li #17]
+msgid "One email per submission, even when the last step is sent twice at the same moment. A late second click is told that the answers were already sent."
+msgstr ""
+
+#. Description [li #18]
+msgid "Works without JavaScript too, and several chains can share one page."
+msgstr ""
+
+#. Description [li #19]
+msgid "One-click creation of the forms and the page, or a chain built from forms you already have."
+msgstr ""
+
+#. Description [li #20]
+msgid "Drag-and-drop or Up/Down ordering, page selection, a health check, and an optional way to paste or upload the content of each form with backup and restore."
+msgstr ""
+
+#. Description [li #21]
+msgid "English interface, with a button that switches the plugin screens to Hebrew (right to left) for your user only."
+msgstr ""
+
+#. Description [li #22]
+msgid "WP-CLI commands for everything."
+msgstr ""
+
+#. Description [li #23]
+msgid "A file check on Settings & Help that compares the plugin files with the checksums of the release, and an automatic update step when the plugin is updated by uploading a new zip."
+msgstr ""
+
+#. Description [li #24]
+msgid "No external calls, no tracking, no account."
+msgstr ""
+
+#. Description / How it works [h3 #25]
+msgid "How it works"
+msgstr ""
+
+#. Description [li #26]
+msgid "Create a chain in **Multi Step Forms → Chains**. The plugin creates the forms and the page, or you choose existing ones."
+msgstr ""
+
+#. Description [li #27]
+msgid "Add the fields of each step in Contact Form 7. Use a different field name in every step."
+msgstr ""
+
+#. Description [li #28]
+msgid "Write the email in the Mail tab of the last form. It can use the fields of every step."
+msgstr ""
+
+#. Description [li #29]
+msgid "Open the page. The visitor sees one step at a time, and the last step sends one email."
+msgstr ""
+
+#. Description [p #30]
+msgid "The package contains a short introduction video with English narration and English subtitles: `assets/video/mssf-intro-en.mp4` and `assets/video/mssf-intro-en.srt`. Open the files from the plugin folder to watch them. The plugin itself does not load them."
+msgstr ""
+
+#. Description [p #31]
+msgid "**Multi Step Forms → Settings & Help** shows a full step-by-step guide with a numbered screenshot for every step, health check warnings and how to fix them, and troubleshooting tips, in English and in Hebrew."
+msgstr ""
+
+#. Description / Deactivating and deleting [h3 #32]
+msgid "Deactivating and deleting"
+msgstr ""
+
+#. Description [p #33]
+msgid "Deactivating the plugin gives every form of every chain its email back, and activating it again sets the chains up again, so you do not need to delete your chains first. Deleting the plugin removes all of its data and gives every form its email back, even when Contact Form 7 is not active at that moment. Forms and pages are never deleted."
+msgstr ""
+
+#. Description / WP-CLI [h3 #34]
+msgid "WP-CLI"
+msgstr ""
+
+#. Description [p #35]
+msgid "`wp multi-step-server-form list`, `wp multi-step-server-form create`, `wp multi-step-server-form apply`, `wp multi-step-server-form import-form` and `wp multi-step-server-form disconnect`."
+msgstr ""
+
+#. Description / Privacy [h3 #36]
+msgid "Privacy"
+msgstr ""
+
+#. Description [p #37]
+msgid "The plugin does not contact any external service. While a visitor fills in the steps, the answers are stored encrypted (libsodium) in a transient in your own database, linked to a random token in an HttpOnly cookie named `fcms_<chain>` (`fcms_<site id>_<chain>` on multisite, with the `__Host-` prefix on HTTPS). The token changes on every saved step. The answers are deleted when the last step is sent, and otherwise expire two hours after the last saved step, and at most 24 hours after the first. To limit flooding, the plugin keeps a short-lived counter keyed by a one-way hash of the visitor's IP address. The final email is sent by Contact Form 7 as usual."
+msgstr ""
+
+#. Description / Tested with [h3 #38]
+msgid "Tested with"
+msgstr ""
+
+#. Description [p #39]
+msgid "Version 1.0.0 was tested by the developer on WordPress 7.2 with Contact Form 7 6.2.6 on four PHP versions: 8.3.6 (Ubuntu build), and 8.4.28, 8.5.13 and 8.6.0 (built from the official PHP source code), always with the PHP built-in server and a SQLite database. On each of the four versions every PHP file passed the syntax check, Plugin Check 2.2.0 reported no errors (static and runtime checks), and with all PHP errors displayed (E_ALL) the plugin code raised no notice, warning or deprecation. The Plugin Check admin screen test was run on PHP 8.3.6 only. PHP 8.5 and 8.6 print deprecation notices that come from WP-CLI, the testing tool, and not from the plugin. On each version a smoke test passed: a three-step chain created with WP-CLI, all three steps submitted by a visitor with one email holding every answer, the switch to the Hebrew interface, and the WP-CLI list command. These tests describe one environment and are not a promise that the plugin works on your site."
+msgstr ""
+
+#. Description / Disclaimer [h3 #40]
+msgid "Disclaimer"
+msgstr ""
+
+#. Description [p #41]
+msgid "This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details."
+msgstr ""
+
+#. Description [p #42]
+msgid "In plain words: you use the plugin at your own risk. As sections 11 and 12 of the license say, the entire risk as to the quality and performance of the program is with you, and no copyright holder or distributor is liable to you for damages, including lost data, lost submissions or lost emails, arising from the use or inability to use the program, unless required by applicable law. This summary does not replace the license and is not legal advice."
+msgstr ""
+
+#. Description [p #43]
+msgid "Multi Step Server Form for Contact Form 7 is an independent add-on. It is not affiliated with or endorsed by Contact Form 7 or its author."
+msgstr ""
+
+#. Installation [h2 #44]
+msgid "Installation"
+msgstr ""
+
+#. Installation [li #45]
+msgid "Install and activate Contact Form 7. The plugin requires it and cannot be activated without it."
+msgstr ""
+
+#. Installation [li #46]
+msgid "In **Plugins → Add New Plugin → Upload Plugin**, upload `multi-step-server-form-for-contact-form-7.zip` and activate **Multi Step Server Form for Contact Form 7**. You can also upload the `multi-step-server-form-for-contact-form-7` folder to `/wp-content/plugins/`."
+msgstr ""
+
+#. Installation [li #47]
+msgid "Open **Multi Step Forms → Chains**, type a name, choose the number of steps, and click **Create chain**."
+msgstr ""
+
+#. Installation [li #48]
+msgid "Add the fields of each step in Contact Form 7, and write the email in the Mail tab of the last form."
+msgstr ""
+
+#. Installation [li #49]
+msgid "Send a few test submissions and check that the email arrives with every answer."
+msgstr ""
+
+#. Installation [p #50]
+msgid "No setup of `wp-config.php` is needed. The plugin creates a random encryption key on activation."
+msgstr ""
+
+#. Installation / Updating by uploading a zip [h3 #51]
+msgid "Updating by uploading a zip"
+msgstr ""
+
+#. Installation [p #52]
+msgid "Do not delete the old version first: deleting the plugin removes its data. Upload the new zip in **Plugins → Add New Plugin → Upload Plugin** and click **Replace current with uploaded**. The plugin stays active, and chains, settings, the key and unfinished visitor answers are kept. The plugin runs its own update step the next time an administrator opens the dashboard. Then check **Multi Step Forms → Settings & Help → File check**."
+msgstr ""
+
+#. Frequently Asked Questions [h2 #53]
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#. Frequently Asked Questions / Is it safe to use on my live site? [h3 #54]
+msgid "Is it safe to use on my live site?"
+msgstr ""
+
+#. Frequently Asked Questions [p #55]
+msgid "As with any plugin that handles form submissions, test every chain on a staging copy first, send test submissions, and keep backups. The plugin was tested and reviewed for security, but it is provided as is, without any warranty, and you use it at your own risk."
+msgstr ""
+
+#. Frequently Asked Questions / Who can use the plugin screens? [h3 #56]
+msgid "Who can use the plugin screens?"
+msgstr ""
+
+#. Frequently Asked Questions [p #57]
+msgid "Only users who can manage options (administrators). Every admin action checks this capability and a nonce."
+msgstr ""
+
+#. Frequently Asked Questions / Does it need a key in wp-config.php? [h3 #58]
+msgid "Does it need a key in wp-config.php?"
+msgstr ""
+
+#. Frequently Asked Questions [p #59]
+msgid "No. The plugin creates a random key and keeps it in the database. **Multi Step Forms → Settings & Help** shows an optional `FCMS_KEY` line if you prefer to keep the key in wp-config.php. Changing the key means visitors who are in the middle of a chain must start again."
+msgstr ""
+
+#. Frequently Asked Questions / Can I use forms I already have? [h3 #60]
+msgid "Can I use forms I already have?"
+msgstr ""
+
+#. Frequently Asked Questions [p #61]
+msgid "Yes. Click **Choose forms**, add the forms in order, choose the page and save. A form can belong to one chain only."
+msgstr ""
+
+#. Frequently Asked Questions / Which form sends the email? [h3 #62]
+msgid "Which form sends the email?"
+msgstr ""
+
+#. Frequently Asked Questions [p #63]
+msgid "Always the last form of the chain. Write the email in its Mail tab; it can use the mail-tags of every step. A chain created in one click already lists the answers of the starter fields (`[step-1-answer]` and so on) in that email. The mail-tag `[fcms_all_steps]` prints every answer of every step with its label. If the email leaves out a field of an earlier step, the health check warns you, and the button \"Add the missing fields to the email\" adds a line for each one. The email of the other forms is turned off by one `skip_mail: on` line in their Additional Settings; their Mail tab is not changed."
+msgstr ""
+
+#. Frequently Asked Questions / Can two steps use the same field name? [h3 #64]
+msgid "Can two steps use the same field name?"
+msgstr ""
+
+#. Frequently Asked Questions [p #65]
+msgid "They should not. The final email can keep only one value for each field name, so one answer would be lost. The health check of the chain warns about it."
+msgstr ""
+
+#. Frequently Asked Questions / What does the health check look at? [h3 #66]
+msgid "What does the health check look at?"
+msgstr ""
+
+#. Frequently Asked Questions [p #67]
+msgid "Errors (visitors do not see the chain until they are fixed): a missing form (deleted or in the trash), fewer than two steps, or a form used by two chains. Warnings: no page, an unpublished page, a page without the shortcode, a field name used in two steps, the email of the last form (or its Mail (2), when turned on) leaving out a field of an earlier step, the email of a step before the last one turned on again in Contact Form 7, or a file field before the last step."
+msgstr ""
+
+#. Frequently Asked Questions / Can visitors go back, reload or use two tabs? [h3 #68]
+msgid "Can visitors go back, reload or use two tabs?"
+msgstr ""
+
+#. Frequently Asked Questions [p #69]
+msgid "Yes. Back and the progress bar open earlier steps with the answers filled in; if the current step has unsaved changes, the visitor is asked first. A reload keeps the step. If a visitor sends an older tab, they are asked to reload instead of losing answers silently. A visitor cannot jump ahead by changing the address. If you change a chain while a visitor is in the middle, the visitor is shown the step that needs an answer on the next page load. Answers of forms that did not change are kept, even when the steps were reordered or a step was inserted; only a change to the required fields of a form (adding, renaming or removing one, changing its type, making it optional, or adding a consent box) asks for that step again."
+msgstr ""
+
+#. Frequently Asked Questions / How long are unfinished answers kept? [h3 #70]
+msgid "How long are unfinished answers kept?"
+msgstr ""
+
+#. Frequently Asked Questions [p #71]
+msgid "Two hours after the last saved step, at most 24 hours in total, and the cookie lasts until the browser is closed. An hourly task removes expired data."
+msgstr ""
+
+#. Frequently Asked Questions / What if a visitor blocks cookies? [h3 #72]
+msgid "What if a visitor blocks cookies?"
+msgstr ""
+
+#. Frequently Asked Questions [p #73]
+msgid "The plugin needs its own first-party cookie to find the saved answers, so without it the visitor keeps coming back to the first step."
+msgstr ""
+
+#. Frequently Asked Questions / Do file uploads work? [h3 #74]
+msgid "Do file uploads work?"
+msgstr ""
+
+#. Frequently Asked Questions [p #75]
+msgid "Only in the last step, because Contact Form 7 attaches files to the email of the form they are in. File fields in earlier steps are not saved, so their mail-tag appears literally in the email (for example `[your-file]`), and the health check warns about them."
+msgstr ""
+
+#. Frequently Asked Questions / Do select fields with pipes and acceptance checkboxes work? [h3 #76]
+msgid "Do select fields with pipes and acceptance checkboxes work?"
+msgstr ""
+
+#. Frequently Asked Questions [p #77]
+msgid "Yes, in every step. In the final email `[field]` gives the part after the pipe and `[_raw_field]` the part before it, for earlier steps too. An acceptance checkbox of an earlier step is ticked again on Back and prints `1` in the email, not the consent text."
+msgstr ""
+
+#. Frequently Asked Questions / Does it work on multisite? [h3 #78]
+msgid "Does it work on multisite?"
+msgstr ""
+
+#. Frequently Asked Questions [p #79]
+msgid "Yes, per site, with cookies named `fcms_<site id>_<chain>`. Network activation and deactivation handle every site."
+msgstr ""
+
+#. Frequently Asked Questions / Is there a size limit? [h3 #80]
+msgid "Is there a size limit?"
+msgstr ""
+
+#. Frequently Asked Questions [p #81]
+msgid "Yes. The answers of one step may take up to 20480 bytes (counted as UTF-8, so a Hebrew letter counts two bytes). The `FCMS_MAX_BODY` constant and the `fcms_max_body` filter change it."
+msgstr ""
+
+#. Frequently Asked Questions / Does it work without JavaScript? [h3 #82]
+msgid "Does it work without JavaScript?"
+msgstr ""
+
+#. Frequently Asked Questions [p #83]
+msgid "Yes. Without JavaScript each saved step leads to the next step with a normal page load, also when the chain is placed by a synced pattern, a widget, a template or a page builder. If a step is refused (for example because the saved answers expired), the message is shown: in the form itself when it is the form on screen, otherwise above the step."
+msgstr ""
+
+#. Frequently Asked Questions / Do my other Contact Form 7 forms change? [h3 #84]
+msgid "Do my other Contact Form 7 forms change?"
+msgstr ""
+
+#. Frequently Asked Questions [p #85]
+msgid "No. Forms that are not in a chain work as before, even on the same page as a chain."
+msgstr ""
+
+#. Frequently Asked Questions / What does "Form content" do? [h3 #86]
+msgid "What does \"Form content\" do?"
+msgstr ""
+
+#. Frequently Asked Questions [p #87]
+msgid "It updates the Form tab of a step from pasted text or an uploaded `.txt` or `.html` file (up to 256 KB). It never changes Mail, Messages or Additional Settings, and keeps up to five previous versions that you can restore. Users without `unfiltered_html` get the same filtering that Contact Form 7 applies."
+msgstr ""
+
+#. Frequently Asked Questions / Visitors see "Too many forms were started from your connection". [h3 #88]
+msgid "Visitors see \"Too many forms were started from your connection\"."
+msgstr ""
+
+#. Frequently Asked Questions [p #89]
+msgid "Many new chains were started from one connection or on the whole site within about ten minutes. This protects the site from flooding. Developers can change the limits with the `fcms_new_drafts_per_ip` and `fcms_new_drafts_total` filters."
+msgstr ""
+
+#. Frequently Asked Questions / I receive one email per step. [h3 #90]
+msgid "I receive one email per step."
+msgstr ""
+
+#. Frequently Asked Questions [p #91]
+msgid "The email of the interim forms was turned on again. Open the chain and click **Save changes**, or run `wp multi-step-server-form apply <chain>`."
+msgstr ""
+
+#. Frequently Asked Questions / Step 1 works but the visitor never reaches step 2. [h3 #92]
+msgid "Step 1 works but the visitor never reaches step 2."
+msgstr ""
+
+#. Frequently Asked Questions [p #93]
+msgid "Check for JavaScript errors from other plugins, make sure cookies are allowed, and check page caching (see the next question)."
+msgstr ""
+
+#. Frequently Asked Questions / Does it work with page caching? [h3 #94]
+msgid "Does it work with page caching?"
+msgstr ""
+
+#. Frequently Asked Questions [p #95]
+msgid "Pages that show a chain, requests with a plugin cookie (`fcms_` or `__Host-fcms_`) and addresses with the step parameter of a chain, `fcms_step_<chain id>` (the older `fcms_step` is still read), are sent with no-cache headers and `DONOTCACHEPAGE`, which most caching plugins respect. A CDN or proxy cache must be set to bypass these cookies as well."
+msgstr ""
+
+#. Frequently Asked Questions / My site runs behind a proxy or load balancer that handles HTTPS. [h3 #96]
+msgid "My site runs behind a proxy or load balancer that handles HTTPS."
+msgstr ""
+
+#. Frequently Asked Questions [p #97]
+msgid "The plugin uses WordPress's `is_ssl()` to decide on the secure `__Host-` cookie, and it does not trust a forwarded header on its own. If the proxy sends `X-Forwarded-Proto`, add this to `wp-config.php` above the line \"That's all, stop editing\", but only if the proxy always sets that header itself:"
+msgstr ""
+
+#. Frequently Asked Questions [p #98]
+msgid "`if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === $_SERVER['HTTP_X_FORWARDED_PROTO'] ) { $_SERVER['HTTPS'] = 'on'; }`"
+msgstr ""
+
+#. Frequently Asked Questions / What happens when I deactivate the plugin? [h3 #99]
+msgid "What happens when I deactivate the plugin?"
+msgstr ""
+
+#. Frequently Asked Questions [p #100]
+msgid "Every form of every chain gets its email back, and the chain pages show the shortcode as plain text. The chains are kept: when you activate the plugin again, the interim forms are turned off again. On multisite, network activation and deactivation do this on every site."
+msgstr ""
+
+#. Frequently Asked Questions / Are my forms or pages deleted when I delete the plugin? [h3 #101]
+msgid "Are my forms or pages deleted when I delete the plugin?"
+msgstr ""
+
+#. Frequently Asked Questions [p #102]
+msgid "No. Forms and pages are never deleted. Deleting the plugin gives every form its email back, even when Contact Form 7 is not active, and removes all of the plugin's own data: settings, key, saved answers (also those of chains you deleted earlier), counters and scheduled task, on every site of a multisite network."
+msgstr ""
+
+#. Frequently Asked Questions / Does the plugin send data anywhere? [h3 #103]
+msgid "Does the plugin send data anywhere?"
+msgstr ""
+
+#. Frequently Asked Questions [p #104]
+msgid "No. It makes no external calls and loads nothing from other sites."
+msgstr ""
+
+#. Frequently Asked Questions / Can I translate the plugin? [h3 #105]
+msgid "Can I translate the plugin?"
+msgstr ""
+
+#. Frequently Asked Questions [p #106]
+msgid "Yes. It ships with English and Hebrew and a `.pot` file. The text domain is `multi-step-server-form-for-contact-form-7`."
+msgstr ""
+
+#. Frequently Asked Questions / Where can I read how it works inside the dashboard? [h3 #107]
+msgid "Where can I read how it works inside the dashboard?"
+msgstr ""
+
+#. Frequently Asked Questions [p #108]
+msgid "**Multi Step Forms → Settings & Help** has a step-by-step guide with a numbered screenshot for every step, explains the encryption key, runs the file check, repeats the no-warranty notice and lists the WP-CLI commands."
+msgstr ""
+
+#. Frequently Asked Questions / Do I need to delete the old version before I update? [h3 #109]
+msgid "Do I need to delete the old version before I update?"
+msgstr ""
+
+#. Frequently Asked Questions [p #110]
+msgid "No, and you should not: deleting the plugin removes its data. Upload the new zip and choose **Replace current with uploaded**, or update from the Plugins screen. Chains, settings, the key and unfinished visitor answers are kept, and the plugin sets the chains up again by itself."
+msgstr ""
+
+#. Frequently Asked Questions / What does the File check do? [h3 #111]
+msgid "What does the File check do?"
+msgstr ""
+
+#. Frequently Asked Questions [p #112]
+msgid "The release zip contains `checksums.json` with the MD5 checksum of every file. The File check on **Settings & Help** compares the files on your site with it and lists changed or missing files, and PHP, JS or CSS files that do not belong to the version (often left over from an older version after a manual upload). It is shown to administrators only and makes no external calls."
+msgstr ""
+
+#. Frequently Asked Questions / No email arrives at all. [h3 #113]
+msgid "No email arrives at all."
+msgstr ""
+
+#. Frequently Asked Questions [p #114]
+msgid "Send a normal Contact Form 7 form first. If that email does not arrive either, fix the mail settings of the site (for example with an SMTP plugin). Then check the Mail tab of the last form and the health check of the chain."
+msgstr ""
+
+#. Screenshots [h2 #115]
+msgid "Screenshots"
+msgstr ""
+
+#. Screenshots [li #116]
+msgid "The Chains screen: the list of chains, the own-risk notice, and the two ways to create a chain."
+msgstr ""
+
+#. Screenshots [li #117]
+msgid "The chain editor right after a one-click creation: the health check, the steps, the page and the shortcode."
+msgstr ""
+
+#. Screenshots [li #118]
+msgid "The editor of an existing chain, with Form content (paste or upload, with restore) and Delete chain."
+msgstr ""
+
+#. Screenshots [li #119]
+msgid "Building a new chain from existing Contact Form 7 forms."
+msgstr ""
+
+#. Screenshots [li #120]
+msgid "Settings & Help: a step-by-step guide with a numbered, explained screenshot for every step, plus the file check, the encryption key and the no-warranty notice."
+msgstr ""
+
+#. Screenshots [li #121]
+msgid "The plugin screens in Hebrew, right to left, switched with one button."
+msgstr ""
+
+#. Screenshots [li #122]
+msgid "Step 1 as the visitor sees it, with the progress bar."
+msgstr ""
+
+#. Screenshots [li #123]
+msgid "A validation error on step 2: the step is saved only when the answers are valid."
+msgstr ""
+
+#. Screenshots [li #124]
+msgid "The last step after it was sent: one email with the answers of every step."
+msgstr ""
+
+#. Changelog [h2 #125]
+msgid "Changelog"
+msgstr ""
+
+#. Changelog / 1.0.0 [h3 #126]
+#. Upgrade Notice / 1.0.0 [h3 #147]
+msgid "1.0.0"
+msgstr ""
+
+#. Changelog [li #127]
+#. Upgrade Notice [p #148]
+msgid "First release."
+msgstr ""
+
+#. Changelog [li #128]
+msgid "An introduction video (English narration and subtitles) is included under `assets/video`."
+msgstr ""
+
+#. Changelog [li #129]
+msgid "Chains of Contact Form 7 forms on one page with a progress bar, Back link and refill of earlier answers."
+msgstr ""
+
+#. Changelog [li #130]
+msgid "Encrypted server-side saving of every interim step, and one email from the last step with the fields of every step."
+msgstr ""
+
+#. Changelog [li #131]
+msgid "Admin screens: chains list with chain ids, one-click creation, building from existing forms, ordering, page selection, health check, form content with backup and restore, delete chain. Usable on small screens and in both directions."
+msgstr ""
+
+#. Changelog [li #132]
+msgid "WP-CLI commands: list, create, apply, import-form, disconnect, with checks of every option."
+msgstr ""
+
+#. Changelog [li #133]
+msgid "Forms created by the plugin use the language of the site, and the final form's email lists the answers of the earlier steps."
+msgstr ""
+
+#. Changelog [li #134]
+msgid "Works without JavaScript (also in synced patterns, widgets and templates), several chains per page with one address parameter each, other address parameters kept as sent, and no-cache headers for chain pages."
+msgstr ""
+
+#. Changelog [li #135]
+msgid "Answers are kept when the steps are reordered or a step is inserted; only a change of the required fields of a form asks for that step again."
+msgstr ""
+
+#. Changelog [li #136]
+msgid "English interface with a per-user switch to Hebrew (right to left)."
+msgstr ""
+
+#. Changelog [li #137]
+msgid "Security hardening: rotating token in an HttpOnly cookie, required revision check, strict step order, final fields limited to the final form, single email on parallel final submissions, flood limits, filtered form content, capability and nonce checks on every admin action, HTTPS detected with `is_ssl()` only, validated custom cookie names, a send lock that is never taken over while a slow mail server is still sending."
+msgstr ""
+
+#. Changelog [li #138]
+msgid "\"Use at your own risk\" notices in the plugin screens and documentation."
+msgstr ""
+
+#. Changelog [li #139]
+msgid "Settings & Help: a step-by-step guide with one numbered screenshot per step, in English and Hebrew, with a table of contents, health check help and troubleshooting."
+msgstr ""
+
+#. Changelog [li #140]
+msgid "Settings & Help: a File check that compares the plugin files with the checksums of the release (checksums.json) and lists changed, missing and left-over files."
+msgstr ""
+
+#. Changelog [li #141]
+msgid "An automatic update step when the plugin files are replaced while the plugin stays active (for example \"Replace current with uploaded\"): the chains are set up again and the version is recorded. Chains, settings, the key and saved answers are kept."
+msgstr ""
+
+#. Changelog [li #142]
+msgid "Health check: a warning when the email of the last form (Mail, and Mail (2) when it is turned on) leaves out a field of an earlier step, with the list of the missing mail-tags."
+msgstr ""
+
+#. Changelog [li #143]
+msgid "Chain editor: a button \"Add the missing fields to the email\" that adds one \"Label: [field]\" line for each missing field, after a confirmation."
+msgstr ""
+
+#. Changelog [li #144]
+msgid "New mail-tag [fcms_all_steps]: every answer of every step, one \"Label: answer\" line each."
+msgstr ""
+
+#. Changelog [li #145]
+msgid "A consent box on the step just before the last one does not block the last step: the final submission keeps the last form as the current form of Contact Form 7."
+msgstr ""
+
+#. Upgrade Notice [h2 #146]
+msgid "Upgrade Notice"
+msgstr ""

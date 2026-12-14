@@ -1,0 +1,605 @@
+# Translation of readme.txt of Multi Step Server Form for Contact Form 7
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Multi Step Server Form for Contact Form 7 (readme) 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:12+0200\n"
+"PO-Revision-Date: 2026-12-14 14:12+0200\n"
+"Last-Translator: ziegel\n"
+"Language-Team: Hebrew\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin name [title #0]
+msgid "Multi Step Server Form for Contact Form 7"
+msgstr "Multi Step Server Form for Contact Form 7"
+
+#. Short description [short #1]
+msgid "Multi-step forms built from separate Contact Form 7 forms: each step is its own form, processed and validated on the server before the next step."
+msgstr "טפסים מרובי שלבים שנבנים מטפסי Contact Form 7 נפרדים: כל שלב הוא טופס בפני עצמו, והשרת מעבד ובודק אותו לפני שעוברים לשלב הבא."
+
+#. Description [h2 #2]
+msgid "Description"
+msgstr "תיאור"
+
+#. Description [p #3]
+msgid "As with any plugin that handles form submissions, test your chains on a staging copy of your site before you rely on them, send a few test submissions, and keep regular backups. **Use at your own risk:** Multi Step Server Form for Contact Form 7 is free software, provided \"as is\", without warranty of any kind, and the developer accepts no responsibility or liability for its use or for anything that may happen as a result of using it, including lost submissions, lost emails or lost data. See the \"Disclaimer\" section below and sections 11 and 12 of the GNU GPL."
+msgstr "כמו בכל תוסף שמטפל בשליחת טפסים, בדקו את השרשראות שלכם בעותק בדיקה של האתר לפני שאתם סומכים עליהן, שלחו כמה הגשות לדוגמה, ושמרו גיבויים קבועים. **השימוש באחריותכם בלבד:** Multi Step Server Form for Contact Form 7 היא תוכנה חופשית, ניתנת \"כמות שהיא\" וללא אחריות מכל סוג, והמפתח אינו אחראי לשימוש בה או לכל דבר שעלול לקרות בעקבות השימוש, כולל הגשות שאבדו, הודעות דוא\"ל שאבדו או נתונים שאבדו. ראו את הסעיף \"הצהרת אחריות\" בהמשך ואת סעיפים 11 ו-12 ברישיון GNU GPL."
+
+#. Description [p #4]
+msgid "Multi Step Server Form for Contact Form 7 turns several ordinary Contact Form 7 forms into one multi-step form on a single page. The visitor sees one step at a time, with a progress bar and a Back link. Each step is checked by Contact Form 7 on the server and saved, and only the last step sends an email. That one email can include the answers of every step."
+msgstr "Multi Step Server Form for Contact Form 7 הופך כמה טפסים רגילים של Contact Form 7 לטופס אחד מרובה שלבים בעמוד אחד. המבקר רואה שלב אחד בכל פעם, עם סרגל התקדמות וקישור חזרה. כל שלב נבדק בשרת על ידי Contact Form 7 ונשמר, ורק השלב האחרון שולח הודעת דוא\"ל. הודעה אחת זו יכולה לכלול את התשובות של כל השלבים."
+
+#. Description [p #5]
+msgid "You do not need to learn a new form builder. Every step is a normal Contact Form 7 form that you edit in Contact Form 7, with the same fields, the same validation and the same Mail tab. The plugin only connects the forms, keeps the answers in between, and puts them together at the end."
+msgstr "אין צורך ללמוד בונה טפסים חדש. כל שלב הוא טופס רגיל של Contact Form 7 שעורכים ב-Contact Form 7, עם אותם שדות, אותה בדיקת תקינות ואותה לשונית Mail. התוסף רק מחבר בין הטפסים, שומר את התשובות בין השלבים ומאחד אותן בסוף."
+
+#. Description / What makes it different [h3 #6]
+msgid "What makes it different"
+msgstr "מה מייחד אותו"
+
+#. Description [li #7]
+msgid "**Each step is its own Contact Form 7 form.** You edit every step on its own in Contact Form 7: its fields, its validation, its messages. In the chain editor you can reorder the steps, and add or remove a step, without touching the other steps."
+msgstr "**כל שלב הוא טופס Contact Form 7 בפני עצמו.** עורכים כל שלב בנפרד ב-Contact Form 7: את השדות שלו, את בדיקת התקינות שלו ואת ההודעות שלו. בעורך השרשרת אפשר לשנות את סדר השלבים, להוסיף שלב או להסיר שלב בלי לגעת בשאר השלבים."
+
+#. Description [li #8]
+msgid "**Each step is processed on the server.** When the visitor sends a step, the answers go to your server, are saved there encrypted, and only then does the next step open. The answers do not depend on the browser keeping them."
+msgstr "**כל שלב מעובד בשרת.** כשהמבקר שולח שלב, התשובות מגיעות לשרת שלכם, נשמרות שם מוצפנות, ורק אז נפתח השלב הבא. התשובות לא תלויות בכך שהדפדפן ישמור אותן."
+
+#. Description [li #9]
+msgid "**Each step is validated on the server before the next one.** Contact Form 7 checks the step on the server. A step that fails is not saved and the visitor stays on it, and steps cannot be skipped or sent out of order. Developers can add their own server-side rules to any step with the `fcms_step_validate` filter, change the saved answers of a step with the `fcms_step_data` filter, and check the last step against the answers of every step with the `fcms_final_validate` filter."
+msgstr "**כל שלב נבדק בשרת לפני השלב הבא.** Contact Form 7 בודק את השלב בשרת. שלב שנכשל לא נשמר והמבקר נשאר בו, ואי אפשר לדלג על שלבים או לשלוח אותם שלא לפי הסדר. מפתחים יכולים להוסיף לכל שלב כללי בדיקה משלהם בשרת באמצעות המסנן `fcms_step_validate`, לשנות את התשובות השמורות של שלב באמצעות המסנן `fcms_step_data`, ולבדוק את השלב האחרון מול התשובות של כל השלבים באמצעות המסנן `fcms_final_validate`."
+
+#. Description [p #10]
+msgid "Not built in: filling the fields of a later step automatically from earlier answers or from uploaded files. Uploaded files are not kept between steps; a file field belongs in the last step."
+msgstr "לא מובנה בתוסף: מילוי אוטומטי של שדות בשלב מאוחר מתוך תשובות קודמות או מקבצים שהועלו. קבצים שהועלו לא נשמרים בין השלבים; שדה קובץ צריך להיות בשלב האחרון."
+
+#. Description / Features [h3 #11]
+msgid "Features"
+msgstr "תכונות"
+
+#. Description [li #12]
+msgid "One page, one shortcode. The page shows one step at a time, with a progress bar and a Back link, and the answers already given are filled in again."
+msgstr "עמוד אחד, קוד קצר אחד. העמוד מציג שלב אחד בכל פעם, עם סרגל התקדמות וקישור חזרה, והתשובות שכבר נמסרו מתמלאות מחדש."
+
+#. Description [li #13]
+msgid "Every step is validated by Contact Form 7 on the server before it is saved. Steps cannot be skipped."
+msgstr "כל שלב נבדק בשרת על ידי Contact Form 7 לפני שהוא נשמר. אי אפשר לדלג על שלבים."
+
+#. Description [li #14]
+msgid "The answers of each step wait on the server, encrypted, until the last step is sent, and are then deleted."
+msgstr "התשובות של כל שלב ממתינות בשרת, מוצפנות, עד שהשלב האחרון נשלח, ואז הן נמחקות."
+
+#. Description [li #15]
+msgid "Only the last form sends an email, and that email can use the fields of every step as mail-tags."
+msgstr "רק הטופס האחרון שולח הודעת דוא\"ל, והודעה זו יכולה להשתמש בשדות של כל השלבים כתגיות דוא\"ל (mail-tags)."
+
+#. Description [li #16]
+msgid "The plugin turns off the email of the other forms for you with one `skip_mail` line in their Additional Settings. Their Mail tab is not changed, and the line is removed when a form leaves the chain or the plugin is deactivated."
+msgstr "התוסף מכבה בשבילכם את שליחת הדוא\"ל של שאר הטפסים באמצעות שורה אחת, `skip_mail`, בהגדרות הנוספות (Additional Settings) שלהם. לשונית Mail שלהם לא משתנה, והשורה מוסרת כשטופס עוזב את השרשרת או כשהתוסף מושבת."
+
+#. Description [li #17]
+msgid "One email per submission, even when the last step is sent twice at the same moment. A late second click is told that the answers were already sent."
+msgstr "הודעת דוא\"ל אחת לכל הגשה, גם אם השלב האחרון נשלח פעמיים באותו רגע. מי שלוחץ בפעם השנייה באיחור מקבל הודעה שהתשובות כבר נשלחו."
+
+#. Description [li #18]
+msgid "Works without JavaScript too, and several chains can share one page."
+msgstr "עובד גם בלי JavaScript, ואפשר לשים כמה שרשראות באותו עמוד."
+
+#. Description [li #19]
+msgid "One-click creation of the forms and the page, or a chain built from forms you already have."
+msgstr "יצירה בלחיצה אחת של הטפסים והעמוד, או שרשרת שנבנית מטפסים שכבר יש לכם."
+
+#. Description [li #20]
+msgid "Drag-and-drop or Up/Down ordering, page selection, a health check, and an optional way to paste or upload the content of each form with backup and restore."
+msgstr "סידור בגרירה או בכפתורי למעלה ולמטה, בחירת עמוד, בדיקת תקינות, ואפשרות לא חובה להדביק או להעלות את התוכן של כל טופס, עם גיבוי ושחזור."
+
+#. Description [li #21]
+msgid "English interface, with a button that switches the plugin screens to Hebrew (right to left) for your user only."
+msgstr "ממשק באנגלית, עם כפתור שמחליף את מסכי התוסף לעברית (מימין לשמאל) עבור המשתמש שלכם בלבד."
+
+#. Description [li #22]
+msgid "WP-CLI commands for everything."
+msgstr "פקודות WP-CLI לכל פעולה."
+
+#. Description [li #23]
+msgid "A file check on Settings & Help that compares the plugin files with the checksums of the release, and an automatic update step when the plugin is updated by uploading a new zip."
+msgstr "בדיקת קבצים במסך Settings & Help, שמשווה את קבצי התוסף לסכומי הביקורת של הגרסה, ושלב עדכון אוטומטי כשהתוסף מתעדכן בהעלאת קובץ zip חדש."
+
+#. Description [li #24]
+msgid "No external calls, no tracking, no account."
+msgstr "בלי קריאות חיצוניות, בלי מעקב ובלי חשבון."
+
+#. Description / How it works [h3 #25]
+msgid "How it works"
+msgstr "איך זה עובד"
+
+#. Description [li #26]
+msgid "Create a chain in **Multi Step Forms → Chains**. The plugin creates the forms and the page, or you choose existing ones."
+msgstr "יוצרים שרשרת ב-**Multi Step Forms → Chains**. התוסף יוצר את הטפסים ואת העמוד, או שבוחרים טפסים ועמוד קיימים."
+
+#. Description [li #27]
+msgid "Add the fields of each step in Contact Form 7. Use a different field name in every step."
+msgstr "מוסיפים את השדות של כל שלב ב-Contact Form 7. משתמשים בשם שדה שונה בכל שלב."
+
+#. Description [li #28]
+msgid "Write the email in the Mail tab of the last form. It can use the fields of every step."
+msgstr "כותבים את הודעת הדוא\"ל בלשונית Mail של הטופס האחרון. היא יכולה להשתמש בשדות של כל השלבים."
+
+#. Description [li #29]
+msgid "Open the page. The visitor sees one step at a time, and the last step sends one email."
+msgstr "פותחים את העמוד. המבקר רואה שלב אחד בכל פעם, והשלב האחרון שולח הודעת דוא\"ל אחת."
+
+#. Description [p #30]
+msgid "The package contains a short introduction video with English narration and English subtitles: `assets/video/mssf-intro-en.mp4` and `assets/video/mssf-intro-en.srt`. Open the files from the plugin folder to watch them. The plugin itself does not load them."
+msgstr "החבילה כוללת סרטון היכרות קצר עם קריינות באנגלית וכתוביות באנגלית: `assets/video/mssf-intro-en.mp4` ו-`assets/video/mssf-intro-en.srt`. כדי לצפות בו, פותחים את הקבצים מתיקיית התוסף. התוסף עצמו אינו טוען אותם."
+
+#. Description [p #31]
+msgid "**Multi Step Forms → Settings & Help** shows a full step-by-step guide with a numbered screenshot for every step, health check warnings and how to fix them, and troubleshooting tips, in English and in Hebrew."
+msgstr "**Multi Step Forms → Settings & Help** מציג מדריך מלא צעד אחר צעד, עם צילום מסך ממוספר לכל צעד, אזהרות של בדיקת התקינות ואיך לתקן אותן, וטיפים לפתרון בעיות, באנגלית ובעברית."
+
+#. Description / Deactivating and deleting [h3 #32]
+msgid "Deactivating and deleting"
+msgstr "השבתה ומחיקה"
+
+#. Description [p #33]
+msgid "Deactivating the plugin gives every form of every chain its email back, and activating it again sets the chains up again, so you do not need to delete your chains first. Deleting the plugin removes all of its data and gives every form its email back, even when Contact Form 7 is not active at that moment. Forms and pages are never deleted."
+msgstr "השבתת התוסף מחזירה לכל טופס בכל שרשרת את הודעת הדוא\"ל שלו, והפעלה מחדש מגדירה את השרשראות שוב, ולכן אין צורך למחוק את השרשראות קודם. מחיקת התוסף מסירה את כל הנתונים שלו ומחזירה לכל טופס את הודעת הדוא\"ל שלו, גם אם Contact Form 7 אינו פעיל באותו רגע. טפסים ועמודים לעולם לא נמחקים."
+
+#. Description / WP-CLI [h3 #34]
+msgid "WP-CLI"
+msgstr "WP-CLI"
+
+#. Description [p #35]
+msgid "`wp multi-step-server-form list`, `wp multi-step-server-form create`, `wp multi-step-server-form apply`, `wp multi-step-server-form import-form` and `wp multi-step-server-form disconnect`."
+msgstr "`wp multi-step-server-form list`, `wp multi-step-server-form create`, `wp multi-step-server-form apply`, `wp multi-step-server-form import-form` and `wp multi-step-server-form disconnect`."
+
+#. Description / Privacy [h3 #36]
+msgid "Privacy"
+msgstr "פרטיות"
+
+#. Description [p #37]
+msgid "The plugin does not contact any external service. While a visitor fills in the steps, the answers are stored encrypted (libsodium) in a transient in your own database, linked to a random token in an HttpOnly cookie named `fcms_<chain>` (`fcms_<site id>_<chain>` on multisite, with the `__Host-` prefix on HTTPS). The token changes on every saved step. The answers are deleted when the last step is sent, and otherwise expire two hours after the last saved step, and at most 24 hours after the first. To limit flooding, the plugin keeps a short-lived counter keyed by a one-way hash of the visitor's IP address. The final email is sent by Contact Form 7 as usual."
+msgstr "התוסף לא פונה לשום שירות חיצוני. בזמן שמבקר ממלא את השלבים, התשובות נשמרות מוצפנות (libsodium) ברשומה זמנית (transient) במסד הנתונים שלכם, מקושרות לאסימון אקראי בעוגייה מסוג HttpOnly בשם `fcms_<chain>` (`fcms_<site id>_<chain>` באתר מרובה אתרים, עם הקידומת `__Host-` ב-HTTPS). האסימון מתחלף בכל שלב שנשמר. התשובות נמחקות כשהשלב האחרון נשלח, ואחרת הן פוקעות שעתיים אחרי השלב האחרון שנשמר, ולכל היותר 24 שעות אחרי הראשון. כדי להגביל הצפה, התוסף שומר מונה קצר טווח לפי גיבוב חד-כיווני של כתובת ה-IP של המבקר. הודעת הדוא\"ל הסופית נשלחת על ידי Contact Form 7 כרגיל."
+
+#. Description / Tested with [h3 #38]
+msgid "Tested with"
+msgstr "נבדק עם"
+
+#. Description [p #39]
+msgid "Version 1.0.0 was tested by the developer on WordPress 7.2 with Contact Form 7 6.2.6 on four PHP versions: 8.3.6 (Ubuntu build), and 8.4.28, 8.5.13 and 8.6.0 (built from the official PHP source code), always with the PHP built-in server and a SQLite database. On each of the four versions every PHP file passed the syntax check, Plugin Check 2.2.0 reported no errors (static and runtime checks), and with all PHP errors displayed (E_ALL) the plugin code raised no notice, warning or deprecation. The Plugin Check admin screen test was run on PHP 8.3.6 only. PHP 8.5 and 8.6 print deprecation notices that come from WP-CLI, the testing tool, and not from the plugin. On each version a smoke test passed: a three-step chain created with WP-CLI, all three steps submitted by a visitor with one email holding every answer, the switch to the Hebrew interface, and the WP-CLI list command. These tests describe one environment and are not a promise that the plugin works on your site."
+msgstr "גרסה 1.0.0 נבדקה על ידי המפתח על וורדפרס 7.2 עם Contact Form 7 6.2.6 בארבע גרסאות PHP: 8.3.6 (גרסת Ubuntu), וכן 8.4.28, 8.5.13 ו-8.6.0 (שנבנו מקוד המקור הרשמי של PHP), תמיד עם שרת PHP מובנה ומסד נתונים SQLite. בכל אחת מארבע הגרסאות כל קובצי ה-PHP עברו בדיקת תחביר, Plugin Check 2.2.0 לא דיווח על שגיאות (בדיקות סטטיות ובדיקות ריצה), ועם הצגת כל שגיאות ה-PHP (E_ALL) קוד התוסף לא יצר הודעת notice, אזהרה או deprecation. בדיקת מסך הניהול של Plugin Check הורצה על PHP 8.3.6 בלבד. ב-PHP 8.5 וב-8.6 מודפסות הודעות deprecation שמקורן ב-WP-CLI, כלי הבדיקה, ולא בתוסף. בכל גרסה עברה בדיקת עשן: שרשרת של שלושה שלבים שנוצרה באמצעות WP-CLI, כל שלושת השלבים נשלחו על ידי מבקר עם הודעת דוא\"ל אחת שמכילה את כל התשובות, המעבר לממשק בעברית, ופקודת ה-list של WP-CLI. בדיקות אלה מתארות סביבה אחת ואינן הבטחה שהתוסף יעבוד באתר שלכם."
+
+#. Description / Disclaimer [h3 #40]
+msgid "Disclaimer"
+msgstr "הצהרת אחריות"
+
+#. Description [p #41]
+msgid "This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details."
+msgstr "תוכנה זו מופצת בתקווה שתועיל, אך ללא כל אחריות; אפילו בלי האחריות המשתמעת לסחירות או להתאמה למטרה מסוימת. לפרטים ראו את רישיון GNU General Public License."
+
+#. Description [p #42]
+msgid "In plain words: you use the plugin at your own risk. As sections 11 and 12 of the license say, the entire risk as to the quality and performance of the program is with you, and no copyright holder or distributor is liable to you for damages, including lost data, lost submissions or lost emails, arising from the use or inability to use the program, unless required by applicable law. This summary does not replace the license and is not legal advice."
+msgstr "במילים פשוטות: השימוש בתוסף הוא באחריותכם בלבד. כפי שאומרים סעיפים 11 ו-12 של הרישיון, כל הסיכון לגבי האיכות והביצועים של התוכנה הוא שלכם, ואף בעל זכויות יוצרים או מפיץ אינו אחראי כלפיכם לנזקים, כולל נתונים, הגשות או הודעות דוא\"ל שאבדו, הנובעים מהשימוש בתוכנה או מאי היכולת להשתמש בה, אלא אם החוק החל דורש אחרת. סיכום זה אינו מחליף את הרישיון ואינו ייעוץ משפטי."
+
+#. Description [p #43]
+msgid "Multi Step Server Form for Contact Form 7 is an independent add-on. It is not affiliated with or endorsed by Contact Form 7 or its author."
+msgstr "Multi Step Server Form for Contact Form 7 הוא תוסף משלים עצמאי. אין לו קשר ל-Contact Form 7 או ליוצר שלו, והם לא אישרו אותו."
+
+#. Installation [h2 #44]
+msgid "Installation"
+msgstr "התקנה"
+
+#. Installation [li #45]
+msgid "Install and activate Contact Form 7. The plugin requires it and cannot be activated without it."
+msgstr "מתקינים ומפעילים את Contact Form 7. התוסף דורש אותו ואי אפשר להפעיל אותו בלעדיו."
+
+#. Installation [li #46]
+msgid "In **Plugins → Add New Plugin → Upload Plugin**, upload `multi-step-server-form-for-contact-form-7.zip` and activate **Multi Step Server Form for Contact Form 7**. You can also upload the `multi-step-server-form-for-contact-form-7` folder to `/wp-content/plugins/`."
+msgstr "ב-**Plugins → Add New Plugin → Upload Plugin** מעלים את `multi-step-server-form-for-contact-form-7.zip` ומפעילים את **Multi Step Server Form for Contact Form 7**. אפשר גם להעלות את התיקייה `multi-step-server-form-for-contact-form-7` אל `/wp-content/plugins/`."
+
+#. Installation [li #47]
+msgid "Open **Multi Step Forms → Chains**, type a name, choose the number of steps, and click **Create chain**."
+msgstr "פותחים את **Multi Step Forms → Chains**, מקלידים שם, בוחרים את מספר השלבים ולוחצים על **Create chain**."
+
+#. Installation [li #48]
+msgid "Add the fields of each step in Contact Form 7, and write the email in the Mail tab of the last form."
+msgstr "מוסיפים את השדות של כל שלב ב-Contact Form 7, וכותבים את הודעת הדוא\"ל בלשונית Mail של הטופס האחרון."
+
+#. Installation [li #49]
+msgid "Send a few test submissions and check that the email arrives with every answer."
+msgstr "שולחים כמה הגשות לדוגמה ובודקים שהודעת הדוא\"ל מגיעה עם כל התשובות."
+
+#. Installation [p #50]
+msgid "No setup of `wp-config.php` is needed. The plugin creates a random encryption key on activation."
+msgstr "אין צורך להגדיר דבר ב-`wp-config.php`. התוסף יוצר מפתח הצפנה אקראי בזמן ההפעלה."
+
+#. Installation / Updating by uploading a zip [h3 #51]
+msgid "Updating by uploading a zip"
+msgstr "עדכון בהעלאת קובץ zip"
+
+#. Installation [p #52]
+msgid "Do not delete the old version first: deleting the plugin removes its data. Upload the new zip in **Plugins → Add New Plugin → Upload Plugin** and click **Replace current with uploaded**. The plugin stays active, and chains, settings, the key and unfinished visitor answers are kept. The plugin runs its own update step the next time an administrator opens the dashboard. Then check **Multi Step Forms → Settings & Help → File check**."
+msgstr "אין למחוק קודם את הגרסה הישנה: מחיקת התוסף מסירה את הנתונים שלו. מעלים את קובץ ה-zip החדש ב-**Plugins → Add New Plugin → Upload Plugin** ולוחצים על **Replace current with uploaded**. התוסף נשאר פעיל, והשרשראות, ההגדרות, המפתח והתשובות הלא גמורות של מבקרים נשמרים. התוסף מריץ שלב עדכון משלו בפעם הבאה שמנהל פותח את לוח הבקרה. אחר כך בודקים את **Multi Step Forms → Settings & Help → File check**."
+
+#. Frequently Asked Questions [h2 #53]
+msgid "Frequently Asked Questions"
+msgstr "שאלות נפוצות"
+
+#. Frequently Asked Questions / Is it safe to use on my live site? [h3 #54]
+msgid "Is it safe to use on my live site?"
+msgstr "האם בטוח להשתמש בו באתר החי שלי?"
+
+#. Frequently Asked Questions [p #55]
+msgid "As with any plugin that handles form submissions, test every chain on a staging copy first, send test submissions, and keep backups. The plugin was tested and reviewed for security, but it is provided as is, without any warranty, and you use it at your own risk."
+msgstr "כמו בכל תוסף שמטפל בשליחת טפסים, בדקו כל שרשרת בעותק בדיקה של האתר קודם, שלחו הגשות לדוגמה ושמרו גיבויים. התוסף נבדק ונסקר מבחינת אבטחה, אך הוא ניתן כמות שהוא, ללא כל אחריות, והשימוש בו באחריותכם בלבד."
+
+#. Frequently Asked Questions / Who can use the plugin screens? [h3 #56]
+msgid "Who can use the plugin screens?"
+msgstr "מי יכול להשתמש במסכי התוסף?"
+
+#. Frequently Asked Questions [p #57]
+msgid "Only users who can manage options (administrators). Every admin action checks this capability and a nonce."
+msgstr "רק משתמשים שיכולים לנהל אפשרויות (מנהלי אתר). כל פעולת ניהול בודקת הרשאה זו ואסימון אבטחה (nonce)."
+
+#. Frequently Asked Questions / Does it need a key in wp-config.php? [h3 #58]
+msgid "Does it need a key in wp-config.php?"
+msgstr "האם צריך מפתח ב-wp-config.php?"
+
+#. Frequently Asked Questions [p #59]
+msgid "No. The plugin creates a random key and keeps it in the database. **Multi Step Forms → Settings & Help** shows an optional `FCMS_KEY` line if you prefer to keep the key in wp-config.php. Changing the key means visitors who are in the middle of a chain must start again."
+msgstr "לא. התוסף יוצר מפתח אקראי ושומר אותו במסד הנתונים. **Multi Step Forms → Settings & Help** מציג שורה אופציונלית `FCMS_KEY` למי שמעדיף לשמור את המפתח ב-wp-config.php. החלפת המפתח פירושה שמבקרים שנמצאים באמצע שרשרת יצטרכו להתחיל מחדש."
+
+#. Frequently Asked Questions / Can I use forms I already have? [h3 #60]
+msgid "Can I use forms I already have?"
+msgstr "אפשר להשתמש בטפסים שכבר יש לי?"
+
+#. Frequently Asked Questions [p #61]
+msgid "Yes. Click **Choose forms**, add the forms in order, choose the page and save. A form can belong to one chain only."
+msgstr "כן. לוחצים על **Choose forms**, מוסיפים את הטפסים לפי הסדר, בוחרים את העמוד ושומרים. טופס יכול להשתייך לשרשרת אחת בלבד."
+
+#. Frequently Asked Questions / Which form sends the email? [h3 #62]
+msgid "Which form sends the email?"
+msgstr "איזה טופס שולח את הודעת הדוא\"ל?"
+
+#. Frequently Asked Questions [p #63]
+msgid "Always the last form of the chain. Write the email in its Mail tab; it can use the mail-tags of every step. A chain created in one click already lists the answers of the starter fields (`[step-1-answer]` and so on) in that email. The mail-tag `[fcms_all_steps]` prints every answer of every step with its label. If the email leaves out a field of an earlier step, the health check warns you, and the button \"Add the missing fields to the email\" adds a line for each one. The email of the other forms is turned off by one `skip_mail: on` line in their Additional Settings; their Mail tab is not changed."
+msgstr "תמיד הטופס האחרון בשרשרת. כותבים את ההודעה בלשונית Mail שלו; היא יכולה להשתמש בתגיות הדוא\"ל של כל השלבים. שרשרת שנוצרה בלחיצה אחת כבר מפרטת בהודעה זו את התשובות של שדות ההתחלה (`[step-1-answer]` וכן הלאה). תגית הדוא\"ל `[fcms_all_steps]` מדפיסה כל תשובה של כל שלב עם התווית שלה. אם ההודעה משמיטה שדה משלב קודם, בדיקת התקינות מזהירה, והכפתור \"Add the missing fields to the email\" מוסיף שורה לכל אחד מהם. הודעת הדוא\"ל של שאר הטפסים כבויה באמצעות שורה אחת, `skip_mail: on`, בהגדרות הנוספות שלהם; לשונית Mail שלהם לא משתנה."
+
+#. Frequently Asked Questions / Can two steps use the same field name? [h3 #64]
+msgid "Can two steps use the same field name?"
+msgstr "האם שני שלבים יכולים להשתמש באותו שם שדה?"
+
+#. Frequently Asked Questions [p #65]
+msgid "They should not. The final email can keep only one value for each field name, so one answer would be lost. The health check of the chain warns about it."
+msgstr "לא כדאי. הודעת הדוא\"ל הסופית יכולה לשמור ערך אחד בלבד לכל שם שדה, ולכן תשובה אחת תאבד. בדיקת התקינות של השרשרת מזהירה על כך."
+
+#. Frequently Asked Questions / What does the health check look at? [h3 #66]
+msgid "What does the health check look at?"
+msgstr "מה בדיקת התקינות בודקת?"
+
+#. Frequently Asked Questions [p #67]
+msgid "Errors (visitors do not see the chain until they are fixed): a missing form (deleted or in the trash), fewer than two steps, or a form used by two chains. Warnings: no page, an unpublished page, a page without the shortcode, a field name used in two steps, the email of the last form (or its Mail (2), when turned on) leaving out a field of an earlier step, the email of a step before the last one turned on again in Contact Form 7, or a file field before the last step."
+msgstr "שגיאות (מבקרים לא רואים את השרשרת עד שהן מתוקנות): טופס חסר (נמחק או בפח), פחות משני שלבים, או טופס שמשמש שתי שרשראות. אזהרות: אין עמוד, עמוד שלא פורסם, עמוד בלי הקוד הקצר, שם שדה שמופיע בשני שלבים, הודעת הדוא\"ל של הטופס האחרון (או Mail (2) כשהיא פעילה) שמשמיטה שדה משלב קודם, הודעת דוא\"ל של שלב לפני האחרון שהופעלה מחדש ב-Contact Form 7, או שדה קובץ לפני השלב האחרון."
+
+#. Frequently Asked Questions / Can visitors go back, reload or use two tabs? [h3 #68]
+msgid "Can visitors go back, reload or use two tabs?"
+msgstr "האם מבקרים יכולים לחזור אחורה, לרענן או להשתמש בשתי לשוניות?"
+
+#. Frequently Asked Questions [p #69]
+msgid "Yes. Back and the progress bar open earlier steps with the answers filled in; if the current step has unsaved changes, the visitor is asked first. A reload keeps the step. If a visitor sends an older tab, they are asked to reload instead of losing answers silently. A visitor cannot jump ahead by changing the address. If you change a chain while a visitor is in the middle, the visitor is shown the step that needs an answer on the next page load. Answers of forms that did not change are kept, even when the steps were reordered or a step was inserted; only a change to the required fields of a form (adding, renaming or removing one, changing its type, making it optional, or adding a consent box) asks for that step again."
+msgstr "כן. הקישור חזרה וסרגל ההתקדמות פותחים שלבים קודמים עם התשובות מלאות; אם בשלב הנוכחי יש שינויים שלא נשמרו, המבקר נשאל קודם. רענון הדף שומר על השלב. אם מבקר שולח לשונית ישנה, מבקשים ממנו לרענן במקום לאבד תשובות בשקט. מבקר לא יכול לדלג קדימה על ידי שינוי הכתובת. אם משנים שרשרת בזמן שמבקר באמצע, בטעינת הדף הבאה יוצג לו השלב שדורש תשובה. תשובות של טפסים שלא השתנו נשמרות, גם אם סדר השלבים שונה או שהוכנס שלב; רק שינוי בשדות החובה של טופס (הוספה, שינוי שם, הסרה, שינוי סוג, הפיכה לאופציונלי או הוספת תיבת הסכמה) מבקש את השלב הזה שוב."
+
+#. Frequently Asked Questions / How long are unfinished answers kept? [h3 #70]
+msgid "How long are unfinished answers kept?"
+msgstr "כמה זמן נשמרות תשובות שלא הושלמו?"
+
+#. Frequently Asked Questions [p #71]
+msgid "Two hours after the last saved step, at most 24 hours in total, and the cookie lasts until the browser is closed. An hourly task removes expired data."
+msgstr "שעתיים אחרי השלב האחרון שנשמר, ולכל היותר 24 שעות בסך הכול, והעוגייה נמשכת עד שהדפדפן נסגר. משימה שעתית מסירה נתונים שפג תוקפם."
+
+#. Frequently Asked Questions / What if a visitor blocks cookies? [h3 #72]
+msgid "What if a visitor blocks cookies?"
+msgstr "מה אם מבקר חוסם עוגיות?"
+
+#. Frequently Asked Questions [p #73]
+msgid "The plugin needs its own first-party cookie to find the saved answers, so without it the visitor keeps coming back to the first step."
+msgstr "התוסף צריך עוגייה ראשונית (first-party) משלו כדי למצוא את התשובות השמורות, ולכן בלעדיה המבקר ממשיך לחזור לשלב הראשון."
+
+#. Frequently Asked Questions / Do file uploads work? [h3 #74]
+msgid "Do file uploads work?"
+msgstr "האם העלאת קבצים עובדת?"
+
+#. Frequently Asked Questions [p #75]
+msgid "Only in the last step, because Contact Form 7 attaches files to the email of the form they are in. File fields in earlier steps are not saved, so their mail-tag appears literally in the email (for example `[your-file]`), and the health check warns about them."
+msgstr "רק בשלב האחרון, כי Contact Form 7 מצרף קבצים להודעת הדוא\"ל של הטופס שהם נמצאים בו. שדות קובץ בשלבים קודמים לא נשמרים, ולכן תגית הדוא\"ל שלהם מופיעה כלשונה בהודעה (למשל `[your-file]`), ובדיקת התקינות מזהירה עליהם."
+
+#. Frequently Asked Questions / Do select fields with pipes and acceptance checkboxes work? [h3 #76]
+msgid "Do select fields with pipes and acceptance checkboxes work?"
+msgstr "האם שדות בחירה עם קו אנכי (pipe) ותיבות הסכמה עובדים?"
+
+#. Frequently Asked Questions [p #77]
+msgid "Yes, in every step. In the final email `[field]` gives the part after the pipe and `[_raw_field]` the part before it, for earlier steps too. An acceptance checkbox of an earlier step is ticked again on Back and prints `1` in the email, not the consent text."
+msgstr "כן, בכל שלב. בהודעה הסופית `[field]` נותן את החלק שאחרי הקו האנכי ו-`[_raw_field]` את החלק שלפניו, גם לשלבים קודמים. תיבת הסכמה בשלב קודם מסומנת שוב בחזרה אחורה, ומודפסת בהודעה כ-`1`, לא כטקסט ההסכמה."
+
+#. Frequently Asked Questions / Does it work on multisite? [h3 #78]
+msgid "Does it work on multisite?"
+msgstr "האם זה עובד באתר מרובה אתרים?"
+
+#. Frequently Asked Questions [p #79]
+msgid "Yes, per site, with cookies named `fcms_<site id>_<chain>`. Network activation and deactivation handle every site."
+msgstr "כן, לכל אתר בנפרד, עם עוגיות בשם `fcms_<site id>_<chain>`. הפעלה והשבתה ברמת הרשת מטפלות בכל האתרים."
+
+#. Frequently Asked Questions / Is there a size limit? [h3 #80]
+msgid "Is there a size limit?"
+msgstr "האם יש הגבלת גודל?"
+
+#. Frequently Asked Questions [p #81]
+msgid "Yes. The answers of one step may take up to 20480 bytes (counted as UTF-8, so a Hebrew letter counts two bytes). The `FCMS_MAX_BODY` constant and the `fcms_max_body` filter change it."
+msgstr "כן. התשובות של שלב אחד יכולות לתפוס עד 20480 בתים (נספרים כ-UTF-8, כך שאות עברית נספרת כשני בתים). הקבוע `FCMS_MAX_BODY` והמסנן `fcms_max_body` משנים זאת."
+
+#. Frequently Asked Questions / Does it work without JavaScript? [h3 #82]
+msgid "Does it work without JavaScript?"
+msgstr "האם זה עובד בלי JavaScript?"
+
+#. Frequently Asked Questions [p #83]
+msgid "Yes. Without JavaScript each saved step leads to the next step with a normal page load, also when the chain is placed by a synced pattern, a widget, a template or a page builder. If a step is refused (for example because the saved answers expired), the message is shown: in the form itself when it is the form on screen, otherwise above the step."
+msgstr "כן. בלי JavaScript כל שלב שנשמר מוביל לשלב הבא בטעינת עמוד רגילה, גם כשהשרשרת ממוקמת באמצעות תבנית מסונכרנת (synced pattern), ווידג'ט, תבנית (template) או בונה עמודים. אם שלב נדחה (למשל כי התשובות השמורות פקעו), ההודעה מוצגת: בתוך הטופס עצמו כשזה הטופס שעל המסך, ואחרת מעל השלב."
+
+#. Frequently Asked Questions / Do my other Contact Form 7 forms change? [h3 #84]
+msgid "Do my other Contact Form 7 forms change?"
+msgstr "האם שאר טפסי Contact Form 7 שלי משתנים?"
+
+#. Frequently Asked Questions [p #85]
+msgid "No. Forms that are not in a chain work as before, even on the same page as a chain."
+msgstr "לא. טפסים שאינם בשרשרת עובדים כמו קודם, גם באותו עמוד עם שרשרת."
+
+#. Frequently Asked Questions / What does "Form content" do? [h3 #86]
+msgid "What does \"Form content\" do?"
+msgstr "מה עושה \"Form content\"?"
+
+#. Frequently Asked Questions [p #87]
+msgid "It updates the Form tab of a step from pasted text or an uploaded `.txt` or `.html` file (up to 256 KB). It never changes Mail, Messages or Additional Settings, and keeps up to five previous versions that you can restore. Users without `unfiltered_html` get the same filtering that Contact Form 7 applies."
+msgstr "היא מעדכנת את לשונית Form של שלב מטקסט מודבק או מקובץ `.txt` או `.html` שהועלה (עד 256 KB). היא אף פעם לא משנה את Mail, Messages או Additional Settings, ושומרת עד חמש גרסאות קודמות שאפשר לשחזר. משתמשים בלי ההרשאה `unfiltered_html` מקבלים את אותו סינון ש-Contact Form 7 מחיל."
+
+#. Frequently Asked Questions / Visitors see "Too many forms were started from your connection". [h3 #88]
+msgid "Visitors see \"Too many forms were started from your connection\"."
+msgstr "מבקרים רואים \"Too many forms were started from your connection\"."
+
+#. Frequently Asked Questions [p #89]
+msgid "Many new chains were started from one connection or on the whole site within about ten minutes. This protects the site from flooding. Developers can change the limits with the `fcms_new_drafts_per_ip` and `fcms_new_drafts_total` filters."
+msgstr "הרבה שרשראות חדשות הותחלו מחיבור אחד או בכל האתר בתוך כעשר דקות. זה מגן על האתר מהצפה. מפתחים יכולים לשנות את המגבלות באמצעות המסננים `fcms_new_drafts_per_ip` ו-`fcms_new_drafts_total`."
+
+#. Frequently Asked Questions / I receive one email per step. [h3 #90]
+msgid "I receive one email per step."
+msgstr "אני מקבל הודעת דוא\"ל אחת לכל שלב."
+
+#. Frequently Asked Questions [p #91]
+msgid "The email of the interim forms was turned on again. Open the chain and click **Save changes**, or run `wp multi-step-server-form apply <chain>`."
+msgstr "הודעת הדוא\"ל של טפסי הביניים הופעלה מחדש. פותחים את השרשרת ולוחצים על **Save changes**, או מריצים `wp multi-step-server-form apply <chain>`."
+
+#. Frequently Asked Questions / Step 1 works but the visitor never reaches step 2. [h3 #92]
+msgid "Step 1 works but the visitor never reaches step 2."
+msgstr "שלב 1 עובד אבל המבקר אף פעם לא מגיע לשלב 2."
+
+#. Frequently Asked Questions [p #93]
+msgid "Check for JavaScript errors from other plugins, make sure cookies are allowed, and check page caching (see the next question)."
+msgstr "בודקים שגיאות JavaScript מתוספים אחרים, מוודאים שעוגיות מותרות, ובודקים מטמון עמודים (ראו את השאלה הבאה)."
+
+#. Frequently Asked Questions / Does it work with page caching? [h3 #94]
+msgid "Does it work with page caching?"
+msgstr "האם זה עובד עם מטמון עמודים?"
+
+#. Frequently Asked Questions [p #95]
+msgid "Pages that show a chain, requests with a plugin cookie (`fcms_` or `__Host-fcms_`) and addresses with the step parameter of a chain, `fcms_step_<chain id>` (the older `fcms_step` is still read), are sent with no-cache headers and `DONOTCACHEPAGE`, which most caching plugins respect. A CDN or proxy cache must be set to bypass these cookies as well."
+msgstr "עמודים שמציגים שרשרת, בקשות עם עוגייה של התוסף (`fcms_` או `__Host-fcms_`) וכתובות עם פרמטר השלב של שרשרת, `fcms_step_<chain id>` (הפרמטר הישן `fcms_step` עדיין נקרא), נשלחים עם כותרות איסור מטמון ועם `DONOTCACHEPAGE`, שרוב תוספי המטמון מכבדים. מטמון של CDN או שרת ביניים (proxy) חייב להיות מוגדר לעקוף גם את העוגיות האלה."
+
+#. Frequently Asked Questions / My site runs behind a proxy or load balancer that handles HTTPS. [h3 #96]
+msgid "My site runs behind a proxy or load balancer that handles HTTPS."
+msgstr "האתר שלי רץ מאחורי שרת ביניים או מאזן עומסים שמטפל ב-HTTPS."
+
+#. Frequently Asked Questions [p #97]
+msgid "The plugin uses WordPress's `is_ssl()` to decide on the secure `__Host-` cookie, and it does not trust a forwarded header on its own. If the proxy sends `X-Forwarded-Proto`, add this to `wp-config.php` above the line \"That's all, stop editing\", but only if the proxy always sets that header itself:"
+msgstr "התוסף משתמש ב-`is_ssl()` של וורדפרס כדי להחליט על עוגיית `__Host-` מאובטחת, והוא לא סומך על כותרת מועברת בכוחות עצמו. אם שרת הביניים שולח `X-Forwarded-Proto`, מוסיפים את השורה הזו ל-`wp-config.php` מעל השורה \"That's all, stop editing\", אך רק אם שרת הביניים תמיד קובע את הכותרת הזו בעצמו:"
+
+#. Frequently Asked Questions [p #98]
+msgid "`if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === $_SERVER['HTTP_X_FORWARDED_PROTO'] ) { $_SERVER['HTTPS'] = 'on'; }`"
+msgstr "`if ( isset( $_SERVER['HTTP_X_FORWARDED_PROTO'] ) && 'https' === $_SERVER['HTTP_X_FORWARDED_PROTO'] ) { $_SERVER['HTTPS'] = 'on'; }`"
+
+#. Frequently Asked Questions / What happens when I deactivate the plugin? [h3 #99]
+msgid "What happens when I deactivate the plugin?"
+msgstr "מה קורה כשאני משבית את התוסף?"
+
+#. Frequently Asked Questions [p #100]
+msgid "Every form of every chain gets its email back, and the chain pages show the shortcode as plain text. The chains are kept: when you activate the plugin again, the interim forms are turned off again. On multisite, network activation and deactivation do this on every site."
+msgstr "כל טופס בכל שרשרת מקבל בחזרה את הודעת הדוא\"ל שלו, ועמודי השרשרת מציגים את הקוד הקצר כטקסט רגיל. השרשראות נשמרות: כשמפעילים את התוסף שוב, טפסי הביניים מכובים שוב. באתר מרובה אתרים, הפעלה והשבתה ברמת הרשת עושות זאת בכל אתר."
+
+#. Frequently Asked Questions / Are my forms or pages deleted when I delete the plugin? [h3 #101]
+msgid "Are my forms or pages deleted when I delete the plugin?"
+msgstr "האם הטפסים או העמודים שלי נמחקים כשאני מוחק את התוסף?"
+
+#. Frequently Asked Questions [p #102]
+msgid "No. Forms and pages are never deleted. Deleting the plugin gives every form its email back, even when Contact Form 7 is not active, and removes all of the plugin's own data: settings, key, saved answers (also those of chains you deleted earlier), counters and scheduled task, on every site of a multisite network."
+msgstr "לא. טפסים ועמודים לעולם לא נמחקים. מחיקת התוסף מחזירה לכל טופס את הודעת הדוא\"ל שלו, גם כש-Contact Form 7 אינו פעיל, ומסירה את כל הנתונים של התוסף עצמו: הגדרות, מפתח, תשובות שמורות (גם של שרשראות שמחקתם קודם), מונים ומשימה מתוזמנת, בכל אתר ברשת מרובת אתרים."
+
+#. Frequently Asked Questions / Does the plugin send data anywhere? [h3 #103]
+msgid "Does the plugin send data anywhere?"
+msgstr "האם התוסף שולח נתונים למקום כלשהו?"
+
+#. Frequently Asked Questions [p #104]
+msgid "No. It makes no external calls and loads nothing from other sites."
+msgstr "לא. הוא לא מבצע קריאות חיצוניות ולא טוען דבר מאתרים אחרים."
+
+#. Frequently Asked Questions / Can I translate the plugin? [h3 #105]
+msgid "Can I translate the plugin?"
+msgstr "אפשר לתרגם את התוסף?"
+
+#. Frequently Asked Questions [p #106]
+msgid "Yes. It ships with English and Hebrew and a `.pot` file. The text domain is `multi-step-server-form-for-contact-form-7`."
+msgstr "כן. הוא מגיע עם אנגלית ועברית וקובץ `.pot`. שם התחום של הטקסט (text domain) הוא `multi-step-server-form-for-contact-form-7`."
+
+#. Frequently Asked Questions / Where can I read how it works inside the dashboard? [h3 #107]
+msgid "Where can I read how it works inside the dashboard?"
+msgstr "איפה אפשר לקרוא איך זה עובד בתוך לוח הבקרה?"
+
+#. Frequently Asked Questions [p #108]
+msgid "**Multi Step Forms → Settings & Help** has a step-by-step guide with a numbered screenshot for every step, explains the encryption key, runs the file check, repeats the no-warranty notice and lists the WP-CLI commands."
+msgstr "ב-**Multi Step Forms → Settings & Help** יש מדריך צעד אחר צעד עם צילום מסך ממוספר לכל צעד, הוא מסביר את מפתח ההצפנה, מריץ את בדיקת הקבצים, חוזר על הודעת היעדר האחריות ומפרט את פקודות WP-CLI."
+
+#. Frequently Asked Questions / Do I need to delete the old version before I update? [h3 #109]
+msgid "Do I need to delete the old version before I update?"
+msgstr "האם צריך למחוק את הגרסה הישנה לפני העדכון?"
+
+#. Frequently Asked Questions [p #110]
+msgid "No, and you should not: deleting the plugin removes its data. Upload the new zip and choose **Replace current with uploaded**, or update from the Plugins screen. Chains, settings, the key and unfinished visitor answers are kept, and the plugin sets the chains up again by itself."
+msgstr "לא, ואין לעשות זאת: מחיקת התוסף מסירה את הנתונים שלו. מעלים את קובץ ה-zip החדש ובוחרים **Replace current with uploaded**, או מעדכנים ממסך התוספים. השרשראות, ההגדרות, המפתח והתשובות הלא גמורות של מבקרים נשמרים, והתוסף מגדיר את השרשראות מחדש בעצמו."
+
+#. Frequently Asked Questions / What does the File check do? [h3 #111]
+msgid "What does the File check do?"
+msgstr "מה עושה בדיקת הקבצים (File check)?"
+
+#. Frequently Asked Questions [p #112]
+msgid "The release zip contains `checksums.json` with the MD5 checksum of every file. The File check on **Settings & Help** compares the files on your site with it and lists changed or missing files, and PHP, JS or CSS files that do not belong to the version (often left over from an older version after a manual upload). It is shown to administrators only and makes no external calls."
+msgstr "קובץ ה-zip של הגרסה כולל את `checksums.json` עם סכום ביקורת MD5 של כל קובץ. בדיקת הקבצים ב-**Settings & Help** משווה אליו את הקבצים באתר שלכם ומפרטת קבצים ששונו או חסרים, וקובצי PHP, JS או CSS שאינם שייכים לגרסה (לרוב שאריות מגרסה ישנה אחרי העלאה ידנית). היא מוצגת למנהלי אתר בלבד ואינה מבצעת קריאות חיצוניות."
+
+#. Frequently Asked Questions / No email arrives at all. [h3 #113]
+msgid "No email arrives at all."
+msgstr "אף הודעת דוא\"ל לא מגיעה בכלל."
+
+#. Frequently Asked Questions [p #114]
+msgid "Send a normal Contact Form 7 form first. If that email does not arrive either, fix the mail settings of the site (for example with an SMTP plugin). Then check the Mail tab of the last form and the health check of the chain."
+msgstr "שולחים קודם טופס Contact Form 7 רגיל. אם גם הודעה זו לא מגיעה, מתקנים את הגדרות הדוא\"ל של האתר (למשל באמצעות תוסף SMTP). אחר כך בודקים את לשונית Mail של הטופס האחרון ואת בדיקת התקינות של השרשרת."
+
+#. Screenshots [h2 #115]
+msgid "Screenshots"
+msgstr "צילומי מסך"
+
+#. Screenshots [li #116]
+msgid "The Chains screen: the list of chains, the own-risk notice, and the two ways to create a chain."
+msgstr "מסך Chains: רשימת השרשראות, ההודעה על שימוש באחריות המשתמש, ושתי הדרכים ליצור שרשרת."
+
+#. Screenshots [li #117]
+msgid "The chain editor right after a one-click creation: the health check, the steps, the page and the shortcode."
+msgstr "עורך השרשרת מיד אחרי יצירה בלחיצה אחת: בדיקת התקינות, השלבים, העמוד והקוד הקצר."
+
+#. Screenshots [li #118]
+msgid "The editor of an existing chain, with Form content (paste or upload, with restore) and Delete chain."
+msgstr "העורך של שרשרת קיימת, עם Form content (הדבקה או העלאה, עם שחזור) ו-Delete chain."
+
+#. Screenshots [li #119]
+msgid "Building a new chain from existing Contact Form 7 forms."
+msgstr "בניית שרשרת חדשה מטפסי Contact Form 7 קיימים."
+
+#. Screenshots [li #120]
+msgid "Settings & Help: a step-by-step guide with a numbered, explained screenshot for every step, plus the file check, the encryption key and the no-warranty notice."
+msgstr "Settings & Help: מדריך צעד אחר צעד עם צילום מסך ממוספר ומוסבר לכל צעד, וגם בדיקת הקבצים, מפתח ההצפנה והודעת היעדר האחריות."
+
+#. Screenshots [li #121]
+msgid "The plugin screens in Hebrew, right to left, switched with one button."
+msgstr "מסכי התוסף בעברית, מימין לשמאל, אחרי החלפה בלחיצה אחת."
+
+#. Screenshots [li #122]
+msgid "Step 1 as the visitor sees it, with the progress bar."
+msgstr "שלב 1 כפי שהמבקר רואה אותו, עם סרגל ההתקדמות."
+
+#. Screenshots [li #123]
+msgid "A validation error on step 2: the step is saved only when the answers are valid."
+msgstr "שגיאת בדיקה בשלב 2: השלב נשמר רק כשהתשובות תקינות."
+
+#. Screenshots [li #124]
+msgid "The last step after it was sent: one email with the answers of every step."
+msgstr "השלב האחרון אחרי שנשלח: הודעת דוא\"ל אחת עם התשובות של כל השלבים."
+
+#. Changelog [h2 #125]
+msgid "Changelog"
+msgstr "יומן שינויים"
+
+#. Changelog / 1.0.0 [h3 #126]
+#. Upgrade Notice / 1.0.0 [h3 #147]
+msgid "1.0.0"
+msgstr "1.0.0"
+
+#. Changelog [li #127]
+#. Upgrade Notice [p #148]
+msgid "First release."
+msgstr "הגרסה הראשונה."
+
+#. Changelog [li #128]
+msgid "An introduction video (English narration and subtitles) is included under `assets/video`."
+msgstr "סרטון היכרות (קריינות וכתוביות באנגלית) כלול בתיקייה `assets/video`."
+
+#. Changelog [li #129]
+msgid "Chains of Contact Form 7 forms on one page with a progress bar, Back link and refill of earlier answers."
+msgstr "שרשראות של טפסי Contact Form 7 בעמוד אחד, עם סרגל התקדמות, קישור חזרה ומילוי מחדש של תשובות קודמות."
+
+#. Changelog [li #130]
+msgid "Encrypted server-side saving of every interim step, and one email from the last step with the fields of every step."
+msgstr "שמירה מוצפנת בשרת של כל שלב ביניים, והודעת דוא\"ל אחת מהשלב האחרון עם השדות של כל השלבים."
+
+#. Changelog [li #131]
+msgid "Admin screens: chains list with chain ids, one-click creation, building from existing forms, ordering, page selection, health check, form content with backup and restore, delete chain. Usable on small screens and in both directions."
+msgstr "מסכי ניהול: רשימת שרשראות עם מזהי שרשרת, יצירה בלחיצה אחת, בנייה מטפסים קיימים, סידור, בחירת עמוד, בדיקת תקינות, תוכן טופס עם גיבוי ושחזור, ומחיקת שרשרת. מתאימים למסכים קטנים ולשני הכיוונים."
+
+#. Changelog [li #132]
+msgid "WP-CLI commands: list, create, apply, import-form, disconnect, with checks of every option."
+msgstr "פקודות WP-CLI: list, create, apply, import-form, disconnect, עם בדיקה של כל אפשרות."
+
+#. Changelog [li #133]
+msgid "Forms created by the plugin use the language of the site, and the final form's email lists the answers of the earlier steps."
+msgstr "טפסים שהתוסף יוצר משתמשים בשפת האתר, והודעת הדוא\"ל של הטופס האחרון מפרטת את התשובות של השלבים הקודמים."
+
+#. Changelog [li #134]
+msgid "Works without JavaScript (also in synced patterns, widgets and templates), several chains per page with one address parameter each, other address parameters kept as sent, and no-cache headers for chain pages."
+msgstr "עובד בלי JavaScript (גם בתבניות מסונכרנות, בווידג'טים ובתבניות), כמה שרשראות בעמוד עם פרמטר כתובת אחד לכל שרשרת, פרמטרים אחרים בכתובת נשמרים כפי שנשלחו, וכותרות איסור מטמון לעמודי שרשרת."
+
+#. Changelog [li #135]
+msgid "Answers are kept when the steps are reordered or a step is inserted; only a change of the required fields of a form asks for that step again."
+msgstr "תשובות נשמרות כשסדר השלבים משתנה או כשמוכנס שלב; רק שינוי בשדות החובה של טופס מבקש את השלב הזה שוב."
+
+#. Changelog [li #136]
+msgid "English interface with a per-user switch to Hebrew (right to left)."
+msgstr "ממשק באנגלית עם מתג לכל משתמש לעברית (מימין לשמאל)."
+
+#. Changelog [li #137]
+msgid "Security hardening: rotating token in an HttpOnly cookie, required revision check, strict step order, final fields limited to the final form, single email on parallel final submissions, flood limits, filtered form content, capability and nonce checks on every admin action, HTTPS detected with `is_ssl()` only, validated custom cookie names, a send lock that is never taken over while a slow mail server is still sending."
+msgstr "הקשחת אבטחה: אסימון מתחלף בעוגיית HttpOnly, בדיקת גרסה חובה, סדר שלבים קפדני, שדות סופיים מוגבלים לטופס הסופי, הודעת דוא\"ל אחת בהגשות סופיות מקבילות, מגבלות הצפה, תוכן טופס מסונן, בדיקות הרשאה ו-nonce בכל פעולת ניהול, זיהוי HTTPS באמצעות `is_ssl()` בלבד, שמות עוגיות מותאמים שנבדקים, ונעילת שליחה שלא נלקחת אף פעם כל עוד שרת דוא\"ל איטי עדיין שולח."
+
+#. Changelog [li #138]
+msgid "\"Use at your own risk\" notices in the plugin screens and documentation."
+msgstr "הודעות \"השימוש באחריותכם\" במסכי התוסף ובתיעוד."
+
+#. Changelog [li #139]
+msgid "Settings & Help: a step-by-step guide with one numbered screenshot per step, in English and Hebrew, with a table of contents, health check help and troubleshooting."
+msgstr "Settings & Help: מדריך צעד אחר צעד עם צילום מסך ממוספר לכל צעד, באנגלית ובעברית, עם תוכן עניינים, עזרה לבדיקת התקינות ופתרון בעיות."
+
+#. Changelog [li #140]
+msgid "Settings & Help: a File check that compares the plugin files with the checksums of the release (checksums.json) and lists changed, missing and left-over files."
+msgstr "Settings & Help: בדיקת קבצים שמשווה את קבצי התוסף לסכומי הביקורת של הגרסה (checksums.json) ומפרטת קבצים ששונו, חסרים או שנשארו מיותרים."
+
+#. Changelog [li #141]
+msgid "An automatic update step when the plugin files are replaced while the plugin stays active (for example \"Replace current with uploaded\"): the chains are set up again and the version is recorded. Chains, settings, the key and saved answers are kept."
+msgstr "שלב עדכון אוטומטי כשקבצי התוסף מוחלפים בזמן שהתוסף נשאר פעיל (למשל \"Replace current with uploaded\"): השרשראות מוגדרות מחדש והגרסה נרשמת. השרשראות, ההגדרות, המפתח והתשובות השמורות נשמרים."
+
+#. Changelog [li #142]
+msgid "Health check: a warning when the email of the last form (Mail, and Mail (2) when it is turned on) leaves out a field of an earlier step, with the list of the missing mail-tags."
+msgstr "בדיקת תקינות: אזהרה כשהודעת הדוא\"ל של הטופס האחרון (Mail, ו-Mail (2) כשהיא פעילה) משמיטה שדה משלב קודם, עם רשימת תגיות הדוא\"ל החסרות."
+
+#. Changelog [li #143]
+msgid "Chain editor: a button \"Add the missing fields to the email\" that adds one \"Label: [field]\" line for each missing field, after a confirmation."
+msgstr "עורך השרשרת: כפתור \"Add the missing fields to the email\" שמוסיף שורה \"Label: [field]\" לכל שדה חסר, אחרי אישור."
+
+#. Changelog [li #144]
+msgid "New mail-tag [fcms_all_steps]: every answer of every step, one \"Label: answer\" line each."
+msgstr "תגית דוא\"ל חדשה [fcms_all_steps]: כל תשובה של כל שלב, שורה אחת \"Label: answer\" לכל תשובה."
+
+#. Changelog [li #145]
+msgid "A consent box on the step just before the last one does not block the last step: the final submission keeps the last form as the current form of Contact Form 7."
+msgstr "תיבת הסכמה בשלב שלפני האחרון לא חוסמת את השלב האחרון: ההגשה הסופית משאירה את הטופס האחרון כטופס הנוכחי של Contact Form 7."
+
+#. Upgrade Notice [h2 #146]
+msgid "Upgrade Notice"
+msgstr "הודעת שדרוג"

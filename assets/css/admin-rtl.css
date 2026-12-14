@@ -1,0 +1,21 @@
+/* Multi Step Server Form for Contact Form 7: admin screens, right-to-left overrides (loaded after admin.css in the Hebrew interface). */
+.fcms-wrap { direction: rtl; text-align: right; }
+/* Sides that the left-to-right core styles set explicitly (Hebrew plugin screens in a left-to-right dashboard). */
+.fcms-wrap th, .fcms-wrap .widefat th, .fcms-wrap .widefat thead td { text-align: right; }
+.fcms-wrap select { padding: 0 12px 0 24px; background-position: left 8px top 55%; }
+.fcms-wrap p.submit { text-align: right; }
+.fcms-wrap .notice-dismiss { right: auto; left: 1px; }
+.fcms-wrap .is-dismissible { padding-right: 12px; padding-left: 38px; }
+.fcms-header h1 { margin-right: 0; margin-left: auto; }
+.fcms-wrap [dir="ltr"], .fcms-wrap textarea[dir="ltr"], .fcms-wrap .code { direction: ltr; text-align: left; }
+.fcms-wrap ol, .fcms-wrap ul { margin-right: 2em; margin-left: 0; }
+.fcms-wrap .fcms-steps { margin-right: 0; }
+/* Settings & Help: the numbered explanations of the guide keep their number on the right. */
+.fcms-callouts > li { padding-left: 0; padding-right: 2.4em; }
+.fcms-callouts > li::before { left: auto; right: 0; }
+/* Notices keep their colored stripe on the right, also in a left-to-right dashboard (colors of the core notices). */
+.fcms-wrap[dir="rtl"] .notice { border-style: none solid none none; border-right-width: 4px; border-right-color: #c3c4c7; border-left: none; }
+.fcms-wrap[dir="rtl"] .notice-success { border-right-color: #4ab866; }
+.fcms-wrap[dir="rtl"] .notice-warning { border-right-color: #f0b849; }
+.fcms-wrap[dir="rtl"] .notice-error { border-right-color: #cc1818; }
+.fcms-wrap[dir="rtl"] .notice-info { border-right-color: #3858e9; }

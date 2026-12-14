@@ -1,0 +1,23 @@
+# ארכיונים וקבצי בנייה
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# לוגים וקבצים זמניים
+*.log
+*.tmp
+*.bak
+*.swp
+
+# קבצי מערכת ועורכים
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# תלויות וסודות
+node_modules/
+vendor/
+.env
